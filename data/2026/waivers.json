@@ -1,6 +1,6 @@
 {
  "season": 2026,
- "generated": "2026-11-25T06:41:04-05:00",
+ "generated": "2026-12-02T06:40:32-05:00",
  "leagues": {
   "kings_justice": {
    "name": "The King's Justice",
@@ -17,9 +17,10 @@
     8,
     9,
     10,
-    11
+    11,
+    12
    ],
-   "through_week": 11,
+   "through_week": 12,
    "drafted_rounds": [
     1,
     2,
@@ -45,15 +46,15 @@
      "solo_spend": 0,
      "contested_spend": 1000,
      "contested_won": 6,
-     "free_claims": 11,
-     "won": 14,
-     "lost": 14,
+     "free_claims": 12,
+     "won": 15,
+     "lost": 17,
      "lost_bid_total": 1657,
      "free_agents": 0,
-     "points_started": 193.78,
-     "points_rostered": 261.88,
-     "starts": 20,
-     "measured_claims": 12,
+     "points_started": 238.88,
+     "points_rostered": 345.98,
+     "starts": 24,
+     "measured_claims": 14,
      "measured_spend": 1000,
      "budget_used": 1000,
      "by_week": {
@@ -120,6 +121,13 @@
        "lost_bid": 0,
        "waste": 0
       },
+      "12": {
+       "spent": 0,
+       "won": 1,
+       "lost": 3,
+       "lost_bid": 0,
+       "waste": 0
+      },
       "2": {
        "spent": 0,
        "won": 0,
@@ -132,7 +140,7 @@
       "RB": {
        "spent": 1000,
        "won": 5,
-       "lost": 4,
+       "lost": 6,
        "lost_bid": 625,
        "waste": 334
       },
@@ -145,8 +153,8 @@
       },
       "WR": {
        "spent": 0,
-       "won": 3,
-       "lost": 8,
+       "won": 4,
+       "lost": 9,
        "lost_bid": 1032,
        "waste": 0
       },
@@ -175,8 +183,8 @@
       },
       "2": {
        "spent": 692,
-       "won": 3,
-       "lost": 1,
+       "won": 4,
+       "lost": 3,
        "lost_bid": 0,
        "waste": 91
       },
@@ -225,7 +233,7 @@
       "3": {
        "spent": 0,
        "won": 0,
-       "lost": 4,
+       "lost": 5,
        "lost_bid": 48,
        "waste": 0
       },
@@ -286,17 +294,17 @@
       "contested": true,
       "free": false,
       "round": 2,
-      "points_started": 89.58,
-      "starts": 7
+      "points_started": 99.18,
+      "starts": 8
      },
      "shutout_weeks": [
       2
      ],
      "shutout_streak": 0,
-     "bids": 28,
-     "win_rate": 0.5,
-     "cost_per_point": 5.16,
-     "points_per_dollar": 0.19,
+     "bids": 32,
+     "win_rate": 0.469,
+     "cost_per_point": 4.19,
+     "points_per_dollar": 0.24,
      "budget_left": 0,
      "waste_rate": 0.334
     },
@@ -308,16 +316,16 @@
      "waste_solo": 0,
      "solo_spend": 0,
      "contested_spend": 1000,
-     "contested_won": 5,
-     "free_claims": 22,
-     "won": 25,
+     "contested_won": 6,
+     "free_claims": 24,
+     "won": 27,
      "lost": 33,
      "lost_bid_total": 1054,
      "free_agents": 2,
-     "points_started": 461.9,
-     "points_rostered": 546.76,
-     "starts": 23,
-     "measured_claims": 21,
+     "points_started": 540.02,
+     "points_rostered": 627.18,
+     "starts": 28,
+     "measured_claims": 25,
      "measured_spend": 1000,
      "budget_used": 1000,
      "by_week": {
@@ -390,6 +398,13 @@
        "lost": 4,
        "lost_bid": 0,
        "waste": 0
+      },
+      "12": {
+       "spent": 0,
+       "won": 2,
+       "lost": 0,
+       "lost_bid": 0,
+       "waste": 0
       }
      },
      "by_pos": {
@@ -409,14 +424,14 @@
       },
       "QB": {
        "spent": 0,
-       "won": 5,
+       "won": 6,
        "lost": 1,
        "lost_bid": 0,
        "waste": 0
       },
       "RB": {
        "spent": 44,
-       "won": 6,
+       "won": 7,
        "lost": 18,
        "lost_bid": 343,
        "waste": 8
@@ -439,7 +454,7 @@
       },
       "3": {
        "spent": 0,
-       "won": 2,
+       "won": 3,
        "lost": 2,
        "lost_bid": 0,
        "waste": 0
@@ -516,7 +531,7 @@
       },
       "4": {
        "spent": 0,
-       "won": 0,
+       "won": 1,
        "lost": 4,
        "lost_bid": 25,
        "waste": 0
@@ -545,8 +560,8 @@
       "contested": true,
       "free": false,
       "round": 2,
-      "points_started": 75.6,
-      "starts": 6
+      "points_started": 89.3,
+      "starts": 7
      },
      "worst_buy": {
       "week": 5,
@@ -558,8 +573,8 @@
       "contested": true,
       "free": false,
       "round": 2,
-      "points_started": 75.6,
-      "starts": 6
+      "points_started": 89.3,
+      "starts": 7
      },
      "best_buy": {
       "week": 4,
@@ -576,10 +591,10 @@
      },
      "shutout_weeks": [],
      "shutout_streak": 0,
-     "bids": 58,
-     "win_rate": 0.431,
-     "cost_per_point": 2.16,
-     "points_per_dollar": 0.46,
+     "bids": 60,
+     "win_rate": 0.45,
+     "cost_per_point": 1.85,
+     "points_per_dollar": 0.54,
      "budget_left": 0,
      "waste_rate": 0.234
     },
@@ -592,15 +607,15 @@
      "solo_spend": 22,
      "contested_spend": 978,
      "contested_won": 11,
-     "free_claims": 11,
-     "won": 23,
-     "lost": 28,
+     "free_claims": 15,
+     "won": 27,
+     "lost": 33,
      "lost_bid_total": 2665,
      "free_agents": 1,
-     "points_started": 421.3,
-     "points_rostered": 545.0,
-     "starts": 35,
-     "measured_claims": 21,
+     "points_started": 515.9,
+     "points_rostered": 664.2,
+     "starts": 39,
+     "measured_claims": 23,
      "measured_spend": 1000,
      "budget_used": 1000,
      "by_week": {
@@ -680,34 +695,41 @@
        "lost": 3,
        "lost_bid": 0,
        "waste": 0
+      },
+      "12": {
+       "spent": 0,
+       "won": 4,
+       "lost": 5,
+       "lost_bid": 0,
+       "waste": 0
       }
      },
      "by_pos": {
       "TE": {
        "spent": 63,
-       "won": 2,
+       "won": 3,
        "lost": 1,
        "lost_bid": 7,
        "waste": 61
       },
       "RB": {
        "spent": 824,
-       "won": 7,
-       "lost": 11,
+       "won": 9,
+       "lost": 14,
        "lost_bid": 1000,
        "waste": 235
       },
       "WR": {
        "spent": 100,
-       "won": 12,
-       "lost": 15,
+       "won": 13,
+       "lost": 16,
        "lost_bid": 1658,
        "waste": 27
       },
       "QB": {
        "spent": 13,
        "won": 2,
-       "lost": 1,
+       "lost": 2,
        "lost_bid": 0,
        "waste": 11
       }
@@ -730,7 +752,7 @@
       "4": {
        "spent": 239,
        "won": 2,
-       "lost": 3,
+       "lost": 4,
        "lost_bid": 358,
        "waste": 57
       },
@@ -743,7 +765,7 @@
       },
       "8": {
        "spent": 6,
-       "won": 1,
+       "won": 2,
        "lost": 2,
        "lost_bid": 13,
        "waste": 6
@@ -757,30 +779,30 @@
       },
       "5": {
        "spent": 0,
-       "won": 2,
+       "won": 3,
        "lost": 2,
        "lost_bid": 17,
        "waste": 0
       },
       "6": {
        "spent": 0,
-       "won": 2,
+       "won": 3,
        "lost": 0,
        "lost_bid": 0,
+       "waste": 0
+      },
+      "9": {
+       "spent": 0,
+       "won": 1,
+       "lost": 2,
+       "lost_bid": 39,
        "waste": 0
       },
       "2": {
        "spent": 0,
        "won": 0,
-       "lost": 8,
+       "lost": 11,
        "lost_bid": 1213,
-       "waste": 0
-      },
-      "9": {
-       "spent": 0,
-       "won": 0,
-       "lost": 2,
-       "lost_bid": 39,
        "waste": 0
       },
       "10": {
@@ -800,7 +822,7 @@
       "3": {
        "spent": 0,
        "won": 0,
-       "lost": 1,
+       "lost": 2,
        "lost_bid": 15,
        "waste": 0
       }
@@ -815,8 +837,8 @@
       "contested": true,
       "free": false,
       "round": 1,
-      "points_started": 134.6,
-      "starts": 9
+      "points_started": 148.4,
+      "starts": 10
      },
      "biggest_waste": {
       "week": 10,
@@ -828,8 +850,8 @@
       "contested": true,
       "free": false,
       "round": 1,
-      "points_started": 6.7,
-      "starts": 1
+      "points_started": 39.6,
+      "starts": 2
      },
      "worst_buy": {
       "week": 2,
@@ -841,28 +863,28 @@
       "contested": true,
       "free": false,
       "round": 1,
-      "points_started": 134.6,
-      "starts": 9
+      "points_started": 148.4,
+      "starts": 10
      },
      "best_buy": {
-      "week": 4,
-      "player": "Emanuel Wilson",
-      "pos": "RB",
-      "bid": 13,
-      "runner_up": null,
-      "waste": 13,
-      "contested": false,
+      "week": 3,
+      "player": "Mike Evans",
+      "pos": "WR",
+      "bid": 56,
+      "runner_up": 55,
+      "waste": 1,
+      "contested": true,
       "free": false,
-      "round": null,
-      "points_started": 36.9,
-      "starts": 3
+      "round": 4,
+      "points_started": 80.1,
+      "starts": 5
      },
      "shutout_weeks": [],
      "shutout_streak": 0,
-     "bids": 51,
-     "win_rate": 0.451,
-     "cost_per_point": 2.37,
-     "points_per_dollar": 0.42,
+     "bids": 60,
+     "win_rate": 0.45,
+     "cost_per_point": 1.94,
+     "points_per_dollar": 0.52,
      "budget_left": 0,
      "waste_rate": 0.334
     },
@@ -1103,255 +1125,25 @@
      "waste_rate": 0.174
     },
     {
-     "handle": "avobttam",
-     "name": "avobttam",
-     "spent": 993,
-     "waste": 533,
-     "waste_solo": 51,
-     "solo_spend": 51,
-     "contested_spend": 942,
-     "contested_won": 6,
-     "free_claims": 0,
-     "won": 7,
-     "lost": 18,
-     "lost_bid_total": 2677,
-     "free_agents": 0,
-     "points_started": 474.74,
-     "points_rostered": 543.04,
-     "starts": 24,
-     "measured_claims": 5,
-     "measured_spend": 807,
-     "budget_used": 993,
-     "by_week": {
-      "1": {
-       "spent": 169,
-       "won": 1,
-       "lost": 3,
-       "lost_bid": 413,
-       "waste": 158
-      },
-      "3": {
-       "spent": 135,
-       "won": 1,
-       "lost": 3,
-       "lost_bid": 812,
-       "waste": 109
-      },
-      "6": {
-       "spent": 422,
-       "won": 1,
-       "lost": 2,
-       "lost_bid": 400,
-       "waste": 205
-      },
-      "7": {
-       "spent": 51,
-       "won": 1,
-       "lost": 3,
-       "lost_bid": 407,
-       "waste": 51
-      },
-      "8": {
-       "spent": 30,
-       "won": 1,
-       "lost": 2,
-       "lost_bid": 163,
-       "waste": 4
-      },
-      "11": {
-       "spent": 186,
-       "won": 2,
-       "lost": 1,
-       "lost_bid": 101,
-       "waste": 6
-      },
-      "2": {
-       "spent": 0,
-       "won": 0,
-       "lost": 2,
-       "lost_bid": 366,
-       "waste": 0
-      },
-      "5": {
-       "spent": 0,
-       "won": 0,
-       "lost": 2,
-       "lost_bid": 15,
-       "waste": 0
-      }
-     },
-     "by_pos": {
-      "QB": {
-       "spent": 170,
-       "won": 2,
-       "lost": 0,
-       "lost_bid": 0,
-       "waste": 159
-      },
-      "RB": {
-       "spent": 135,
-       "won": 1,
-       "lost": 9,
-       "lost_bid": 1238,
-       "waste": 109
-      },
-      "WR": {
-       "spent": 688,
-       "won": 4,
-       "lost": 8,
-       "lost_bid": 1429,
-       "waste": 265
-      },
-      "TE": {
-       "spent": 0,
-       "won": 0,
-       "lost": 1,
-       "lost_bid": 10,
-       "waste": 0
-      }
-     },
-     "by_round": {
-      "3": {
-       "spent": 220,
-       "won": 2,
-       "lost": 1,
-       "lost_bid": 10,
-       "waste": 209
-      },
-      "undrafted": {
-       "spent": 135,
-       "won": 1,
-       "lost": 0,
-       "lost_bid": 0,
-       "waste": 109
-      },
-      "1": {
-       "spent": 607,
-       "won": 2,
-       "lost": 6,
-       "lost_bid": 1573,
-       "waste": 210
-      },
-      "2": {
-       "spent": 30,
-       "won": 1,
-       "lost": 5,
-       "lost_bid": 732,
-       "waste": 4
-      },
-      "5": {
-       "spent": 1,
-       "won": 1,
-       "lost": 0,
-       "lost_bid": 0,
-       "waste": 1
-      },
-      "7": {
-       "spent": 0,
-       "won": 0,
-       "lost": 2,
-       "lost_bid": 124,
-       "waste": 0
-      },
-      "4": {
-       "spent": 0,
-       "won": 0,
-       "lost": 3,
-       "lost_bid": 228,
-       "waste": 0
-      },
-      "9": {
-       "spent": 0,
-       "won": 0,
-       "lost": 1,
-       "lost_bid": 10,
-       "waste": 0
-      }
-     },
-     "biggest_bid": {
-      "week": 6,
-      "player": "Justin Jefferson",
-      "pos": "WR",
-      "bid": 422,
-      "runner_up": 217,
-      "waste": 205,
-      "contested": true,
-      "free": false,
-      "round": 1,
-      "points_started": 61.6,
-      "starts": 5
-     },
-     "biggest_waste": {
-      "week": 6,
-      "player": "Justin Jefferson",
-      "pos": "WR",
-      "bid": 422,
-      "runner_up": 217,
-      "waste": 205,
-      "contested": true,
-      "free": false,
-      "round": 1,
-      "points_started": 61.6,
-      "starts": 5
-     },
-     "worst_buy": {
-      "week": 6,
-      "player": "Justin Jefferson",
-      "pos": "WR",
-      "bid": 422,
-      "runner_up": 217,
-      "waste": 205,
-      "contested": true,
-      "free": false,
-      "round": 1,
-      "points_started": 61.6,
-      "starts": 5
-     },
-     "best_buy": {
-      "week": 1,
-      "player": "Joe Burrow",
-      "pos": "QB",
-      "bid": 169,
-      "runner_up": 11,
-      "waste": 158,
-      "contested": true,
-      "free": false,
-      "round": 3,
-      "points_started": 239.74,
-      "starts": 7
-     },
-     "shutout_weeks": [
-      2,
-      5
-     ],
-     "shutout_streak": 0,
-     "bids": 25,
-     "win_rate": 0.28,
-     "cost_per_point": 1.7,
-     "points_per_dollar": 0.59,
-     "budget_left": 7,
-     "waste_rate": 0.537
-    },
-    {
      "handle": "joefanelli90",
      "name": "joefanelli90",
-     "spent": 990,
-     "waste": 387,
+     "spent": 1000,
+     "waste": 390,
      "waste_solo": 102,
      "solo_spend": 102,
-     "contested_spend": 888,
-     "contested_won": 13,
+     "contested_spend": 898,
+     "contested_won": 14,
      "free_claims": 15,
-     "won": 38,
-     "lost": 25,
+     "won": 39,
+     "lost": 26,
      "lost_bid_total": 2570,
      "free_agents": 0,
-     "points_started": 533.96,
-     "points_rostered": 779.06,
-     "starts": 37,
-     "measured_claims": 35,
-     "measured_spend": 816,
-     "budget_used": 990,
+     "points_started": 614.6,
+     "points_rostered": 869.2,
+     "starts": 43,
+     "measured_claims": 38,
+     "measured_spend": 990,
+     "budget_used": 1000,
      "by_week": {
       "1": {
        "spent": 20,
@@ -1423,6 +1215,13 @@
        "lost_bid": 180,
        "waste": 71
       },
+      "12": {
+       "spent": 10,
+       "won": 1,
+       "lost": 1,
+       "lost_bid": 0,
+       "waste": 3
+      },
       "8": {
        "spent": 0,
        "won": 0,
@@ -1433,11 +1232,11 @@
      },
      "by_pos": {
       "RB": {
-       "spent": 466,
-       "won": 18,
-       "lost": 14,
+       "spent": 476,
+       "won": 19,
+       "lost": 15,
        "lost_bid": 1682,
-       "waste": 161
+       "waste": 164
       },
       "QB": {
        "spent": 151,
@@ -1479,7 +1278,7 @@
       "2": {
        "spent": 215,
        "won": 3,
-       "lost": 3,
+       "lost": 4,
        "lost_bid": 247,
        "waste": 38
       },
@@ -1540,11 +1339,11 @@
        "waste": 7
       },
       "3": {
-       "spent": 26,
-       "won": 1,
+       "spent": 36,
+       "won": 2,
        "lost": 1,
        "lost_bid": 21,
-       "waste": 26
+       "waste": 29
       },
       "4": {
        "spent": 196,
@@ -1571,8 +1370,8 @@
       "contested": true,
       "free": false,
       "round": 2,
-      "points_started": 109.6,
-      "starts": 7
+      "points_started": 125.8,
+      "starts": 8
      },
      "biggest_waste": {
       "week": 11,
@@ -1584,21 +1383,21 @@
       "contested": true,
       "free": false,
       "round": 1,
-      "points_started": null,
-      "starts": 0
+      "points_started": 19.5,
+      "starts": 1
      },
      "worst_buy": {
-      "week": 7,
-      "player": "Jaylen Warren",
+      "week": 11,
+      "player": "James Cook III",
       "pos": "RB",
-      "bid": 185,
-      "runner_up": 182,
-      "waste": 3,
+      "bid": 170,
+      "runner_up": 101,
+      "waste": 69,
       "contested": true,
       "free": false,
-      "round": 4,
-      "points_started": 35.3,
-      "starts": 3
+      "round": 1,
+      "points_started": 19.5,
+      "starts": 1
      },
      "best_buy": {
       "week": 2,
@@ -1610,19 +1409,256 @@
       "contested": false,
       "free": false,
       "round": null,
-      "points_started": 60.78,
-      "starts": 2
+      "points_started": 72.02,
+      "starts": 3
      },
      "shutout_weeks": [
       8
      ],
      "shutout_streak": 0,
-     "bids": 63,
-     "win_rate": 0.603,
-     "cost_per_point": 1.53,
-     "points_per_dollar": 0.65,
-     "budget_left": 10,
-     "waste_rate": 0.391
+     "bids": 65,
+     "win_rate": 0.6,
+     "cost_per_point": 1.61,
+     "points_per_dollar": 0.62,
+     "budget_left": 0,
+     "waste_rate": 0.39
+    },
+    {
+     "handle": "avobttam",
+     "name": "avobttam",
+     "spent": 998,
+     "waste": 535,
+     "waste_solo": 51,
+     "solo_spend": 51,
+     "contested_spend": 947,
+     "contested_won": 7,
+     "free_claims": 1,
+     "won": 9,
+     "lost": 20,
+     "lost_bid_total": 2684,
+     "free_agents": 0,
+     "points_started": 559.14,
+     "points_rostered": 652.08,
+     "starts": 29,
+     "measured_claims": 7,
+     "measured_spend": 993,
+     "budget_used": 998,
+     "by_week": {
+      "1": {
+       "spent": 169,
+       "won": 1,
+       "lost": 3,
+       "lost_bid": 413,
+       "waste": 158
+      },
+      "3": {
+       "spent": 135,
+       "won": 1,
+       "lost": 3,
+       "lost_bid": 812,
+       "waste": 109
+      },
+      "6": {
+       "spent": 422,
+       "won": 1,
+       "lost": 2,
+       "lost_bid": 400,
+       "waste": 205
+      },
+      "7": {
+       "spent": 51,
+       "won": 1,
+       "lost": 3,
+       "lost_bid": 407,
+       "waste": 51
+      },
+      "8": {
+       "spent": 30,
+       "won": 1,
+       "lost": 2,
+       "lost_bid": 163,
+       "waste": 4
+      },
+      "11": {
+       "spent": 186,
+       "won": 2,
+       "lost": 1,
+       "lost_bid": 101,
+       "waste": 6
+      },
+      "12": {
+       "spent": 5,
+       "won": 2,
+       "lost": 2,
+       "lost_bid": 7,
+       "waste": 2
+      },
+      "2": {
+       "spent": 0,
+       "won": 0,
+       "lost": 2,
+       "lost_bid": 366,
+       "waste": 0
+      },
+      "5": {
+       "spent": 0,
+       "won": 0,
+       "lost": 2,
+       "lost_bid": 15,
+       "waste": 0
+      }
+     },
+     "by_pos": {
+      "QB": {
+       "spent": 170,
+       "won": 2,
+       "lost": 0,
+       "lost_bid": 0,
+       "waste": 159
+      },
+      "RB": {
+       "spent": 135,
+       "won": 1,
+       "lost": 11,
+       "lost_bid": 1245,
+       "waste": 109
+      },
+      "WR": {
+       "spent": 693,
+       "won": 5,
+       "lost": 8,
+       "lost_bid": 1429,
+       "waste": 267
+      },
+      "TE": {
+       "spent": 0,
+       "won": 1,
+       "lost": 1,
+       "lost_bid": 10,
+       "waste": 0
+      }
+     },
+     "by_round": {
+      "3": {
+       "spent": 220,
+       "won": 2,
+       "lost": 2,
+       "lost_bid": 17,
+       "waste": 209
+      },
+      "undrafted": {
+       "spent": 135,
+       "won": 1,
+       "lost": 0,
+       "lost_bid": 0,
+       "waste": 109
+      },
+      "1": {
+       "spent": 607,
+       "won": 2,
+       "lost": 6,
+       "lost_bid": 1573,
+       "waste": 210
+      },
+      "2": {
+       "spent": 35,
+       "won": 2,
+       "lost": 6,
+       "lost_bid": 732,
+       "waste": 6
+      },
+      "5": {
+       "spent": 1,
+       "won": 1,
+       "lost": 0,
+       "lost_bid": 0,
+       "waste": 1
+      },
+      "4": {
+       "spent": 0,
+       "won": 1,
+       "lost": 3,
+       "lost_bid": 228,
+       "waste": 0
+      },
+      "7": {
+       "spent": 0,
+       "won": 0,
+       "lost": 2,
+       "lost_bid": 124,
+       "waste": 0
+      },
+      "9": {
+       "spent": 0,
+       "won": 0,
+       "lost": 1,
+       "lost_bid": 10,
+       "waste": 0
+      }
+     },
+     "biggest_bid": {
+      "week": 6,
+      "player": "Justin Jefferson",
+      "pos": "WR",
+      "bid": 422,
+      "runner_up": 217,
+      "waste": 205,
+      "contested": true,
+      "free": false,
+      "round": 1,
+      "points_started": 77.0,
+      "starts": 6
+     },
+     "biggest_waste": {
+      "week": 6,
+      "player": "Justin Jefferson",
+      "pos": "WR",
+      "bid": 422,
+      "runner_up": 217,
+      "waste": 205,
+      "contested": true,
+      "free": false,
+      "round": 1,
+      "points_started": 77.0,
+      "starts": 6
+     },
+     "worst_buy": {
+      "week": 6,
+      "player": "Justin Jefferson",
+      "pos": "WR",
+      "bid": 422,
+      "runner_up": 217,
+      "waste": 205,
+      "contested": true,
+      "free": false,
+      "round": 1,
+      "points_started": 77.0,
+      "starts": 6
+     },
+     "best_buy": {
+      "week": 1,
+      "player": "Joe Burrow",
+      "pos": "QB",
+      "bid": 169,
+      "runner_up": 11,
+      "waste": 158,
+      "contested": true,
+      "free": false,
+      "round": 3,
+      "points_started": 239.74,
+      "starts": 7
+     },
+     "shutout_weeks": [
+      2,
+      5
+     ],
+     "shutout_streak": 0,
+     "bids": 29,
+     "win_rate": 0.31,
+     "cost_per_point": 1.78,
+     "points_per_dollar": 0.56,
+     "budget_left": 2,
+     "waste_rate": 0.536
     },
     {
      "handle": "bstanley45",
@@ -1638,9 +1674,9 @@
      "lost": 8,
      "lost_bid_total": 427,
      "free_agents": 0,
-     "points_started": 198.7,
-     "points_rostered": 256.8,
-     "starts": 18,
+     "points_started": 209.6,
+     "points_rostered": 267.7,
+     "starts": 19,
      "measured_claims": 11,
      "measured_spend": 980,
      "budget_used": 980,
@@ -1841,8 +1877,8 @@
      "shutout_streak": 0,
      "bids": 19,
      "win_rate": 0.579,
-     "cost_per_point": 4.93,
-     "points_per_dollar": 0.2,
+     "cost_per_point": 4.68,
+     "points_per_dollar": 0.21,
      "budget_left": 20,
      "waste_rate": 0.373
     },
@@ -2291,16 +2327,16 @@
      "waste_solo": 62,
      "solo_spend": 62,
      "contested_spend": 730,
-     "contested_won": 5,
-     "free_claims": 10,
-     "won": 24,
+     "contested_won": 6,
+     "free_claims": 11,
+     "won": 25,
      "lost": 28,
      "lost_bid_total": 2159,
      "free_agents": 4,
-     "points_started": 427.52,
-     "points_rostered": 597.28,
-     "starts": 23,
-     "measured_claims": 23,
+     "points_started": 546.36,
+     "points_rostered": 730.24,
+     "starts": 28,
+     "measured_claims": 24,
      "measured_spend": 792,
      "budget_used": 792,
      "by_week": {
@@ -2380,12 +2416,19 @@
        "lost": 0,
        "lost_bid": 0,
        "waste": 0
+      },
+      "12": {
+       "spent": 0,
+       "won": 1,
+       "lost": 0,
+       "lost_bid": 0,
+       "waste": 0
       }
      },
      "by_pos": {
       "RB": {
        "spent": 774,
-       "won": 14,
+       "won": 15,
        "lost": 13,
        "lost_bid": 1183,
        "waste": 184
@@ -2492,7 +2535,7 @@
       },
       "2": {
        "spent": 0,
-       "won": 0,
+       "won": 1,
        "lost": 6,
        "lost_bid": 627,
        "waste": 0
@@ -2508,8 +2551,8 @@
       "contested": true,
       "free": false,
       "round": 1,
-      "points_started": 110.2,
-      "starts": 4
+      "points_started": 158.4,
+      "starts": 5
      },
      "biggest_waste": {
       "week": 7,
@@ -2521,8 +2564,8 @@
       "contested": true,
       "free": false,
       "round": 1,
-      "points_started": 110.2,
-      "starts": 4
+      "points_started": 158.4,
+      "starts": 5
      },
      "worst_buy": {
       "week": 7,
@@ -2534,8 +2577,8 @@
       "contested": true,
       "free": false,
       "round": 1,
-      "points_started": 110.2,
-      "starts": 4
+      "points_started": 158.4,
+      "starts": 5
      },
      "best_buy": {
       "week": 5,
@@ -2552,33 +2595,33 @@
      },
      "shutout_weeks": [],
      "shutout_streak": 0,
-     "bids": 52,
-     "win_rate": 0.462,
-     "cost_per_point": 1.85,
-     "points_per_dollar": 0.54,
+     "bids": 53,
+     "win_rate": 0.472,
+     "cost_per_point": 1.45,
+     "points_per_dollar": 0.69,
      "budget_left": 208,
      "waste_rate": 0.255
     },
     {
      "handle": "nelsolson",
      "name": "nelsolson",
-     "spent": 786,
-     "waste": 338,
+     "spent": 787,
+     "waste": 339,
      "waste_solo": 35,
      "solo_spend": 35,
-     "contested_spend": 751,
-     "contested_won": 8,
+     "contested_spend": 752,
+     "contested_won": 9,
      "free_claims": 7,
-     "won": 21,
-     "lost": 40,
-     "lost_bid_total": 4104,
+     "won": 22,
+     "lost": 42,
+     "lost_bid_total": 4111,
      "free_agents": 0,
-     "points_started": 312.82,
-     "points_rostered": 433.42,
-     "starts": 21,
-     "measured_claims": 19,
-     "measured_spend": 785,
-     "budget_used": 786,
+     "points_started": 390.74,
+     "points_rostered": 531.7,
+     "starts": 26,
+     "measured_claims": 21,
+     "measured_spend": 786,
+     "budget_used": 787,
      "by_week": {
       "1": {
        "spent": 0,
@@ -2650,6 +2693,13 @@
        "lost_bid": 89,
        "waste": 1
       },
+      "12": {
+       "spent": 1,
+       "won": 1,
+       "lost": 2,
+       "lost_bid": 7,
+       "waste": 1
+      },
       "2": {
        "spent": 0,
        "won": 0,
@@ -2662,16 +2712,16 @@
       "WR": {
        "spent": 357,
        "won": 9,
-       "lost": 18,
-       "lost_bid": 1596,
+       "lost": 19,
+       "lost_bid": 1599,
        "waste": 43
       },
       "RB": {
-       "spent": 281,
-       "won": 6,
-       "lost": 17,
-       "lost_bid": 2384,
-       "waste": 175
+       "spent": 282,
+       "won": 7,
+       "lost": 18,
+       "lost_bid": 2388,
+       "waste": 176
       },
       "TE": {
        "spent": 119,
@@ -2720,8 +2770,8 @@
       "3": {
        "spent": 63,
        "won": 5,
-       "lost": 5,
-       "lost_bid": 170,
+       "lost": 6,
+       "lost_bid": 174,
        "waste": 21
       },
       "13": {
@@ -2746,11 +2796,11 @@
        "waste": 0
       },
       "2": {
-       "spent": 161,
-       "won": 1,
-       "lost": 10,
-       "lost_bid": 777,
-       "waste": 19
+       "spent": 162,
+       "won": 2,
+       "lost": 11,
+       "lost_bid": 780,
+       "waste": 20
       },
       "6": {
        "spent": 140,
@@ -2791,8 +2841,8 @@
       "contested": true,
       "free": false,
       "round": 1,
-      "points_started": 0.0,
-      "starts": 0
+      "points_started": 26.3,
+      "starts": 1
      },
      "biggest_waste": {
       "week": 10,
@@ -2804,8 +2854,8 @@
       "contested": true,
       "free": false,
       "round": 1,
-      "points_started": 0.0,
-      "starts": 0
+      "points_started": 26.3,
+      "starts": 1
      },
      "worst_buy": {
       "week": 10,
@@ -2817,32 +2867,32 @@
       "contested": true,
       "free": false,
       "round": 1,
-      "points_started": 0.0,
-      "starts": 0
+      "points_started": 26.3,
+      "starts": 1
      },
      "best_buy": {
-      "week": 6,
-      "player": "Colston Loveland",
-      "pos": "TE",
-      "bid": 7,
-      "runner_up": 0,
-      "waste": 7,
-      "contested": true,
+      "week": 8,
+      "player": "Trevor Lawrence",
+      "pos": "QB",
+      "bid": 26,
+      "runner_up": null,
+      "waste": 26,
+      "contested": false,
       "free": false,
-      "round": 3,
-      "points_started": 40.8,
+      "round": 6,
+      "points_started": 64.78,
       "starts": 3
      },
      "shutout_weeks": [
       2
      ],
      "shutout_streak": 0,
-     "bids": 61,
+     "bids": 64,
      "win_rate": 0.344,
-     "cost_per_point": 2.51,
-     "points_per_dollar": 0.4,
-     "budget_left": 214,
-     "waste_rate": 0.43
+     "cost_per_point": 2.01,
+     "points_per_dollar": 0.5,
+     "budget_left": 213,
+     "waste_rate": 0.431
     },
     {
      "handle": "DipLipGator",
@@ -3942,43 +3992,43 @@
     }
    ],
    "totals": {
-    "spent": 12043,
-    "claims": 231,
-    "contested": 90,
-    "measured_claims": 215,
-    "played_through": 11,
-    "waste": 4861,
+    "spent": 12059,
+    "claims": 243,
+    "contested": 95,
+    "measured_claims": 231,
+    "played_through": 12,
+    "waste": 4867,
     "waste_solo": 812,
     "solo_spend": 812,
-    "contested_spend": 11231,
-    "free_claims": 94,
-    "failed": 274,
+    "contested_spend": 11247,
+    "free_claims": 103,
+    "failed": 287,
     "budget": 1000,
     "by_pos": {
      "WR": {
-      "spent": 5417,
-      "won": 97,
-      "lost": 134,
-      "lost_bid": 13510,
-      "waste": 2144
+      "spent": 5422,
+      "won": 100,
+      "lost": 137,
+      "lost_bid": 13513,
+      "waste": 2146
      },
      "RB": {
-      "spent": 5431,
-      "won": 79,
-      "lost": 119,
-      "lost_bid": 13800,
-      "waste": 1720
+      "spent": 5442,
+      "won": 85,
+      "lost": 128,
+      "lost_bid": 13811,
+      "waste": 1724
      },
      "QB": {
       "spent": 782,
-      "won": 25,
-      "lost": 5,
+      "won": 26,
+      "lost": 6,
       "lost_bid": 89,
       "waste": 693
      },
      "TE": {
       "spent": 413,
-      "won": 30,
+      "won": 32,
       "lost": 16,
       "lost_bid": 165,
       "waste": 304
@@ -3993,29 +4043,29 @@
       "waste": 1356
      },
      "2": {
-      "spent": 2385,
-      "won": 16,
-      "lost": 66,
-      "lost_bid": 7176,
-      "waste": 646
+      "spent": 2391,
+      "won": 20,
+      "lost": 74,
+      "lost_bid": 7179,
+      "waste": 649
      },
      "4": {
       "spent": 1104,
-      "won": 10,
-      "lost": 33,
+      "won": 12,
+      "lost": 34,
       "lost_bid": 2733,
       "waste": 374
      },
      "3": {
-      "spent": 726,
-      "won": 16,
-      "lost": 19,
-      "lost_bid": 494,
-      "waste": 451
+      "spent": 736,
+      "won": 18,
+      "lost": 23,
+      "lost_bid": 505,
+      "waste": 454
      },
      "6": {
       "spent": 454,
-      "won": 18,
+      "won": 19,
       "lost": 11,
       "lost_bid": 148,
       "waste": 357
@@ -4029,7 +4079,7 @@
      },
      "5": {
       "spent": 252,
-      "won": 16,
+      "won": 17,
       "lost": 13,
       "lost_bid": 267,
       "waste": 106
@@ -4043,7 +4093,7 @@
      },
      "8": {
       "spent": 493,
-      "won": 13,
+      "won": 14,
       "lost": 7,
       "lost_bid": 37,
       "waste": 470
@@ -4057,7 +4107,7 @@
      },
      "9": {
       "spent": 293,
-      "won": 15,
+      "won": 16,
       "lost": 10,
       "lost_bid": 208,
       "waste": 170
@@ -4161,10 +4211,314 @@
       "lost": 16,
       "lost_bid": 370,
       "waste": 78
+     },
+     "12": {
+      "spent": 16,
+      "won": 12,
+      "lost": 13,
+      "lost_bid": 14,
+      "waste": 6
      }
     }
    },
    "claims": [
+    {
+     "player_id": "11584",
+     "player": "Bucky Irving",
+     "pos": "RB",
+     "handle": "joefanelli90",
+     "bid": 10,
+     "bidders": 5,
+     "runner_up": 7,
+     "losers": [
+      {
+       "handle": "avobttam",
+       "bid": 7
+      },
+      {
+       "handle": "nelsolson",
+       "bid": 4
+      },
+      {
+       "handle": "AllBidness",
+       "bid": 0
+      },
+      {
+       "handle": "CodyPowers28",
+       "bid": 0
+      }
+     ],
+     "week": 12,
+     "round": 3,
+     "contested": true,
+     "free": false,
+     "waste": 3,
+     "waste_solo": 0,
+     "points_started": null,
+     "points_rostered": null,
+     "starts": 0,
+     "measured_weeks": 0
+    },
+    {
+     "player_id": "8137",
+     "player": "George Pickens",
+     "pos": "WR",
+     "handle": "avobttam",
+     "bid": 5,
+     "bidders": 4,
+     "runner_up": 3,
+     "losers": [
+      {
+       "handle": "nelsolson",
+       "bid": 3
+      },
+      {
+       "handle": "CodyPowers28",
+       "bid": 0
+      },
+      {
+       "handle": "AllBidness",
+       "bid": 0
+      }
+     ],
+     "week": 12,
+     "round": 2,
+     "contested": true,
+     "free": false,
+     "waste": 2,
+     "waste_solo": 0,
+     "points_started": null,
+     "points_rostered": null,
+     "starts": 0,
+     "measured_weeks": 0
+    },
+    {
+     "player_id": "12507",
+     "player": "Omarion Hampton",
+     "pos": "RB",
+     "handle": "nelsolson",
+     "bid": 1,
+     "bidders": 3,
+     "runner_up": 0,
+     "losers": [
+      {
+       "handle": "CodyPowers28",
+       "bid": 0
+      },
+      {
+       "handle": "AllBidness",
+       "bid": 0
+      }
+     ],
+     "week": 12,
+     "round": 2,
+     "contested": true,
+     "free": false,
+     "waste": 1,
+     "waste_solo": 0,
+     "points_started": null,
+     "points_rostered": null,
+     "starts": 0,
+     "measured_weeks": 0
+    },
+    {
+     "player_id": "5850",
+     "player": "Josh Jacobs",
+     "pos": "RB",
+     "handle": "ButtFumble06",
+     "bid": 0,
+     "bidders": 4,
+     "runner_up": 0,
+     "losers": [
+      {
+       "handle": "joefanelli90",
+       "bid": 0
+      },
+      {
+       "handle": "avobttam",
+       "bid": 0
+      },
+      {
+       "handle": "CodyPowers28",
+       "bid": 0
+      }
+     ],
+     "week": 12,
+     "round": 2,
+     "contested": true,
+     "free": true,
+     "waste": 0,
+     "waste_solo": 0,
+     "points_started": null,
+     "points_rostered": null,
+     "starts": 0,
+     "measured_weeks": 0
+    },
+    {
+     "player_id": "5947",
+     "player": "Jakobi Meyers",
+     "pos": "WR",
+     "handle": "CodyPowers28",
+     "bid": 0,
+     "bidders": 1,
+     "runner_up": null,
+     "losers": [],
+     "week": 12,
+     "round": 6,
+     "contested": false,
+     "free": true,
+     "waste": 0,
+     "waste_solo": 0,
+     "points_started": null,
+     "points_rostered": null,
+     "starts": 0,
+     "measured_weeks": 0
+    },
+    {
+     "player_id": "12533",
+     "player": "Jacory Croskey-Merritt",
+     "pos": "RB",
+     "handle": "CodyPowers28",
+     "bid": 0,
+     "bidders": 1,
+     "runner_up": null,
+     "losers": [],
+     "week": 12,
+     "round": 5,
+     "contested": false,
+     "free": true,
+     "waste": 0,
+     "waste_solo": 0,
+     "points_started": null,
+     "points_rostered": null,
+     "starts": 0,
+     "measured_weeks": 0
+    },
+    {
+     "player_id": "8132",
+     "player": "Tyler Allgeier",
+     "pos": "RB",
+     "handle": "CodyPowers28",
+     "bid": 0,
+     "bidders": 1,
+     "runner_up": null,
+     "losers": [],
+     "week": 12,
+     "round": 8,
+     "contested": false,
+     "free": true,
+     "waste": 0,
+     "waste_solo": 0,
+     "points_started": null,
+     "points_rostered": null,
+     "starts": 0,
+     "measured_weeks": 0
+    },
+    {
+     "player_id": "10859",
+     "player": "Sam LaPorta",
+     "pos": "TE",
+     "handle": "avobttam",
+     "bid": 0,
+     "bidders": 1,
+     "runner_up": null,
+     "losers": [],
+     "week": 12,
+     "round": 4,
+     "contested": false,
+     "free": true,
+     "waste": 0,
+     "waste_solo": 0,
+     "points_started": null,
+     "points_rostered": null,
+     "starts": 0,
+     "measured_weeks": 0
+    },
+    {
+     "player_id": "12526",
+     "player": "Tetairoa McMillan",
+     "pos": "WR",
+     "handle": "AllBidness",
+     "bid": 0,
+     "bidders": 1,
+     "runner_up": null,
+     "losers": [],
+     "week": 12,
+     "round": 2,
+     "contested": false,
+     "free": true,
+     "waste": 0,
+     "waste_solo": 0,
+     "points_started": null,
+     "points_rostered": null,
+     "starts": 0,
+     "measured_weeks": 0
+    },
+    {
+     "player_id": "9480",
+     "player": "Brenton Strange",
+     "pos": "TE",
+     "handle": "CodyPowers28",
+     "bid": 0,
+     "bidders": 1,
+     "runner_up": null,
+     "losers": [],
+     "week": 12,
+     "round": 9,
+     "contested": false,
+     "free": true,
+     "waste": 0,
+     "waste_solo": 0,
+     "points_started": null,
+     "points_rostered": null,
+     "starts": 0,
+     "measured_weeks": 0
+    },
+    {
+     "player_id": "5892",
+     "player": "David Montgomery",
+     "pos": "RB",
+     "handle": "Bustersx8",
+     "bid": 0,
+     "bidders": 1,
+     "runner_up": null,
+     "losers": [],
+     "week": 12,
+     "round": 3,
+     "contested": false,
+     "free": true,
+     "waste": 0,
+     "waste_solo": 0,
+     "points_started": null,
+     "points_rostered": null,
+     "starts": 0,
+     "measured_weeks": 0
+    },
+    {
+     "player_id": "11560",
+     "player": "Caleb Williams",
+     "pos": "QB",
+     "handle": "Bustersx8",
+     "bid": 0,
+     "bidders": 2,
+     "runner_up": 0,
+     "losers": [
+      {
+       "handle": "CodyPowers28",
+       "bid": 0
+      }
+     ],
+     "week": 12,
+     "round": 4,
+     "contested": true,
+     "free": true,
+     "waste": 0,
+     "waste_solo": 0,
+     "points_started": null,
+     "points_rostered": null,
+     "starts": 0,
+     "measured_weeks": 0
+    },
     {
      "player_id": "7547",
      "player": "Amon-Ra St. Brown",
@@ -4201,10 +4555,10 @@
      "free": false,
      "waste": 5,
      "waste_solo": 0,
-     "points_started": null,
-     "points_rostered": null,
-     "starts": 0,
-     "measured_weeks": 0
+     "points_started": 21.6,
+     "points_rostered": 21.6,
+     "starts": 1,
+     "measured_weeks": 1
     },
     {
      "player_id": "8138",
@@ -4234,10 +4588,10 @@
      "free": false,
      "waste": 69,
      "waste_solo": 0,
-     "points_started": null,
-     "points_rostered": null,
-     "starts": 0,
-     "measured_weeks": 0
+     "points_started": 19.5,
+     "points_rostered": 19.5,
+     "starts": 1,
+     "measured_weeks": 1
     },
     {
      "player_id": "10229",
@@ -4267,10 +4621,10 @@
      "free": false,
      "waste": 2,
      "waste_solo": 0,
-     "points_started": null,
-     "points_rostered": null,
+     "points_started": 0.0,
+     "points_rostered": 3.9,
      "starts": 0,
-     "measured_weeks": 0
+     "measured_weeks": 1
     },
     {
      "player_id": "8146",
@@ -4292,10 +4646,10 @@
      "free": false,
      "waste": 1,
      "waste_solo": 0,
-     "points_started": null,
-     "points_rostered": null,
+     "points_started": 0.0,
+     "points_rostered": 11.4,
      "starts": 0,
-     "measured_weeks": 0
+     "measured_weeks": 1
     },
     {
      "player_id": "11566",
@@ -4317,10 +4671,10 @@
      "free": false,
      "waste": 1,
      "waste_solo": 0,
-     "points_started": null,
-     "points_rostered": null,
-     "starts": 0,
-     "measured_weeks": 0
+     "points_started": 7.1,
+     "points_rostered": 7.1,
+     "starts": 1,
+     "measured_weeks": 1
     },
     {
      "player_id": "8150",
@@ -4346,10 +4700,10 @@
      "free": true,
      "waste": 0,
      "waste_solo": 0,
-     "points_started": null,
-     "points_rostered": null,
-     "starts": 0,
-     "measured_weeks": 0
+     "points_started": 16.5,
+     "points_rostered": 16.5,
+     "starts": 1,
+     "measured_weeks": 1
     },
     {
      "player_id": "7611",
@@ -4371,10 +4725,10 @@
      "free": true,
      "waste": 0,
      "waste_solo": 0,
-     "points_started": null,
-     "points_rostered": null,
-     "starts": 0,
-     "measured_weeks": 0
+     "points_started": 42.0,
+     "points_rostered": 42.0,
+     "starts": 1,
+     "measured_weeks": 1
     },
     {
      "player_id": "9758",
@@ -4391,10 +4745,10 @@
      "free": true,
      "waste": 0,
      "waste_solo": 0,
-     "points_started": null,
-     "points_rostered": null,
-     "starts": 0,
-     "measured_weeks": 0
+     "points_started": 28.54,
+     "points_rostered": 28.54,
+     "starts": 1,
+     "measured_weeks": 1
     },
     {
      "player_id": "12499",
@@ -4411,10 +4765,10 @@
      "free": true,
      "waste": 0,
      "waste_solo": 0,
-     "points_started": null,
-     "points_rostered": null,
+     "points_started": 0.0,
+     "points_rostered": 0.0,
      "starts": 0,
-     "measured_weeks": 0
+     "measured_weeks": 1
     },
     {
      "player_id": "5012",
@@ -4431,10 +4785,10 @@
      "free": true,
      "waste": 0,
      "waste_solo": 0,
-     "points_started": null,
-     "points_rostered": null,
+     "points_started": 0.0,
+     "points_rostered": 0.0,
      "starts": 0,
-     "measured_weeks": 0
+     "measured_weeks": 1
     },
     {
      "player_id": "3163",
@@ -4451,10 +4805,10 @@
      "free": true,
      "waste": 0,
      "waste_solo": 0,
-     "points_started": null,
-     "points_rostered": null,
-     "starts": 0,
-     "measured_weeks": 0
+     "points_started": 17.82,
+     "points_rostered": 17.82,
+     "starts": 1,
+     "measured_weeks": 1
     },
     {
      "player_id": "4866",
@@ -4471,10 +4825,10 @@
      "free": true,
      "waste": 0,
      "waste_solo": 0,
-     "points_started": null,
-     "points_rostered": null,
-     "starts": 0,
-     "measured_weeks": 0
+     "points_started": 0.7,
+     "points_rostered": 0.7,
+     "starts": 1,
+     "measured_weeks": 1
     },
     {
      "player_id": "9228",
@@ -4491,10 +4845,10 @@
      "free": true,
      "waste": 0,
      "waste_solo": 0,
-     "points_started": null,
-     "points_rostered": null,
+     "points_started": 0.0,
+     "points_rostered": 0.0,
      "starts": 0,
-     "measured_weeks": 0
+     "measured_weeks": 1
     },
     {
      "player_id": "8210",
@@ -4511,10 +4865,10 @@
      "free": true,
      "waste": 0,
      "waste_solo": 0,
-     "points_started": null,
-     "points_rostered": null,
-     "starts": 0,
-     "measured_weeks": 0
+     "points_started": 6.8,
+     "points_rostered": 6.8,
+     "starts": 1,
+     "measured_weeks": 1
     },
     {
      "player_id": "5892",
@@ -4531,10 +4885,10 @@
      "free": true,
      "waste": 0,
      "waste_solo": 0,
-     "points_started": null,
-     "points_rostered": null,
+     "points_started": 0.0,
+     "points_rostered": 0.0,
      "starts": 0,
-     "measured_weeks": 0
+     "measured_weeks": 1
     },
     {
      "player_id": "13281",
@@ -4551,10 +4905,10 @@
      "free": true,
      "waste": 0,
      "waste_solo": 0,
-     "points_started": null,
-     "points_rostered": null,
+     "points_started": 0.0,
+     "points_rostered": 0.0,
      "starts": 0,
-     "measured_weeks": 0
+     "measured_weeks": 1
     },
     {
      "player_id": "9509",
@@ -4580,10 +4934,10 @@
      "free": false,
      "waste": 151,
      "waste_solo": 0,
-     "points_started": 0.0,
-     "points_rostered": 0.0,
-     "starts": 0,
-     "measured_weeks": 1
+     "points_started": 26.3,
+     "points_rostered": 26.3,
+     "starts": 1,
+     "measured_weeks": 2
     },
     {
      "player_id": "6813",
@@ -4609,10 +4963,10 @@
      "free": false,
      "waste": 94,
      "waste_solo": 0,
-     "points_started": 6.7,
-     "points_rostered": 6.7,
-     "starts": 1,
-     "measured_weeks": 1
+     "points_started": 39.6,
+     "points_rostered": 39.6,
+     "starts": 2,
+     "measured_weeks": 2
     },
     {
      "player_id": "10236",
@@ -4632,7 +4986,7 @@
      "points_started": 0.0,
      "points_rostered": 0.0,
      "starts": 0,
-     "measured_weeks": 1
+     "measured_weeks": 2
     },
     {
      "player_id": "12491",
@@ -4652,7 +5006,7 @@
      "points_started": 0.0,
      "points_rostered": 0.0,
      "starts": 0,
-     "measured_weeks": 1
+     "measured_weeks": 2
     },
     {
      "player_id": "12507",
@@ -4669,10 +5023,10 @@
      "free": true,
      "waste": 0,
      "waste_solo": 0,
-     "points_started": 10.3,
-     "points_rostered": 10.3,
-     "starts": 1,
-     "measured_weeks": 1
+     "points_started": 30.2,
+     "points_rostered": 30.2,
+     "starts": 2,
+     "measured_weeks": 2
     },
     {
      "player_id": "11610",
@@ -4692,7 +5046,7 @@
      "points_started": 0.0,
      "points_rostered": 0.0,
      "starts": 0,
-     "measured_weeks": 1
+     "measured_weeks": 2
     },
     {
      "player_id": "421",
@@ -4712,7 +5066,7 @@
      "points_started": 0.0,
      "points_rostered": 0.0,
      "starts": 0,
-     "measured_weeks": 1
+     "measured_weeks": 2
     },
     {
      "player_id": "13279",
@@ -4735,9 +5089,9 @@
      "waste": 0,
      "waste_solo": 0,
      "points_started": 13.8,
-     "points_rostered": 13.8,
+     "points_rostered": 35.9,
      "starts": 1,
-     "measured_weeks": 1
+     "measured_weeks": 2
     },
     {
      "player_id": "1466",
@@ -4755,9 +5109,9 @@
      "waste": 0,
      "waste_solo": 0,
      "points_started": 25.4,
-     "points_rostered": 25.4,
+     "points_rostered": 36.5,
      "starts": 1,
-     "measured_weeks": 1
+     "measured_weeks": 2
     },
     {
      "player_id": "8134",
@@ -4775,9 +5129,9 @@
      "waste": 0,
      "waste_solo": 0,
      "points_started": 0.0,
-     "points_rostered": 15.3,
+     "points_rostered": 21.6,
      "starts": 0,
-     "measured_weeks": 1
+     "measured_weeks": 2
     },
     {
      "player_id": "2133",
@@ -4797,7 +5151,7 @@
      "points_started": 0.0,
      "points_rostered": 0.0,
      "starts": 0,
-     "measured_weeks": 1
+     "measured_weeks": 2
     },
     {
      "player_id": "12514",
@@ -4822,7 +5176,7 @@
      "points_started": 0.0,
      "points_rostered": 3.8,
      "starts": 0,
-     "measured_weeks": 1
+     "measured_weeks": 2
     },
     {
      "player_id": "5872",
@@ -4840,9 +5194,9 @@
      "waste": 0,
      "waste_solo": 0,
      "points_started": 7.7,
-     "points_rostered": 7.7,
+     "points_rostered": 24.6,
      "starts": 1,
-     "measured_weeks": 1
+     "measured_weeks": 2
     },
     {
      "player_id": "13274",
@@ -4862,7 +5216,7 @@
      "points_started": 0.0,
      "points_rostered": 0.0,
      "starts": 0,
-     "measured_weeks": 1
+     "measured_weeks": 2
     },
     {
      "player_id": "9502",
@@ -4882,7 +5236,7 @@
      "points_started": 0.0,
      "points_rostered": 0.0,
      "starts": 0,
-     "measured_weeks": 1
+     "measured_weeks": 2
     },
     {
      "player_id": "3214",
@@ -4902,7 +5256,7 @@
      "points_started": 0.0,
      "points_rostered": 0.0,
      "starts": 0,
-     "measured_weeks": 1
+     "measured_weeks": 2
     },
     {
      "player_id": "12518",
@@ -4927,7 +5281,7 @@
      "points_started": 0.0,
      "points_rostered": 0.0,
      "starts": 0,
-     "measured_weeks": 1
+     "measured_weeks": 2
     },
     {
      "player_id": "3163",
@@ -4947,7 +5301,7 @@
      "points_started": 0.0,
      "points_rostered": 0.0,
      "starts": 0,
-     "measured_weeks": 1
+     "measured_weeks": 2
     },
     {
      "player_id": "8138",
@@ -4988,7 +5342,7 @@
      "points_started": 38.9,
      "points_rostered": 38.9,
      "starts": 2,
-     "measured_weeks": 2
+     "measured_weeks": 3
     },
     {
      "player_id": "4217",
@@ -5018,10 +5372,10 @@
      "free": false,
      "waste": 84,
      "waste_solo": 0,
-     "points_started": 31.8,
-     "points_rostered": 31.8,
-     "starts": 2,
-     "measured_weeks": 2
+     "points_started": 45.3,
+     "points_rostered": 45.3,
+     "starts": 3,
+     "measured_weeks": 3
     },
     {
      "player_id": "10229",
@@ -5050,7 +5404,7 @@
      "points_started": 24.5,
      "points_rostered": 24.5,
      "starts": 2,
-     "measured_weeks": 2
+     "measured_weeks": 3
     },
     {
      "player_id": "8155",
@@ -5081,9 +5435,9 @@
      "waste": 11,
      "waste_solo": 0,
      "points_started": 33.8,
-     "points_rostered": 33.8,
+     "points_rostered": 36.1,
      "starts": 2,
-     "measured_weeks": 2
+     "measured_weeks": 3
     },
     {
      "player_id": "5967",
@@ -5117,10 +5471,10 @@
      "free": false,
      "waste": 4,
      "waste_solo": 0,
-     "points_started": 34.9,
-     "points_rostered": 34.9,
-     "starts": 2,
-     "measured_weeks": 2
+     "points_started": 49.1,
+     "points_rostered": 49.1,
+     "starts": 3,
+     "measured_weeks": 3
     },
     {
      "player_id": "12506",
@@ -5137,10 +5491,10 @@
      "free": false,
      "waste": 11,
      "waste_solo": 11,
-     "points_started": 16.1,
-     "points_rostered": 16.1,
-     "starts": 1,
-     "measured_weeks": 2
+     "points_started": 27.0,
+     "points_rostered": 27.0,
+     "starts": 2,
+     "measured_weeks": 3
     },
     {
      "player_id": "12481",
@@ -5157,10 +5511,10 @@
      "free": false,
      "waste": 10,
      "waste_solo": 10,
-     "points_started": 33.0,
-     "points_rostered": 33.0,
-     "starts": 2,
-     "measured_weeks": 2
+     "points_started": 40.3,
+     "points_rostered": 40.3,
+     "starts": 3,
+     "measured_weeks": 3
     },
     {
      "player_id": "12474",
@@ -5180,7 +5534,7 @@
      "points_started": 0.0,
      "points_rostered": 7.5,
      "starts": 0,
-     "measured_weeks": 2
+     "measured_weeks": 3
     },
     {
      "player_id": "12718",
@@ -5202,10 +5556,10 @@
      "free": false,
      "waste": 2,
      "waste_solo": 0,
-     "points_started": 11.1,
-     "points_rostered": 11.1,
-     "starts": 1,
-     "measured_weeks": 2
+     "points_started": 22.0,
+     "points_rostered": 22.0,
+     "starts": 2,
+     "measured_weeks": 3
     },
     {
      "player_id": "6130",
@@ -5225,7 +5579,7 @@
      "points_started": 0.0,
      "points_rostered": 0.3,
      "starts": 0,
-     "measured_weeks": 2
+     "measured_weeks": 3
     },
     {
      "player_id": "9758",
@@ -5245,7 +5599,7 @@
      "points_started": 0.0,
      "points_rostered": 0.0,
      "starts": 0,
-     "measured_weeks": 2
+     "measured_weeks": 3
     },
     {
      "player_id": "11625",
@@ -5265,7 +5619,7 @@
      "points_started": 0.0,
      "points_rostered": 13.9,
      "starts": 0,
-     "measured_weeks": 2
+     "measured_weeks": 3
     },
     {
      "player_id": "6806",
@@ -5285,7 +5639,7 @@
      "points_started": 0.0,
      "points_rostered": 0.0,
      "starts": 0,
-     "measured_weeks": 2
+     "measured_weeks": 3
     },
     {
      "player_id": "12507",
@@ -5302,10 +5656,10 @@
      "free": true,
      "waste": 0,
      "waste_solo": 0,
-     "points_started": 10.3,
-     "points_rostered": 10.3,
-     "starts": 1,
-     "measured_weeks": 2
+     "points_started": 30.2,
+     "points_rostered": 30.2,
+     "starts": 2,
+     "measured_weeks": 3
     },
     {
      "player_id": "9500",
@@ -5323,9 +5677,9 @@
      "waste": 0,
      "waste_solo": 0,
      "points_started": 9.9,
-     "points_rostered": 25.2,
+     "points_rostered": 27.5,
      "starts": 1,
-     "measured_weeks": 2
+     "measured_weeks": 3
     },
     {
      "player_id": "12501",
@@ -5375,10 +5729,10 @@
      "free": false,
      "waste": 20,
      "waste_solo": 0,
-     "points_started": 44.4,
-     "points_rostered": 44.4,
-     "starts": 2,
-     "measured_weeks": 3
+     "points_started": 49.3,
+     "points_rostered": 49.3,
+     "starts": 3,
+     "measured_weeks": 4
     },
     {
      "player_id": "8112",
@@ -5420,10 +5774,10 @@
      "free": false,
      "waste": 19,
      "waste_solo": 0,
-     "points_started": 28.7,
-     "points_rostered": 28.7,
-     "starts": 2,
-     "measured_weeks": 3
+     "points_started": 45.5,
+     "points_rostered": 45.5,
+     "starts": 3,
+     "measured_weeks": 4
     },
     {
      "player_id": "5859",
@@ -5468,7 +5822,7 @@
      "points_started": 4.7,
      "points_rostered": 4.7,
      "starts": 1,
-     "measured_weeks": 3
+     "measured_weeks": 4
     },
     {
      "player_id": "9997",
@@ -5502,10 +5856,10 @@
      "free": false,
      "waste": 4,
      "waste_solo": 0,
-     "points_started": 27.8,
-     "points_rostered": 33.1,
-     "starts": 2,
-     "measured_weeks": 3
+     "points_started": 49.8,
+     "points_rostered": 55.1,
+     "starts": 3,
+     "measured_weeks": 4
     },
     {
      "player_id": "7523",
@@ -5522,10 +5876,10 @@
      "free": false,
      "waste": 26,
      "waste_solo": 26,
-     "points_started": 48.36,
-     "points_rostered": 63.1,
-     "starts": 2,
-     "measured_weeks": 3
+     "points_started": 64.78,
+     "points_rostered": 79.52,
+     "starts": 3,
+     "measured_weeks": 4
     },
     {
      "player_id": "8134",
@@ -5545,7 +5899,7 @@
      "points_started": 0.0,
      "points_rostered": 0.0,
      "starts": 0,
-     "measured_weeks": 3
+     "measured_weeks": 4
     },
     {
      "player_id": "9756",
@@ -5565,7 +5919,7 @@
      "points_started": 0.0,
      "points_rostered": 0.0,
      "starts": 0,
-     "measured_weeks": 3
+     "measured_weeks": 4
     },
     {
      "player_id": "12499",
@@ -5585,7 +5939,7 @@
      "points_started": 0.0,
      "points_rostered": 0.0,
      "starts": 0,
-     "measured_weeks": 3
+     "measured_weeks": 4
     },
     {
      "player_id": "9501",
@@ -5605,7 +5959,7 @@
      "points_started": 16.6,
      "points_rostered": 16.6,
      "starts": 2,
-     "measured_weeks": 3
+     "measured_weeks": 4
     },
     {
      "player_id": "10859",
@@ -5630,7 +5984,7 @@
      "points_started": 19.0,
      "points_rostered": 19.0,
      "starts": 3,
-     "measured_weeks": 3
+     "measured_weeks": 4
     },
     {
      "player_id": "4046",
@@ -5648,9 +6002,9 @@
      "waste": 1,
      "waste_solo": 1,
      "points_started": 30.96,
-     "points_rostered": 96.86,
+     "points_rostered": 104.02,
      "starts": 1,
-     "measured_weeks": 3
+     "measured_weeks": 4
     },
     {
      "player_id": "5947",
@@ -5670,7 +6024,7 @@
      "points_started": 0.0,
      "points_rostered": 0.0,
      "starts": 0,
-     "measured_weeks": 3
+     "measured_weeks": 4
     },
     {
      "player_id": "13296",
@@ -5690,7 +6044,7 @@
      "points_started": 23.1,
      "points_rostered": 23.1,
      "starts": 2,
-     "measured_weeks": 3
+     "measured_weeks": 4
     },
     {
      "player_id": "11729",
@@ -5708,9 +6062,9 @@
      "waste": 0,
      "waste_solo": 0,
      "points_started": 0.0,
-     "points_rostered": 11.2,
+     "points_rostered": 14.7,
      "starts": 0,
-     "measured_weeks": 3
+     "measured_weeks": 4
     },
     {
      "player_id": "6806",
@@ -5730,7 +6084,7 @@
      "points_started": 0.0,
      "points_rostered": 0.0,
      "starts": 0,
-     "measured_weeks": 3
+     "measured_weeks": 4
     },
     {
      "player_id": "6804",
@@ -5748,9 +6102,9 @@
      "waste": 0,
      "waste_solo": 0,
      "points_started": 12.8,
-     "points_rostered": 54.98,
+     "points_rostered": 65.6,
      "starts": 1,
-     "measured_weeks": 3
+     "measured_weeks": 4
     },
     {
      "player_id": "11624",
@@ -5770,7 +6124,7 @@
      "points_started": 0.0,
      "points_rostered": 10.8,
      "starts": 0,
-     "measured_weeks": 3
+     "measured_weeks": 4
     },
     {
      "player_id": "13301",
@@ -5788,9 +6142,9 @@
      "waste": 0,
      "waste_solo": 0,
      "points_started": 17.7,
-     "points_rostered": 38.9,
+     "points_rostered": 46.1,
      "starts": 2,
-     "measured_weeks": 3
+     "measured_weeks": 4
     },
     {
      "player_id": "9221",
@@ -5828,10 +6182,10 @@
      "free": false,
      "waste": 79,
      "waste_solo": 0,
-     "points_started": 110.2,
-     "points_rostered": 110.2,
-     "starts": 4,
-     "measured_weeks": 4
+     "points_started": 158.4,
+     "points_rostered": 158.4,
+     "starts": 5,
+     "measured_weeks": 5
     },
     {
      "player_id": "8228",
@@ -5870,9 +6224,9 @@
      "waste": 3,
      "waste_solo": 0,
      "points_started": 35.3,
-     "points_rostered": 35.3,
+     "points_rostered": 40.9,
      "starts": 3,
-     "measured_weeks": 4
+     "measured_weeks": 5
     },
     {
      "player_id": "12490",
@@ -5917,7 +6271,7 @@
      "points_started": 67.4,
      "points_rostered": 67.4,
      "starts": 4,
-     "measured_weeks": 4
+     "measured_weeks": 5
     },
     {
      "player_id": "4983",
@@ -5935,9 +6289,9 @@
      "waste": 51,
      "waste_solo": 51,
      "points_started": 65.7,
-     "points_rostered": 65.7,
+     "points_rostered": 69.2,
      "starts": 4,
-     "measured_weeks": 4
+     "measured_weeks": 5
     },
     {
      "player_id": "12514",
@@ -5970,7 +6324,7 @@
      "points_started": 6.9,
      "points_rostered": 6.9,
      "starts": 1,
-     "measured_weeks": 4
+     "measured_weeks": 5
     },
     {
      "player_id": "5967",
@@ -5995,7 +6349,7 @@
      "points_started": 28.7,
      "points_rostered": 28.7,
      "starts": 1,
-     "measured_weeks": 4
+     "measured_weeks": 5
     },
     {
      "player_id": "13345",
@@ -6017,10 +6371,10 @@
      "free": false,
      "waste": 8,
      "waste_solo": 0,
-     "points_started": 74.1,
-     "points_rostered": 74.1,
-     "starts": 3,
-     "measured_weeks": 4
+     "points_started": 89.3,
+     "points_rostered": 89.3,
+     "starts": 4,
+     "measured_weeks": 5
     },
     {
      "player_id": "11576",
@@ -6049,7 +6403,7 @@
      "points_started": 28.7,
      "points_rostered": 34.3,
      "starts": 2,
-     "measured_weeks": 4
+     "measured_weeks": 5
     },
     {
      "player_id": "13296",
@@ -6069,7 +6423,7 @@
      "points_started": 0.0,
      "points_rostered": 0.0,
      "starts": 0,
-     "measured_weeks": 4
+     "measured_weeks": 5
     },
     {
      "player_id": "8408",
@@ -6089,7 +6443,7 @@
      "points_started": 2.0,
      "points_rostered": 8.2,
      "starts": 1,
-     "measured_weeks": 4
+     "measured_weeks": 5
     },
     {
      "player_id": "96",
@@ -6114,7 +6468,7 @@
      "points_started": 0.0,
      "points_rostered": 0.0,
      "starts": 0,
-     "measured_weeks": 4
+     "measured_weeks": 5
     },
     {
      "player_id": "13346",
@@ -6134,7 +6488,7 @@
      "points_started": 25.5,
      "points_rostered": 25.5,
      "starts": 2,
-     "measured_weeks": 4
+     "measured_weeks": 5
     },
     {
      "player_id": "11635",
@@ -6154,7 +6508,7 @@
      "points_started": 12.6,
      "points_rostered": 12.6,
      "starts": 1,
-     "measured_weeks": 4
+     "measured_weeks": 5
     },
     {
      "player_id": "9228",
@@ -6174,7 +6528,7 @@
      "points_started": 0.0,
      "points_rostered": 12.36,
      "starts": 0,
-     "measured_weeks": 4
+     "measured_weeks": 5
     },
     {
      "player_id": "4046",
@@ -6199,7 +6553,7 @@
      "points_started": 0.0,
      "points_rostered": 31.44,
      "starts": 0,
-     "measured_weeks": 4
+     "measured_weeks": 5
     },
     {
      "player_id": "8122",
@@ -6219,7 +6573,7 @@
      "points_started": 0.0,
      "points_rostered": 0.0,
      "starts": 0,
-     "measured_weeks": 4
+     "measured_weeks": 5
     },
     {
      "player_id": "8126",
@@ -6244,7 +6598,7 @@
      "points_started": 15.7,
      "points_rostered": 15.7,
      "starts": 1,
-     "measured_weeks": 4
+     "measured_weeks": 5
     },
     {
      "player_id": "13424",
@@ -6264,7 +6618,7 @@
      "points_started": 0.0,
      "points_rostered": 2.9,
      "starts": 0,
-     "measured_weeks": 4
+     "measured_weeks": 5
     },
     {
      "player_id": "13150",
@@ -6284,7 +6638,7 @@
      "points_started": 0.0,
      "points_rostered": 3.9,
      "starts": 0,
-     "measured_weeks": 4
+     "measured_weeks": 5
     },
     {
      "player_id": "13337",
@@ -6301,10 +6655,10 @@
      "free": true,
      "waste": 0,
      "waste_solo": 0,
-     "points_started": 59.4,
-     "points_rostered": 94.1,
-     "starts": 2,
-     "measured_weeks": 4
+     "points_started": 79.0,
+     "points_rostered": 113.7,
+     "starts": 3,
+     "measured_weeks": 5
     },
     {
      "player_id": "12634",
@@ -6324,7 +6678,7 @@
      "points_started": 0.0,
      "points_rostered": 0.0,
      "starts": 0,
-     "measured_weeks": 4
+     "measured_weeks": 5
     },
     {
      "player_id": "7553",
@@ -6344,7 +6698,7 @@
      "points_started": 0.0,
      "points_rostered": 0.0,
      "starts": 0,
-     "measured_weeks": 4
+     "measured_weeks": 5
     },
     {
      "player_id": "11559",
@@ -6364,7 +6718,7 @@
      "points_started": 0.0,
      "points_rostered": 0.0,
      "starts": 0,
-     "measured_weeks": 4
+     "measured_weeks": 5
     },
     {
      "player_id": "4950",
@@ -6384,7 +6738,7 @@
      "points_started": 0.0,
      "points_rostered": 0.0,
      "starts": 0,
-     "measured_weeks": 4
+     "measured_weeks": 5
     },
     {
      "player_id": "9509",
@@ -6433,7 +6787,7 @@
      "points_started": 69.2,
      "points_rostered": 69.2,
      "starts": 4,
-     "measured_weeks": 5
+     "measured_weeks": 6
     },
     {
      "player_id": "6794",
@@ -6463,10 +6817,10 @@
      "free": false,
      "waste": 205,
      "waste_solo": 0,
-     "points_started": 61.6,
-     "points_rostered": 61.6,
-     "starts": 5,
-     "measured_weeks": 5
+     "points_started": 77.0,
+     "points_rostered": 77.0,
+     "starts": 6,
+     "measured_weeks": 6
     },
     {
      "player_id": "9997",
@@ -6511,7 +6865,7 @@
      "points_started": 27.7,
      "points_rostered": 27.7,
      "starts": 2,
-     "measured_weeks": 5
+     "measured_weeks": 6
     },
     {
      "player_id": "8155",
@@ -6544,7 +6898,7 @@
      "points_started": 11.7,
      "points_rostered": 11.7,
      "starts": 1,
-     "measured_weeks": 5
+     "measured_weeks": 6
     },
     {
      "player_id": "12474",
@@ -6577,7 +6931,7 @@
      "points_started": 9.1,
      "points_rostered": 9.1,
      "starts": 1,
-     "measured_weeks": 5
+     "measured_weeks": 6
     },
     {
      "player_id": "12512",
@@ -6594,10 +6948,10 @@
      "free": false,
      "waste": 26,
      "waste_solo": 26,
-     "points_started": 28.9,
-     "points_rostered": 51.9,
-     "starts": 2,
-     "measured_weeks": 5
+     "points_started": 37.5,
+     "points_rostered": 60.5,
+     "starts": 3,
+     "measured_weeks": 6
     },
     {
      "player_id": "11655",
@@ -6622,7 +6976,7 @@
      "points_started": 8.7,
      "points_rostered": 8.7,
      "starts": 1,
-     "measured_weeks": 5
+     "measured_weeks": 6
     },
     {
      "player_id": "13276",
@@ -6655,7 +7009,7 @@
      "points_started": 0.0,
      "points_rostered": 36.3,
      "starts": 0,
-     "measured_weeks": 5
+     "measured_weeks": 6
     },
     {
      "player_id": "8116",
@@ -6675,7 +7029,7 @@
      "points_started": 0.0,
      "points_rostered": 0.0,
      "starts": 0,
-     "measured_weeks": 5
+     "measured_weeks": 6
     },
     {
      "player_id": "7002",
@@ -6695,7 +7049,7 @@
      "points_started": 1.7,
      "points_rostered": 1.7,
      "starts": 1,
-     "measured_weeks": 5
+     "measured_weeks": 6
     },
     {
      "player_id": "12517",
@@ -6718,9 +7072,9 @@
      "waste": 7,
      "waste_solo": 0,
      "points_started": 40.8,
-     "points_rostered": 52.7,
+     "points_rostered": 52.2,
      "starts": 3,
-     "measured_weeks": 5
+     "measured_weeks": 6
     },
     {
      "player_id": "11563",
@@ -6740,7 +7094,7 @@
      "points_started": 0.0,
      "points_rostered": 0.0,
      "starts": 0,
-     "measured_weeks": 5
+     "measured_weeks": 6
     },
     {
      "player_id": "12507",
@@ -6765,7 +7119,7 @@
      "points_started": 4.7,
      "points_rostered": 4.7,
      "starts": 1,
-     "measured_weeks": 5
+     "measured_weeks": 6
     },
     {
      "player_id": "9757",
@@ -6785,7 +7139,7 @@
      "points_started": 5.8,
      "points_rostered": 5.8,
      "starts": 1,
-     "measured_weeks": 5
+     "measured_weeks": 6
     },
     {
      "player_id": "2197",
@@ -6805,7 +7159,7 @@
      "points_started": 0.0,
      "points_rostered": 0.0,
      "starts": 0,
-     "measured_weeks": 5
+     "measured_weeks": 6
     },
     {
      "player_id": "12536",
@@ -6825,7 +7179,7 @@
      "points_started": 0.0,
      "points_rostered": 1.7,
      "starts": 0,
-     "measured_weeks": 5
+     "measured_weeks": 6
     },
     {
      "player_id": "5844",
@@ -6842,10 +7196,10 @@
      "free": true,
      "waste": 0,
      "waste_solo": 0,
-     "points_started": 48.1,
-     "points_rostered": 48.1,
-     "starts": 4,
-     "measured_weeks": 5
+     "points_started": 66.4,
+     "points_rostered": 66.4,
+     "starts": 5,
+     "measured_weeks": 6
     },
     {
      "player_id": "3214",
@@ -6865,7 +7219,7 @@
      "points_started": 0.0,
      "points_rostered": 0.0,
      "starts": 0,
-     "measured_weeks": 5
+     "measured_weeks": 6
     },
     {
      "player_id": "9508",
@@ -6885,7 +7239,7 @@
      "points_started": 0.0,
      "points_rostered": 0.0,
      "starts": 0,
-     "measured_weeks": 5
+     "measured_weeks": 6
     },
     {
      "player_id": "9754",
@@ -6905,7 +7259,7 @@
      "points_started": 0.0,
      "points_rostered": 0.0,
      "starts": 0,
-     "measured_weeks": 5
+     "measured_weeks": 6
     },
     {
      "player_id": "7021",
@@ -6925,7 +7279,7 @@
      "points_started": 26.2,
      "points_rostered": 26.2,
      "starts": 2,
-     "measured_weeks": 5
+     "measured_weeks": 6
     },
     {
      "player_id": "2306",
@@ -6945,7 +7299,7 @@
      "points_started": 0.0,
      "points_rostered": 0.0,
      "starts": 0,
-     "measured_weeks": 5
+     "measured_weeks": 6
     },
     {
      "player_id": "11647",
@@ -6970,7 +7324,7 @@
      "points_started": 0.0,
      "points_rostered": 0.0,
      "starts": 0,
-     "measured_weeks": 5
+     "measured_weeks": 6
     },
     {
      "player_id": "5045",
@@ -6990,7 +7344,7 @@
      "points_started": 7.5,
      "points_rostered": 16.8,
      "starts": 1,
-     "measured_weeks": 5
+     "measured_weeks": 6
     },
     {
      "player_id": "8129",
@@ -7010,7 +7364,7 @@
      "points_started": 0.0,
      "points_rostered": 11.8,
      "starts": 0,
-     "measured_weeks": 5
+     "measured_weeks": 6
     },
     {
      "player_id": "4454",
@@ -7035,7 +7389,7 @@
      "points_started": 7.8,
      "points_rostered": 7.8,
      "starts": 2,
-     "measured_weeks": 5
+     "measured_weeks": 6
     },
     {
      "player_id": "11637",
@@ -7055,7 +7409,7 @@
      "points_started": 0.0,
      "points_rostered": 0.0,
      "starts": 0,
-     "measured_weeks": 5
+     "measured_weeks": 6
     },
     {
      "player_id": "12526",
@@ -7097,10 +7451,10 @@
      "free": false,
      "waste": 201,
      "waste_solo": 0,
-     "points_started": 75.6,
-     "points_rostered": 75.6,
-     "starts": 6,
-     "measured_weeks": 6
+     "points_started": 89.3,
+     "points_rostered": 89.3,
+     "starts": 7,
+     "measured_weeks": 7
     },
     {
      "player_id": "5859",
@@ -7133,7 +7487,7 @@
      "points_started": 13.5,
      "points_rostered": 13.5,
      "starts": 2,
-     "measured_weeks": 6
+     "measured_weeks": 7
     },
     {
      "player_id": "8155",
@@ -7174,7 +7528,7 @@
      "points_started": 0.0,
      "points_rostered": 0.0,
      "starts": 0,
-     "measured_weeks": 6
+     "measured_weeks": 7
     },
     {
      "player_id": "13274",
@@ -7199,7 +7553,7 @@
      "points_started": 13.7,
      "points_rostered": 39.4,
      "starts": 2,
-     "measured_weeks": 6
+     "measured_weeks": 7
     },
     {
      "player_id": "8126",
@@ -7228,7 +7582,7 @@
      "points_started": 5.2,
      "points_rostered": 5.2,
      "starts": 1,
-     "measured_weeks": 6
+     "measured_weeks": 7
     },
     {
      "player_id": "7002",
@@ -7253,7 +7607,7 @@
      "points_started": 0.0,
      "points_rostered": 0.0,
      "starts": 1,
-     "measured_weeks": 6
+     "measured_weeks": 7
     },
     {
      "player_id": "8154",
@@ -7273,7 +7627,7 @@
      "points_started": 0.0,
      "points_rostered": 3.0,
      "starts": 0,
-     "measured_weeks": 6
+     "measured_weeks": 7
     },
     {
      "player_id": "11560",
@@ -7293,7 +7647,7 @@
      "points_started": 79.72,
      "points_rostered": 95.7,
      "starts": 4,
-     "measured_weeks": 6
+     "measured_weeks": 7
     },
     {
      "player_id": "7021",
@@ -7313,7 +7667,7 @@
      "points_started": 0.0,
      "points_rostered": 0.0,
      "starts": 0,
-     "measured_weeks": 6
+     "measured_weeks": 7
     },
     {
      "player_id": "11628",
@@ -7333,7 +7687,7 @@
      "points_started": 0.0,
      "points_rostered": 14.0,
      "starts": 0,
-     "measured_weeks": 6
+     "measured_weeks": 7
     },
     {
      "player_id": "7039",
@@ -7353,7 +7707,7 @@
      "points_started": 0.0,
      "points_rostered": 0.0,
      "starts": 0,
-     "measured_weeks": 6
+     "measured_weeks": 7
     },
     {
      "player_id": "9757",
@@ -7373,7 +7727,7 @@
      "points_started": 0.0,
      "points_rostered": 0.0,
      "starts": 0,
-     "measured_weeks": 6
+     "measured_weeks": 7
     },
     {
      "player_id": "11625",
@@ -7393,7 +7747,7 @@
      "points_started": 0.0,
      "points_rostered": 13.9,
      "starts": 1,
-     "measured_weeks": 6
+     "measured_weeks": 7
     },
     {
      "player_id": "12504",
@@ -7413,7 +7767,7 @@
      "points_started": 0.0,
      "points_rostered": 0.0,
      "starts": 0,
-     "measured_weeks": 6
+     "measured_weeks": 7
     },
     {
      "player_id": "12542",
@@ -7433,7 +7787,7 @@
      "points_started": 0.0,
      "points_rostered": 0.0,
      "starts": 0,
-     "measured_weeks": 6
+     "measured_weeks": 7
     },
     {
      "player_id": "13150",
@@ -7453,7 +7807,7 @@
      "points_started": 0.0,
      "points_rostered": 0.0,
      "starts": 0,
-     "measured_weeks": 6
+     "measured_weeks": 7
     },
     {
      "player_id": "13301",
@@ -7478,7 +7832,7 @@
      "points_started": 0.0,
      "points_rostered": 0.0,
      "starts": 0,
-     "measured_weeks": 6
+     "measured_weeks": 7
     },
     {
      "player_id": "11068",
@@ -7498,7 +7852,7 @@
      "points_started": 0.0,
      "points_rostered": 0.0,
      "starts": 0,
-     "measured_weeks": 6
+     "measured_weeks": 7
     },
     {
      "player_id": "10236",
@@ -7523,7 +7877,7 @@
      "points_started": 10.8,
      "points_rostered": 10.8,
      "starts": 1,
-     "measured_weeks": 6
+     "measured_weeks": 7
     },
     {
      "player_id": "6794",
@@ -7556,7 +7910,7 @@
      "points_started": 18.8,
      "points_rostered": 18.8,
      "starts": 1,
-     "measured_weeks": 7
+     "measured_weeks": 8
     },
     {
      "player_id": "6804",
@@ -7576,7 +7930,7 @@
      "points_started": 22.24,
      "points_rostered": 72.48,
      "starts": 1,
-     "measured_weeks": 7
+     "measured_weeks": 8
     },
     {
      "player_id": "8228",
@@ -7637,7 +7991,7 @@
      "points_started": 63.3,
      "points_rostered": 63.3,
      "starts": 3,
-     "measured_weeks": 7
+     "measured_weeks": 8
     },
     {
      "player_id": "11637",
@@ -7666,7 +8020,7 @@
      "points_started": 7.7,
      "points_rostered": 7.7,
      "starts": 1,
-     "measured_weeks": 7
+     "measured_weeks": 8
     },
     {
      "player_id": "3198",
@@ -7704,10 +8058,10 @@
      "free": false,
      "waste": 64,
      "waste_solo": 0,
-     "points_started": 89.58,
-     "points_rostered": 89.58,
-     "starts": 7,
-     "measured_weeks": 7
+     "points_started": 99.18,
+     "points_rostered": 99.18,
+     "starts": 8,
+     "measured_weeks": 8
     },
     {
      "player_id": "11635",
@@ -7740,7 +8094,7 @@
      "points_started": 0.0,
      "points_rostered": 2.7,
      "starts": 0,
-     "measured_weeks": 7
+     "measured_weeks": 8
     },
     {
      "player_id": "8183",
@@ -7765,7 +8119,7 @@
      "points_started": 148.68,
      "points_rostered": 148.68,
      "starts": 6,
-     "measured_weeks": 7
+     "measured_weeks": 8
     },
     {
      "player_id": "7611",
@@ -7798,7 +8152,7 @@
      "points_started": 71.9,
      "points_rostered": 71.9,
      "starts": 6,
-     "measured_weeks": 7
+     "measured_weeks": 8
     },
     {
      "player_id": "11577",
@@ -7827,7 +8181,7 @@
      "points_started": 0.0,
      "points_rostered": 8.3,
      "starts": 0,
-     "measured_weeks": 7
+     "measured_weeks": 8
     },
     {
      "player_id": "11624",
@@ -7860,7 +8214,7 @@
      "points_started": 18.4,
      "points_rostered": 18.4,
      "starts": 2,
-     "measured_weeks": 7
+     "measured_weeks": 8
     },
     {
      "player_id": "11783",
@@ -7880,7 +8234,7 @@
      "points_started": 26.4,
      "points_rostered": 81.6,
      "starts": 3,
-     "measured_weeks": 7
+     "measured_weeks": 8
     },
     {
      "player_id": "11435",
@@ -7900,7 +8254,7 @@
      "points_started": 36.9,
      "points_rostered": 36.9,
      "starts": 3,
-     "measured_weeks": 7
+     "measured_weeks": 8
     },
     {
      "player_id": "3271",
@@ -7920,7 +8274,7 @@
      "points_started": 13.3,
      "points_rostered": 25.6,
      "starts": 1,
-     "measured_weeks": 7
+     "measured_weeks": 8
     },
     {
      "player_id": "7553",
@@ -7940,7 +8294,7 @@
      "points_started": 0.0,
      "points_rostered": 0.0,
      "starts": 0,
-     "measured_weeks": 7
+     "measured_weeks": 8
     },
     {
      "player_id": "11630",
@@ -7965,7 +8319,7 @@
      "points_started": 0.0,
      "points_rostered": 0.0,
      "starts": 1,
-     "measured_weeks": 7
+     "measured_weeks": 8
     },
     {
      "player_id": "1479",
@@ -7985,7 +8339,7 @@
      "points_started": 31.8,
      "points_rostered": 52.1,
      "starts": 3,
-     "measured_weeks": 7
+     "measured_weeks": 8
     },
     {
      "player_id": "13264",
@@ -8005,7 +8359,7 @@
      "points_started": 0.0,
      "points_rostered": 0.0,
      "starts": 0,
-     "measured_weeks": 7
+     "measured_weeks": 8
     },
     {
      "player_id": "3257",
@@ -8025,7 +8379,7 @@
      "points_started": 31.28,
      "points_rostered": 31.28,
      "starts": 1,
-     "measured_weeks": 7
+     "measured_weeks": 8
     },
     {
      "player_id": "3321",
@@ -8045,7 +8399,7 @@
      "points_started": 0.0,
      "points_rostered": 0.0,
      "starts": 0,
-     "measured_weeks": 7
+     "measured_weeks": 8
     },
     {
      "player_id": "5844",
@@ -8065,7 +8419,7 @@
      "points_started": 1.7,
      "points_rostered": 1.7,
      "starts": 1,
-     "measured_weeks": 7
+     "measured_weeks": 8
     },
     {
      "player_id": "6427",
@@ -8085,7 +8439,7 @@
      "points_started": 0.0,
      "points_rostered": 0.0,
      "starts": 0,
-     "measured_weeks": 7
+     "measured_weeks": 8
     },
     {
      "player_id": "11571",
@@ -8105,7 +8459,7 @@
      "points_started": 0.0,
      "points_rostered": 0.0,
      "starts": 0,
-     "measured_weeks": 7
+     "measured_weeks": 8
     },
     {
      "player_id": "9508",
@@ -8125,7 +8479,7 @@
      "points_started": 0.0,
      "points_rostered": 0.0,
      "starts": 0,
-     "measured_weeks": 7
+     "measured_weeks": 8
     },
     {
      "player_id": "5995",
@@ -8145,7 +8499,7 @@
      "points_started": 0.0,
      "points_rostered": 9.8,
      "starts": 0,
-     "measured_weeks": 7
+     "measured_weeks": 8
     },
     {
      "player_id": "5849",
@@ -8165,7 +8519,7 @@
      "points_started": 0.0,
      "points_rostered": 20.26,
      "starts": 0,
-     "measured_weeks": 7
+     "measured_weeks": 8
     },
     {
      "player_id": "11647",
@@ -8185,7 +8539,7 @@
      "points_started": 0.0,
      "points_rostered": 0.0,
      "starts": 0,
-     "measured_weeks": 7
+     "measured_weeks": 8
     },
     {
      "player_id": "7049",
@@ -8205,7 +8559,7 @@
      "points_started": 0.0,
      "points_rostered": 0.0,
      "starts": 0,
-     "measured_weeks": 7
+     "measured_weeks": 8
     },
     {
      "player_id": "7547",
@@ -8266,7 +8620,7 @@
      "points_started": 122.3,
      "points_rostered": 122.3,
      "starts": 7,
-     "measured_weeks": 8
+     "measured_weeks": 9
     },
     {
      "player_id": "13287",
@@ -8323,7 +8677,7 @@
      "points_started": 11.0,
      "points_rostered": 11.0,
      "starts": 3,
-     "measured_weeks": 8
+     "measured_weeks": 9
     },
     {
      "player_id": "12495",
@@ -8353,10 +8707,10 @@
      "free": false,
      "waste": 109,
      "waste_solo": 0,
-     "points_started": 79.9,
-     "points_rostered": 88.6,
-     "starts": 6,
-     "measured_weeks": 8
+     "points_started": 98.2,
+     "points_rostered": 106.9,
+     "starts": 7,
+     "measured_weeks": 9
     },
     {
      "player_id": "2216",
@@ -8386,10 +8740,10 @@
      "free": false,
      "waste": 1,
      "waste_solo": 0,
-     "points_started": 74.2,
-     "points_rostered": 74.2,
-     "starts": 4,
-     "measured_weeks": 8
+     "points_started": 80.1,
+     "points_rostered": 80.1,
+     "starts": 5,
+     "measured_weeks": 9
     },
     {
      "player_id": "13330",
@@ -8422,7 +8776,7 @@
      "points_started": 0.3,
      "points_rostered": 0.3,
      "starts": 2,
-     "measured_weeks": 8
+     "measured_weeks": 9
     },
     {
      "player_id": "13281",
@@ -8442,7 +8796,7 @@
      "points_started": 0.0,
      "points_rostered": 0.0,
      "starts": 0,
-     "measured_weeks": 8
+     "measured_weeks": 9
     },
     {
      "player_id": "8136",
@@ -8467,7 +8821,7 @@
      "points_started": 30.1,
      "points_rostered": 45.8,
      "starts": 4,
-     "measured_weeks": 8
+     "measured_weeks": 9
     },
     {
      "player_id": "11643",
@@ -8487,7 +8841,7 @@
      "points_started": 0.0,
      "points_rostered": 1.8,
      "starts": 0,
-     "measured_weeks": 8
+     "measured_weeks": 9
     },
     {
      "player_id": "8154",
@@ -8512,7 +8866,7 @@
      "points_started": 27.3,
      "points_rostered": 27.3,
      "starts": 2,
-     "measured_weeks": 8
+     "measured_weeks": 9
     },
     {
      "player_id": "8188",
@@ -8532,7 +8886,7 @@
      "points_started": 0.0,
      "points_rostered": 0.0,
      "starts": 0,
-     "measured_weeks": 8
+     "measured_weeks": 9
     },
     {
      "player_id": "12048",
@@ -8552,7 +8906,7 @@
      "points_started": 0.0,
      "points_rostered": 0.0,
      "starts": 0,
-     "measured_weeks": 8
+     "measured_weeks": 9
     },
     {
      "player_id": "7567",
@@ -8577,7 +8931,7 @@
      "points_started": 19.9,
      "points_rostered": 28.7,
      "starts": 3,
-     "measured_weeks": 8
+     "measured_weeks": 9
     },
     {
      "player_id": "11603",
@@ -8597,7 +8951,7 @@
      "points_started": 0.0,
      "points_rostered": 0.0,
      "starts": 0,
-     "measured_weeks": 8
+     "measured_weeks": 9
     },
     {
      "player_id": "11435",
@@ -8622,7 +8976,7 @@
      "points_started": 0.0,
      "points_rostered": 0.0,
      "starts": 0,
-     "measured_weeks": 8
+     "measured_weeks": 9
     },
     {
      "player_id": "6149",
@@ -8642,7 +8996,7 @@
      "points_started": 0.0,
      "points_rostered": 0.0,
      "starts": 0,
-     "measured_weeks": 8
+     "measured_weeks": 9
     },
     {
      "player_id": "11564",
@@ -8662,7 +9016,7 @@
      "points_started": 194.6,
      "points_rostered": 194.6,
      "starts": 7,
-     "measured_weeks": 8
+     "measured_weeks": 9
     },
     {
      "player_id": "12487",
@@ -8682,7 +9036,7 @@
      "points_started": 0.0,
      "points_rostered": 0.0,
      "starts": 0,
-     "measured_weeks": 8
+     "measured_weeks": 9
     },
     {
      "player_id": "4039",
@@ -8702,7 +9056,7 @@
      "points_started": 0.0,
      "points_rostered": 33.7,
      "starts": 0,
-     "measured_weeks": 8
+     "measured_weeks": 9
     },
     {
      "player_id": "9511",
@@ -8722,7 +9076,7 @@
      "points_started": 17.6,
      "points_rostered": 17.6,
      "starts": 3,
-     "measured_weeks": 8
+     "measured_weeks": 9
     },
     {
      "player_id": "9504",
@@ -8751,7 +9105,7 @@
      "points_started": 0.0,
      "points_rostered": 0.0,
      "starts": 0,
-     "measured_weeks": 8
+     "measured_weeks": 9
     },
     {
      "player_id": "12527",
@@ -8805,10 +9159,10 @@
      "free": false,
      "waste": 69,
      "waste_solo": 0,
-     "points_started": 134.6,
-     "points_rostered": 134.6,
-     "starts": 9,
-     "measured_weeks": 9
+     "points_started": 148.4,
+     "points_rostered": 148.4,
+     "starts": 10,
+     "measured_weeks": 10
     },
     {
      "player_id": "7569",
@@ -8858,10 +9212,10 @@
      "free": false,
      "waste": 36,
      "waste_solo": 0,
-     "points_started": 109.6,
-     "points_rostered": 109.6,
-     "starts": 7,
-     "measured_weeks": 9
+     "points_started": 125.8,
+     "points_rostered": 125.8,
+     "starts": 8,
+     "measured_weeks": 10
     },
     {
      "player_id": "8134",
@@ -8886,7 +9240,7 @@
      "points_started": 26.0,
      "points_rostered": 39.2,
      "starts": 3,
-     "measured_weeks": 9
+     "measured_weeks": 10
     },
     {
      "player_id": "13345",
@@ -8919,7 +9273,7 @@
      "points_started": 0.0,
      "points_rostered": 0.0,
      "starts": 0,
-     "measured_weeks": 9
+     "measured_weeks": 10
     },
     {
      "player_id": "11610",
@@ -8944,7 +9298,7 @@
      "points_started": 35.2,
      "points_rostered": 60.8,
      "starts": 3,
-     "measured_weeks": 9
+     "measured_weeks": 10
     },
     {
      "player_id": "11631",
@@ -8973,7 +9327,7 @@
      "points_started": 1.8,
      "points_rostered": 11.5,
      "starts": 2,
-     "measured_weeks": 9
+     "measured_weeks": 10
     },
     {
      "player_id": "12517",
@@ -8998,7 +9352,7 @@
      "points_started": 0.0,
      "points_rostered": 41.2,
      "starts": 0,
-     "measured_weeks": 9
+     "measured_weeks": 10
     },
     {
      "player_id": "3214",
@@ -9023,7 +9377,7 @@
      "points_started": 1.5,
      "points_rostered": 1.5,
      "starts": 1,
-     "measured_weeks": 9
+     "measured_weeks": 10
     },
     {
      "player_id": "1166",
@@ -9040,10 +9394,10 @@
      "free": false,
      "waste": 21,
      "waste_solo": 21,
-     "points_started": 60.78,
-     "points_rostered": 189.06,
-     "starts": 2,
-     "measured_weeks": 9
+     "points_started": 72.02,
+     "points_rostered": 200.3,
+     "starts": 3,
+     "measured_weeks": 10
     },
     {
      "player_id": "10218",
@@ -9063,7 +9417,7 @@
      "points_started": 0.0,
      "points_rostered": 16.1,
      "starts": 0,
-     "measured_weeks": 9
+     "measured_weeks": 10
     },
     {
      "player_id": "4454",
@@ -9092,7 +9446,7 @@
      "points_started": 17.5,
      "points_rostered": 21.7,
      "starts": 3,
-     "measured_weeks": 9
+     "measured_weeks": 10
     },
     {
      "player_id": "9501",
@@ -9112,7 +9466,7 @@
      "points_started": 58.1,
      "points_rostered": 88.9,
      "starts": 5,
-     "measured_weeks": 9
+     "measured_weeks": 10
     },
     {
      "player_id": "12048",
@@ -9132,7 +9486,7 @@
      "points_started": 0.0,
      "points_rostered": 0.0,
      "starts": 0,
-     "measured_weeks": 9
+     "measured_weeks": 10
     },
     {
      "player_id": "13305",
@@ -9152,7 +9506,7 @@
      "points_started": 0.0,
      "points_rostered": 36.5,
      "starts": 0,
-     "measured_weeks": 9
+     "measured_weeks": 10
     },
     {
      "player_id": "4993",
@@ -9172,7 +9526,7 @@
      "points_started": 0.0,
      "points_rostered": 0.0,
      "starts": 0,
-     "measured_weeks": 9
+     "measured_weeks": 10
     },
     {
      "player_id": "9504",
@@ -9192,7 +9546,7 @@
      "points_started": 0.0,
      "points_rostered": 0.0,
      "starts": 0,
-     "measured_weeks": 9
+     "measured_weeks": 10
     },
     {
      "player_id": "4147",
@@ -9212,7 +9566,7 @@
      "points_started": 0.0,
      "points_rostered": 3.1,
      "starts": 0,
-     "measured_weeks": 9
+     "measured_weeks": 10
     },
     {
      "player_id": "9511",
@@ -9232,7 +9586,7 @@
      "points_started": 31.3,
      "points_rostered": 31.3,
      "starts": 4,
-     "measured_weeks": 9
+     "measured_weeks": 10
     },
     {
      "player_id": "10235",
@@ -9252,7 +9606,7 @@
      "points_started": 0.0,
      "points_rostered": 0.0,
      "starts": 0,
-     "measured_weeks": 9
+     "measured_weeks": 10
     },
     {
      "player_id": "9493",
@@ -9313,7 +9667,7 @@
      "points_started": 161.2,
      "points_rostered": 161.2,
      "starts": 7,
-     "measured_weeks": 10
+     "measured_weeks": 11
     },
     {
      "player_id": "12526",
@@ -9374,7 +9728,7 @@
      "points_started": 64.0,
      "points_rostered": 64.0,
      "starts": 3,
-     "measured_weeks": 10
+     "measured_weeks": 11
     },
     {
      "player_id": "13286",
@@ -9423,7 +9777,7 @@
      "points_started": 6.2,
      "points_rostered": 35.1,
      "starts": 2,
-     "measured_weeks": 10
+     "measured_weeks": 11
     },
     {
      "player_id": "6770",
@@ -9446,9 +9800,9 @@
      "waste": 158,
      "waste_solo": 0,
      "points_started": 239.74,
-     "points_rostered": 294.04,
+     "points_rostered": 315.18,
      "starts": 7,
-     "measured_weeks": 10
+     "measured_weeks": 11
     },
     {
      "player_id": "4217",
@@ -9477,7 +9831,7 @@
      "points_started": 111.1,
      "points_rostered": 111.1,
      "starts": 7,
-     "measured_weeks": 10
+     "measured_weeks": 11
     },
     {
      "player_id": "9482",
@@ -9502,7 +9856,7 @@
      "points_started": 5.3,
      "points_rostered": 57.6,
      "starts": 1,
-     "measured_weeks": 10
+     "measured_weeks": 11
     },
     {
      "player_id": "6806",
@@ -9527,7 +9881,7 @@
      "points_started": 47.2,
      "points_rostered": 54.4,
      "starts": 5,
-     "measured_weeks": 10
+     "measured_weeks": 11
     },
     {
      "player_id": "4177",
@@ -9560,7 +9914,7 @@
      "points_started": 26.8,
      "points_rostered": 26.8,
      "starts": 3,
-     "measured_weeks": 10
+     "measured_weeks": 11
     },
     {
      "player_id": "8121",
@@ -9589,7 +9943,7 @@
      "points_started": 58.1,
      "points_rostered": 58.1,
      "starts": 5,
-     "measured_weeks": 10
+     "measured_weeks": 11
     },
     {
      "player_id": "10219",
@@ -9609,7 +9963,7 @@
      "points_started": 0.0,
      "points_rostered": 1.3,
      "starts": 0,
-     "measured_weeks": 10
+     "measured_weeks": 11
     },
     {
      "player_id": "3286",
@@ -9629,7 +9983,7 @@
      "points_started": 0.0,
      "points_rostered": 0.0,
      "starts": 0,
-     "measured_weeks": 10
+     "measured_weeks": 11
     },
     {
      "player_id": "3161",
@@ -9649,7 +10003,7 @@
      "points_started": 0.0,
      "points_rostered": 6.32,
      "starts": 0,
-     "measured_weeks": 10
+     "measured_weeks": 11
     },
     {
      "player_id": "11370",
@@ -9669,7 +10023,7 @@
      "points_started": 3.6,
      "points_rostered": 9.5,
      "starts": 1,
-     "measured_weeks": 10
+     "measured_weeks": 11
     },
     {
      "player_id": "3634",
@@ -9689,7 +10043,7 @@
      "points_started": 2.6,
      "points_rostered": 36.0,
      "starts": 1,
-     "measured_weeks": 10
+     "measured_weeks": 11
     },
     {
      "player_id": "13411",
@@ -9709,7 +10063,7 @@
      "points_started": 0.0,
      "points_rostered": 0.0,
      "starts": 0,
-     "measured_weeks": 10
+     "measured_weeks": 11
     },
     {
      "player_id": "9502",
@@ -9729,7 +10083,7 @@
      "points_started": 0.0,
      "points_rostered": 0.0,
      "starts": 0,
-     "measured_weeks": 10
+     "measured_weeks": 11
     },
     {
      "player_id": "11237",
@@ -9749,7 +10103,7 @@
      "points_started": 0.0,
      "points_rostered": 0.0,
      "starts": 0,
-     "measured_weeks": 10
+     "measured_weeks": 11
     },
     {
      "player_id": "4981",
@@ -9769,7 +10123,7 @@
      "points_started": 5.5,
      "points_rostered": 5.5,
      "starts": 1,
-     "measured_weeks": 10
+     "measured_weeks": 11
     },
     {
      "player_id": "13338",
@@ -9789,7 +10143,7 @@
      "points_started": 0.0,
      "points_rostered": 0.0,
      "starts": 0,
-     "measured_weeks": 10
+     "measured_weeks": 11
     },
     {
      "player_id": "9479",
@@ -9809,7 +10163,7 @@
      "points_started": 0.0,
      "points_rostered": 1.7,
      "starts": 0,
-     "measured_weeks": 10
+     "measured_weeks": 11
     },
     {
      "player_id": "8800",
@@ -9829,7 +10183,7 @@
      "points_started": 0.0,
      "points_rostered": 0.0,
      "starts": 0,
-     "measured_weeks": 10
+     "measured_weeks": 11
     },
     {
      "player_id": "12048",
@@ -9849,7 +10203,7 @@
      "points_started": 0.0,
      "points_rostered": 0.0,
      "starts": 0,
-     "measured_weeks": 10
+     "measured_weeks": 11
     },
     {
      "player_id": "2505",
@@ -9869,7 +10223,7 @@
      "points_started": 6.6,
      "points_rostered": 35.0,
      "starts": 1,
-     "measured_weeks": 10
+     "measured_weeks": 11
     },
     {
      "player_id": "12502",
@@ -9889,7 +10243,7 @@
      "points_started": 0.0,
      "points_rostered": 0.0,
      "starts": 0,
-     "measured_weeks": 10
+     "measured_weeks": 11
     },
     {
      "player_id": "6149",
@@ -9909,7 +10263,7 @@
      "points_started": 0.0,
      "points_rostered": 0.0,
      "starts": 0,
-     "measured_weeks": 10
+     "measured_weeks": 11
     },
     {
      "player_id": "10226",
@@ -9929,7 +10283,7 @@
      "points_started": 0.0,
      "points_rostered": 0.0,
      "starts": 0,
-     "measured_weeks": 10
+     "measured_weeks": 11
     },
     {
      "player_id": "5995",
@@ -9949,7 +10303,7 @@
      "points_started": 0.0,
      "points_rostered": 7.1,
      "starts": 0,
-     "measured_weeks": 10
+     "measured_weeks": 11
     },
     {
      "player_id": "13301",
@@ -9969,10 +10323,153 @@
      "points_started": 5.4,
      "points_rostered": 14.0,
      "starts": 1,
-     "measured_weeks": 10
+     "measured_weeks": 11
     }
    ],
    "lost_bids": [
+    {
+     "player_id": "11584",
+     "player": "Bucky Irving",
+     "pos": "RB",
+     "handle": "avobttam",
+     "bid": 7,
+     "won_by": "joefanelli90",
+     "won_at": 10,
+     "week": 12,
+     "round": 3
+    },
+    {
+     "player_id": "11584",
+     "player": "Bucky Irving",
+     "pos": "RB",
+     "handle": "nelsolson",
+     "bid": 4,
+     "won_by": "joefanelli90",
+     "won_at": 10,
+     "week": 12,
+     "round": 3
+    },
+    {
+     "player_id": "8137",
+     "player": "George Pickens",
+     "pos": "WR",
+     "handle": "nelsolson",
+     "bid": 3,
+     "won_by": "avobttam",
+     "won_at": 5,
+     "week": 12,
+     "round": 2
+    },
+    {
+     "player_id": "5850",
+     "player": "Josh Jacobs",
+     "pos": "RB",
+     "handle": "joefanelli90",
+     "bid": 0,
+     "won_by": "ButtFumble06",
+     "won_at": 0,
+     "week": 12,
+     "round": 2
+    },
+    {
+     "player_id": "5850",
+     "player": "Josh Jacobs",
+     "pos": "RB",
+     "handle": "avobttam",
+     "bid": 0,
+     "won_by": "ButtFumble06",
+     "won_at": 0,
+     "week": 12,
+     "round": 2
+    },
+    {
+     "player_id": "5850",
+     "player": "Josh Jacobs",
+     "pos": "RB",
+     "handle": "CodyPowers28",
+     "bid": 0,
+     "won_by": "ButtFumble06",
+     "won_at": 0,
+     "week": 12,
+     "round": 2
+    },
+    {
+     "player_id": "12507",
+     "player": "Omarion Hampton",
+     "pos": "RB",
+     "handle": "CodyPowers28",
+     "bid": 0,
+     "won_by": "nelsolson",
+     "won_at": 1,
+     "week": 12,
+     "round": 2
+    },
+    {
+     "player_id": "12507",
+     "player": "Omarion Hampton",
+     "pos": "RB",
+     "handle": "AllBidness",
+     "bid": 0,
+     "won_by": "nelsolson",
+     "won_at": 1,
+     "week": 12,
+     "round": 2
+    },
+    {
+     "player_id": "8137",
+     "player": "George Pickens",
+     "pos": "WR",
+     "handle": "CodyPowers28",
+     "bid": 0,
+     "won_by": "avobttam",
+     "won_at": 5,
+     "week": 12,
+     "round": 2
+    },
+    {
+     "player_id": "8137",
+     "player": "George Pickens",
+     "pos": "WR",
+     "handle": "AllBidness",
+     "bid": 0,
+     "won_by": "avobttam",
+     "won_at": 5,
+     "week": 12,
+     "round": 2
+    },
+    {
+     "player_id": "11584",
+     "player": "Bucky Irving",
+     "pos": "RB",
+     "handle": "AllBidness",
+     "bid": 0,
+     "won_by": "joefanelli90",
+     "won_at": 10,
+     "week": 12,
+     "round": 3
+    },
+    {
+     "player_id": "11584",
+     "player": "Bucky Irving",
+     "pos": "RB",
+     "handle": "CodyPowers28",
+     "bid": 0,
+     "won_by": "joefanelli90",
+     "won_at": 10,
+     "week": 12,
+     "round": 3
+    },
+    {
+     "player_id": "11560",
+     "player": "Caleb Williams",
+     "pos": "QB",
+     "handle": "CodyPowers28",
+     "bid": 0,
+     "won_by": "Bustersx8",
+     "won_at": 0,
+     "week": 12,
+     "round": 4
+    },
     {
      "player_id": "7547",
      "player": "Amon-Ra St. Brown",
@@ -13041,5 +13538,5 @@
    ]
   }
  },
- "through_week": 11
+ "through_week": 12
 }
