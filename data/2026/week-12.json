@@ -1,7 +1,7 @@
 {
  "season": 2026,
  "week": 12,
- "generated": "2026-12-01T06:10:18-05:00",
+ "generated": "2026-12-02T02:47:15-05:00",
  "all_final": true,
  "nfl": {
   "games": [
@@ -367,7 +367,7 @@
     "handle": "Bustersx8",
     "team_name": "Bustersx8",
     "points": 114.92,
-    "confirmed": false
+    "confirmed": true
    },
    "high": {
     "handle": "CodyPowers28",
@@ -763,7 +763,7 @@
      ],
      "no_game": [],
      "lock_in": null,
-     "chopped": false
+     "chopped": true
     }
    ],
    "top_starters": [
@@ -953,7 +953,7 @@
    },
    "death": {
     "kind": "death",
-    "confirmed": false,
+    "confirmed": true,
     "handle": "Bustersx8",
     "name": "Bustersx8",
     "team_name": "Bustersx8",
@@ -1413,7 +1413,7 @@
      "team_cv": 0.17,
      "calibration": [
       25.2,
-      26.7
+      27.1
      ],
      "in_band": true,
      "teams": [
@@ -1422,11 +1422,11 @@
        "handle": "avobttam",
        "record": "11-1",
        "proj_record": "12.3-1.7",
-       "proj_pf": 2047.6,
+       "proj_pf": 2049.5,
        "playoff": 100.0,
        "bye": 100.0,
-       "final": 55.7,
-       "title": 31.8,
+       "final": 55.4,
+       "title": 31.7,
        "seed_pct": [
         100.0,
         0.0,
@@ -1443,16 +1443,16 @@
        "handle": "MJBlack",
        "record": "9-3",
        "proj_record": "9.9-4.1",
-       "proj_pf": 1721.4,
+       "proj_pf": 1724.5,
        "playoff": 100.0,
-       "bye": 77.9,
-       "final": 27.2,
-       "title": 8.0,
+       "bye": 80.7,
+       "final": 22.7,
+       "title": 6.2,
        "seed_pct": [
         0.0,
-        77.9,
-        15.5,
-        6.6,
+        80.7,
+        14.7,
+        4.6,
         0.0,
         0.0
        ],
@@ -1463,19 +1463,19 @@
        "name": "Austin Hendrickson",
        "handle": "Bogeyman28",
        "record": "7-5",
-       "proj_record": "8.3-5.7",
-       "proj_pf": 1966.4,
-       "playoff": 96.7,
-       "bye": 13.2,
-       "final": 45.6,
-       "title": 25.4,
+       "proj_record": "8.4-5.6",
+       "proj_pf": 1974.5,
+       "playoff": 98.3,
+       "bye": 14.1,
+       "final": 50.4,
+       "title": 28.5,
        "seed_pct": [
         0.0,
-        13.2,
-        44.6,
-        22.0,
-        9.5,
-        7.3
+        14.1,
+        53.7,
+        18.9,
+        6.7,
+        4.8
        ],
        "prev_playoff": 88.3,
        "prev_title": 21.7
@@ -1484,19 +1484,19 @@
        "name": "Andrew Evans",
        "handle": "BigOleTDs21",
        "record": "7-5",
-       "proj_record": "8.3-5.7",
-       "proj_pf": 1885.2,
-       "playoff": 96.2,
-       "bye": 8.1,
-       "final": 27.6,
-       "title": 15.2,
+       "proj_record": "8.1-5.9",
+       "proj_pf": 1873.9,
+       "playoff": 95.6,
+       "bye": 4.5,
+       "final": 25.1,
+       "title": 13.5,
        "seed_pct": [
         0.0,
-        8.1,
-        24.8,
-        39.5,
-        16.6,
-        7.0
+        4.5,
+        16.8,
+        45.9,
+        19.4,
+        9.0
        ],
        "prev_playoff": 79.6,
        "prev_title": 12.4
@@ -1505,19 +1505,19 @@
        "name": "Jon Carter",
        "handle": "jonicarter89",
        "record": "7-5",
-       "proj_record": "7.9-6.1",
-       "proj_pf": 1608.3,
-       "playoff": 70.6,
-       "bye": 0.8,
-       "final": 11.4,
-       "title": 5.1,
+       "proj_record": "7.8-6.2",
+       "proj_pf": 1601.6,
+       "playoff": 67.6,
+       "bye": 0.7,
+       "final": 11.3,
+       "title": 4.7,
        "seed_pct": [
         0.0,
-        0.8,
-        12.1,
-        12.7,
-        26.9,
-        18.1
+        0.7,
+        11.9,
+        10.5,
+        26.5,
+        18.0
        ],
        "prev_playoff": 55.8,
        "prev_title": 4.3
@@ -1527,18 +1527,18 @@
        "handle": "JellyRoll6884",
        "record": "6-6",
        "proj_record": "7.0-7.0",
-       "proj_pf": 1854.1,
-       "playoff": 56.7,
+       "proj_pf": 1847.0,
+       "playoff": 57.3,
        "bye": 0.0,
-       "final": 14.9,
-       "title": 6.3,
+       "final": 17.6,
+       "title": 8.0,
        "seed_pct": [
         0.0,
         0.0,
-        1.1,
-        8.9,
-        20.1,
-        26.5
+        0.8,
+        10.7,
+        20.8,
+        25.1
        ],
        "prev_playoff": 75.2,
        "prev_title": 9.0
@@ -1547,19 +1547,19 @@
        "name": "Nick Merkel",
        "handle": "MerkDaddy36",
        "record": "6-6",
-       "proj_record": "7.0-7.0",
-       "proj_pf": 1839.9,
-       "playoff": 55.2,
+       "proj_record": "6.9-7.1",
+       "proj_pf": 1832.4,
+       "playoff": 54.5,
        "bye": 0.0,
-       "final": 12.8,
-       "title": 6.4,
+       "final": 12.5,
+       "title": 5.5,
        "seed_pct": [
         0.0,
         0.0,
         1.9,
-        8.8,
-        18.7,
-        25.8
+        8.1,
+        17.5,
+        26.9
        ],
        "prev_playoff": 47.0,
        "prev_title": 7.0
@@ -1569,18 +1569,18 @@
        "handle": "cbova1222",
        "record": "6-6",
        "proj_record": "6.9-7.1",
-       "proj_pf": 1566.0,
-       "playoff": 19.0,
+       "proj_pf": 1562.4,
+       "playoff": 19.9,
        "bye": 0.0,
-       "final": 4.1,
-       "title": 1.6,
+       "final": 4.0,
+       "title": 1.8,
        "seed_pct": [
         0.0,
         0.0,
         0.0,
         1.4,
-        7.8,
-        9.8
+        8.5,
+        10.0
        ],
        "prev_playoff": 42.9,
        "prev_title": 3.3
@@ -1590,18 +1590,18 @@
        "handle": "CHRISMERKELDUH",
        "record": "5-7",
        "proj_record": "6.1-7.9",
-       "proj_pf": 1623.0,
-       "playoff": 5.7,
+       "proj_pf": 1621.4,
+       "playoff": 6.7,
        "bye": 0.0,
-       "final": 0.7,
-       "title": 0.2,
+       "final": 1.0,
+       "title": 0.3,
        "seed_pct": [
         0.0,
         0.0,
         0.0,
         0.0,
-        0.3,
-        5.4
+        0.6,
+        6.1
        ],
        "prev_playoff": 11.2,
        "prev_title": 0.5
@@ -1610,8 +1610,8 @@
        "name": "Mitch Pletcher",
        "handle": "Mpletcher",
        "record": "1-11",
-       "proj_record": "1.9-12.1",
-       "proj_pf": 1431.3,
+       "proj_record": "1.8-12.2",
+       "proj_pf": 1432.3,
        "playoff": 0.0,
        "bye": 0.0,
        "final": 0.0,
@@ -1631,8 +1631,8 @@
        "name": "Katie Bogardus",
        "handle": "katiestout13",
        "record": "4-8",
-       "proj_record": "4.7-9.3",
-       "proj_pf": 1691.9,
+       "proj_record": "4.9-9.1",
+       "proj_pf": 1702.0,
        "playoff": 0.0,
        "bye": 0.0,
        "final": 0.0,
@@ -1652,8 +1652,8 @@
        "name": "Jake Bogardus",
        "handle": "djbogardus72",
        "record": "3-9",
-       "proj_record": "3.7-10.3",
-       "proj_pf": 1467.9,
+       "proj_record": "3.8-10.2",
+       "proj_pf": 1466.2,
        "playoff": 0.0,
        "bye": 0.0,
        "final": 0.0,
@@ -3148,7 +3148,7 @@
         "pts": 19.4,
         "proj": 17.85,
         "slot": 8,
-        "injury": "Out"
+        "injury": "IR"
        },
        {
         "pid": "8138",
@@ -3308,7 +3308,7 @@
       },
       "zeros": [],
       "injured_starters": [
-       "Deshaun Watson (Out)",
+       "Deshaun Watson (IR)",
        "Dallas Goedert (Out)"
       ],
       "record": "6-6",
@@ -3676,7 +3676,7 @@
         "pts": 16.22,
         "proj": 18.77,
         "slot": 5,
-        "injury": "Questionable"
+        "injury": "Out"
        },
        {
         "pid": "9224",
@@ -3746,7 +3746,7 @@
         "pts": 3.3,
         "proj": 9.93,
         "slot": 5,
-        "injury": "Out"
+        "injury": "IR"
        },
        {
         "pid": "2449",
@@ -3827,7 +3827,8 @@
       },
       "zeros": [],
       "injured_starters": [
-       "Malik Washington (Out)"
+       "Tyler Shough (Out)",
+       "Malik Washington (IR)"
       ],
       "record": "9-3",
       "delta_net": 16.54
