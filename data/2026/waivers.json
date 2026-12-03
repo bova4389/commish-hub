@@ -1,6 +1,6 @@
 {
  "season": 2026,
- "generated": "2026-12-02T06:40:32-05:00",
+ "generated": "2026-12-03T10:30:11-05:00",
  "leagues": {
   "kings_justice": {
    "name": "The King's Justice",
@@ -18,9 +18,10 @@
     9,
     10,
     11,
-    12
+    12,
+    13
    ],
-   "through_week": 12,
+   "through_week": 13,
    "drafted_rounds": [
     1,
     2,
@@ -48,7 +49,7 @@
      "contested_won": 6,
      "free_claims": 12,
      "won": 15,
-     "lost": 17,
+     "lost": 18,
      "lost_bid_total": 1657,
      "free_agents": 0,
      "points_started": 238.88,
@@ -134,6 +135,13 @@
        "lost": 1,
        "lost_bid": 412,
        "waste": 0
+      },
+      "13": {
+       "spent": 0,
+       "won": 0,
+       "lost": 1,
+       "lost_bid": 0,
+       "waste": 0
       }
      },
      "by_pos": {
@@ -161,7 +169,7 @@
       "QB": {
        "spent": 0,
        "won": 2,
-       "lost": 0,
+       "lost": 1,
        "lost_bid": 0,
        "waste": 0
       }
@@ -212,7 +220,7 @@
       "7": {
        "spent": 0,
        "won": 2,
-       "lost": 0,
+       "lost": 1,
        "lost_bid": 0,
        "waste": 0
       },
@@ -298,11 +306,12 @@
       "starts": 8
      },
      "shutout_weeks": [
-      2
+      2,
+      13
      ],
-     "shutout_streak": 0,
-     "bids": 32,
-     "win_rate": 0.469,
+     "shutout_streak": 1,
+     "bids": 33,
+     "win_rate": 0.455,
      "cost_per_point": 4.19,
      "points_per_dollar": 0.24,
      "budget_left": 0,
@@ -1132,9 +1141,9 @@
      "waste_solo": 102,
      "solo_spend": 102,
      "contested_spend": 898,
-     "contested_won": 14,
-     "free_claims": 15,
-     "won": 39,
+     "contested_won": 15,
+     "free_claims": 16,
+     "won": 40,
      "lost": 26,
      "lost_bid_total": 2570,
      "free_agents": 0,
@@ -1222,6 +1231,13 @@
        "lost_bid": 0,
        "waste": 3
       },
+      "13": {
+       "spent": 0,
+       "won": 1,
+       "lost": 0,
+       "lost_bid": 0,
+       "waste": 0
+      },
       "8": {
        "spent": 0,
        "won": 0,
@@ -1240,7 +1256,7 @@
       },
       "QB": {
        "spent": 151,
-       "won": 3,
+       "won": 4,
        "lost": 0,
        "lost_bid": 0,
        "waste": 75
@@ -1298,7 +1314,7 @@
       },
       "7": {
        "spent": 125,
-       "won": 1,
+       "won": 2,
        "lost": 1,
        "lost_bid": 65,
        "waste": 49
@@ -1416,8 +1432,8 @@
       8
      ],
      "shutout_streak": 0,
-     "bids": 65,
-     "win_rate": 0.6,
+     "bids": 66,
+     "win_rate": 0.606,
      "cost_per_point": 1.61,
      "points_per_dollar": 0.62,
      "budget_left": 0,
@@ -3993,16 +4009,16 @@
    ],
    "totals": {
     "spent": 12059,
-    "claims": 243,
-    "contested": 95,
+    "claims": 244,
+    "contested": 96,
     "measured_claims": 231,
     "played_through": 12,
     "waste": 4867,
     "waste_solo": 812,
     "solo_spend": 812,
     "contested_spend": 11247,
-    "free_claims": 103,
-    "failed": 287,
+    "free_claims": 104,
+    "failed": 288,
     "budget": 1000,
     "by_pos": {
      "WR": {
@@ -4021,8 +4037,8 @@
      },
      "QB": {
       "spent": 782,
-      "won": 26,
-      "lost": 6,
+      "won": 27,
+      "lost": 7,
       "lost_bid": 89,
       "waste": 693
      },
@@ -4086,8 +4102,8 @@
      },
      "7": {
       "spent": 425,
-      "won": 12,
-      "lost": 16,
+      "won": 13,
+      "lost": 17,
       "lost_bid": 653,
       "waste": 109
      },
@@ -4218,10 +4234,42 @@
       "lost": 13,
       "lost_bid": 14,
       "waste": 6
+     },
+     "13": {
+      "spent": 0,
+      "won": 1,
+      "lost": 1,
+      "lost_bid": 0,
+      "waste": 0
      }
     }
    },
    "claims": [
+    {
+     "player_id": "3163",
+     "player": "Jared Goff",
+     "pos": "QB",
+     "handle": "joefanelli90",
+     "bid": 0,
+     "bidders": 2,
+     "runner_up": 0,
+     "losers": [
+      {
+       "handle": "AllBidness",
+       "bid": 0
+      }
+     ],
+     "week": 13,
+     "round": 7,
+     "contested": true,
+     "free": true,
+     "waste": 0,
+     "waste_solo": 0,
+     "points_started": null,
+     "points_rostered": null,
+     "starts": 0,
+     "measured_weeks": 0
+    },
     {
      "player_id": "11584",
      "player": "Bucky Irving",
@@ -10328,6 +10376,17 @@
    ],
    "lost_bids": [
     {
+     "player_id": "3163",
+     "player": "Jared Goff",
+     "pos": "QB",
+     "handle": "AllBidness",
+     "bid": 0,
+     "won_by": "joefanelli90",
+     "won_at": 0,
+     "week": 13,
+     "round": 7
+    },
+    {
      "player_id": "11584",
      "player": "Bucky Irving",
      "pos": "RB",
@@ -13538,5 +13597,5 @@
    ]
   }
  },
- "through_week": 12
+ "through_week": 13
 }
