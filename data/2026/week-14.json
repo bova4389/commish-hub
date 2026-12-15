@@ -1,0 +1,7107 @@
+{
+ "season": 2026,
+ "week": 14,
+ "generated": "2026-12-15T06:08:05-05:00",
+ "all_final": true,
+ "nfl": {
+  "games": [
+   {
+    "game_id": "202611421",
+    "label": "MIN @ NE",
+    "away": "MIN",
+    "home": "NE",
+    "away_score": 10,
+    "home_score": 9,
+    "winner": "MIN",
+    "final": true,
+    "kickoff": "2026-12-11T01:15:00+00:00",
+    "slot": 0,
+    "slot_label": "Thu 8:15 PM",
+    "fav": "MIN",
+    "fav_prob": 0.701,
+    "upset": false
+   },
+   {
+    "game_id": "202611408",
+    "label": "ATL @ CLE",
+    "away": "ATL",
+    "home": "CLE",
+    "away_score": 13,
+    "home_score": 27,
+    "winner": "CLE",
+    "final": true,
+    "kickoff": "2026-12-13T18:00:00+00:00",
+    "slot": 1,
+    "slot_label": "Sun 1:00 PM",
+    "fav": "CLE",
+    "fav_prob": 0.521,
+    "upset": false
+   },
+   {
+    "game_id": "202611419",
+    "label": "CHI @ MIA",
+    "away": "CHI",
+    "home": "MIA",
+    "away_score": 29,
+    "home_score": 23,
+    "winner": "CHI",
+    "final": true,
+    "kickoff": "2026-12-13T18:00:00+00:00",
+    "slot": 1,
+    "slot_label": "Sun 1:00 PM",
+    "fav": "CHI",
+    "fav_prob": 0.904,
+    "upset": false
+   },
+   {
+    "game_id": "202611424",
+    "label": "DEN @ NYJ",
+    "away": "DEN",
+    "home": "NYJ",
+    "away_score": 24,
+    "home_score": 22,
+    "winner": "DEN",
+    "final": true,
+    "kickoff": "2026-12-13T18:00:00+00:00",
+    "slot": 1,
+    "slot_label": "Sun 1:00 PM",
+    "fav": "DEN",
+    "fav_prob": 0.606,
+    "upset": false
+   },
+   {
+    "game_id": "202611435",
+    "label": "HOU @ WAS",
+    "away": "HOU",
+    "home": "WAS",
+    "away_score": 19,
+    "home_score": 22,
+    "winner": "WAS",
+    "final": true,
+    "kickoff": "2026-12-13T18:00:00+00:00",
+    "slot": 1,
+    "slot_label": "Sun 1:00 PM",
+    "fav": "HOU",
+    "fav_prob": 0.549,
+    "upset": true
+   },
+   {
+    "game_id": "202611426",
+    "label": "IND @ PHI",
+    "away": "IND",
+    "home": "PHI",
+    "away_score": 27,
+    "home_score": 0,
+    "winner": "IND",
+    "final": true,
+    "kickoff": "2026-12-13T18:00:00+00:00",
+    "slot": 1,
+    "slot_label": "Sun 1:00 PM",
+    "fav": "PHI",
+    "fav_prob": 0.627,
+    "upset": true
+   },
+   {
+    "game_id": "202611407",
+    "label": "KC @ CIN",
+    "away": "KC",
+    "home": "CIN",
+    "away_score": 20,
+    "home_score": 30,
+    "winner": "CIN",
+    "final": true,
+    "kickoff": "2026-12-13T18:00:00+00:00",
+    "slot": 1,
+    "slot_label": "Sun 1:00 PM",
+    "fav": "CIN",
+    "fav_prob": 0.511,
+    "upset": false
+   },
+   {
+    "game_id": "202611405",
+    "label": "NO @ CAR",
+    "away": "NO",
+    "home": "CAR",
+    "away_score": 35,
+    "home_score": 52,
+    "winner": "CAR",
+    "final": true,
+    "kickoff": "2026-12-13T18:00:00+00:00",
+    "slot": 1,
+    "slot_label": "Sun 1:00 PM",
+    "fav": "CAR",
+    "fav_prob": 0.717,
+    "upset": false
+   },
+   {
+    "game_id": "202611403",
+    "label": "TB @ BAL",
+    "away": "TB",
+    "home": "BAL",
+    "away_score": 33,
+    "home_score": 32,
+    "winner": "TB",
+    "final": true,
+    "kickoff": "2026-12-13T18:00:00+00:00",
+    "slot": 1,
+    "slot_label": "Sun 1:00 PM",
+    "fav": "BAL",
+    "fav_prob": 0.551,
+    "upset": true
+   },
+   {
+    "game_id": "202611411",
+    "label": "TEN @ DET",
+    "away": "TEN",
+    "home": "DET",
+    "away_score": 24,
+    "home_score": 31,
+    "winner": "DET",
+    "final": true,
+    "kickoff": "2026-12-13T18:00:00+00:00",
+    "slot": 1,
+    "slot_label": "Sun 1:00 PM",
+    "fav": "DET",
+    "fav_prob": 0.863,
+    "upset": false
+   },
+   {
+    "game_id": "202611425",
+    "label": "LAC @ LV",
+    "away": "LAC",
+    "home": "LV",
+    "away_score": 41,
+    "home_score": 18,
+    "winner": "LAC",
+    "final": true,
+    "kickoff": "2026-12-13T21:05:00+00:00",
+    "slot": 2,
+    "slot_label": "Sun 4:05 PM",
+    "fav": "LV",
+    "fav_prob": 0.613,
+    "upset": true
+   },
+   {
+    "game_id": "202611431",
+    "label": "LAR @ SF",
+    "away": "LAR",
+    "home": "SF",
+    "away_score": 12,
+    "home_score": 27,
+    "winner": "SF",
+    "final": true,
+    "kickoff": "2026-12-13T21:25:00+00:00",
+    "slot": 3,
+    "slot_label": "Sun 4:25 PM",
+    "fav": "SF",
+    "fav_prob": 0.631,
+    "upset": false
+   },
+   {
+    "game_id": "202611430",
+    "label": "NYG @ SEA",
+    "away": "NYG",
+    "home": "SEA",
+    "away_score": 10,
+    "home_score": 38,
+    "winner": "SEA",
+    "final": true,
+    "kickoff": "2026-12-13T21:25:00+00:00",
+    "slot": 3,
+    "slot_label": "Sun 4:25 PM",
+    "fav": "SEA",
+    "fav_prob": 0.74,
+    "upset": false
+   },
+   {
+    "game_id": "202611412",
+    "label": "BUF @ GB",
+    "away": "BUF",
+    "home": "GB",
+    "away_score": 40,
+    "home_score": 37,
+    "winner": "BUF",
+    "final": true,
+    "kickoff": "2026-12-14T01:20:00+00:00",
+    "slot": 4,
+    "slot_label": "Sun 8:20 PM",
+    "fav": "BUF",
+    "fav_prob": 0.585,
+    "upset": false
+   },
+   {
+    "game_id": "202611415",
+    "label": "PIT @ JAX",
+    "away": "PIT",
+    "home": "JAX",
+    "away_score": 9,
+    "home_score": 27,
+    "winner": "JAX",
+    "final": true,
+    "kickoff": "2026-12-15T01:15:00+00:00",
+    "slot": 5,
+    "slot_label": "Mon 8:15 PM",
+    "fav": "JAX",
+    "fav_prob": 0.721,
+    "upset": false
+   }
+  ],
+  "slots": [
+   {
+    "i": 0,
+    "kickoff": "2026-12-11T01:15:00+00:00",
+    "label": "Thu 8:15 PM",
+    "games": [
+     "MIN@NE"
+    ]
+   },
+   {
+    "i": 1,
+    "kickoff": "2026-12-13T18:00:00+00:00",
+    "label": "Sun 1:00 PM",
+    "games": [
+     "KC@CIN",
+     "ATL@CLE",
+     "TEN@DET",
+     "CHI@MIA",
+     "DEN@NYJ",
+     "IND@PHI",
+     "HOU@WAS",
+     "NO@CAR",
+     "TB@BAL"
+    ]
+   },
+   {
+    "i": 2,
+    "kickoff": "2026-12-13T21:05:00+00:00",
+    "label": "Sun 4:05 PM",
+    "games": [
+     "LAC@LV"
+    ]
+   },
+   {
+    "i": 3,
+    "kickoff": "2026-12-13T21:25:00+00:00",
+    "label": "Sun 4:25 PM",
+    "games": [
+     "LAR@SF",
+     "NYG@SEA"
+    ]
+   },
+   {
+    "i": 4,
+    "kickoff": "2026-12-14T01:20:00+00:00",
+    "label": "Sun 8:20 PM",
+    "games": [
+     "BUF@GB"
+    ]
+   },
+   {
+    "i": 5,
+    "kickoff": "2026-12-15T01:15:00+00:00",
+    "label": "Mon 8:15 PM",
+    "games": [
+     "PIT@JAX"
+    ]
+   }
+  ]
+ },
+ "leagues": {
+  "kings_justice": {
+   "league_id": "1383926066564837376",
+   "league_name": "\ud83e\ude93 The King's Justice",
+   "provisional": false,
+   "alive_before": 5,
+   "alive_after": 4,
+   "payouts": {
+    "weekly_high": 25,
+    "first": 350,
+    "second": 150
+   },
+   "chopped": {
+    "handle": "avobttam",
+    "team_name": "The Executioner",
+    "points": 123.38,
+    "confirmed": false
+   },
+   "high": {
+    "handle": "nelsolson",
+    "team_name": "Participant Banner",
+    "points": 196.68
+   },
+   "survivor": {
+    "handle": "CodyPowers28",
+    "points": 124.44,
+    "margin": 1.06
+   },
+   "median": 131.58,
+   "spread": 73.3,
+   "chop_seat": [
+    {
+     "slot": 0,
+     "label": "Thu 8:15 PM",
+     "handle": "nelsolson",
+     "points": 0,
+     "left": 8,
+     "next_handle": "joefanelli90",
+     "margin": 0
+    },
+    {
+     "slot": 1,
+     "label": "Sun 1:00 PM",
+     "handle": "ButtFumble06",
+     "points": 54.4,
+     "left": 4,
+     "next_handle": "CodyPowers28",
+     "margin": 3.1
+    },
+    {
+     "slot": 2,
+     "label": "Sun 4:05 PM",
+     "handle": "ButtFumble06",
+     "points": 72.4,
+     "left": 3,
+     "next_handle": "CodyPowers28",
+     "margin": 6.1
+    },
+    {
+     "slot": 3,
+     "label": "Sun 4:25 PM",
+     "handle": "CodyPowers28",
+     "points": 81.3,
+     "left": 1,
+     "next_handle": "ButtFumble06",
+     "margin": 8.0
+    },
+    {
+     "slot": 4,
+     "label": "Sun 8:20 PM",
+     "handle": "avobttam",
+     "points": 123.38,
+     "left": 0,
+     "next_handle": "CodyPowers28",
+     "margin": 1.06
+    },
+    {
+     "slot": 5,
+     "label": "Mon 8:15 PM",
+     "handle": "avobttam",
+     "points": 123.38,
+     "left": 0,
+     "next_handle": "CodyPowers28",
+     "margin": 1.06
+    }
+   ],
+   "scoreboard": [
+    {
+     "rank": 1,
+     "roster_id": 7,
+     "handle": "nelsolson",
+     "name": "nelsolson",
+     "team_name": "Participant Banner",
+     "points": 196.68,
+     "proj": 143.65,
+     "running": [
+      0,
+      101.38,
+      101.38,
+      154.48,
+      196.68,
+      196.68
+     ],
+     "left_after": [
+      8,
+      4,
+      4,
+      2,
+      0,
+      0
+     ],
+     "last_slot_players": [],
+     "no_game": [],
+     "lock_in": null,
+     "chopped": false
+    },
+    {
+     "rank": 2,
+     "roster_id": 4,
+     "handle": "ButtFumble06",
+     "name": "ButtFumble06",
+     "team_name": "ButtFumble06",
+     "points": 142.68,
+     "proj": 127.87,
+     "running": [
+      9.8,
+      54.4,
+      72.4,
+      89.3,
+      142.68,
+      142.68
+     ],
+     "left_after": [
+      7,
+      4,
+      3,
+      2,
+      0,
+      0
+     ],
+     "last_slot_players": [],
+     "no_game": [],
+     "lock_in": null,
+     "chopped": false
+    },
+    {
+     "rank": 3,
+     "roster_id": 18,
+     "handle": "joefanelli90",
+     "name": "joefanelli90",
+     "team_name": "Indiana Joe",
+     "points": 131.58,
+     "proj": 133.05,
+     "running": [
+      0,
+      81.4,
+      81.4,
+      104.88,
+      131.58,
+      131.58
+     ],
+     "left_after": [
+      8,
+      2,
+      2,
+      1,
+      0,
+      0
+     ],
+     "last_slot_players": [],
+     "no_game": [],
+     "lock_in": null,
+     "chopped": false
+    },
+    {
+     "rank": 4,
+     "roster_id": 5,
+     "handle": "CodyPowers28",
+     "name": "CodyPowers28",
+     "team_name": "Taco Corp",
+     "points": 124.44,
+     "proj": 132.71,
+     "running": [
+      7.5,
+      57.5,
+      78.5,
+      81.3,
+      124.44,
+      124.44
+     ],
+     "left_after": [
+      7,
+      4,
+      2,
+      1,
+      0,
+      0
+     ],
+     "last_slot_players": [],
+     "no_game": [],
+     "lock_in": null,
+     "chopped": false
+    },
+    {
+     "rank": 5,
+     "roster_id": 1,
+     "handle": "avobttam",
+     "name": "avobttam",
+     "team_name": "The Executioner",
+     "points": 123.38,
+     "proj": 141.51,
+     "running": [
+      15.3,
+      90.18,
+      90.18,
+      123.38,
+      123.38,
+      123.38
+     ],
+     "left_after": [
+      7,
+      2,
+      2,
+      0,
+      0,
+      0
+     ],
+     "last_slot_players": [],
+     "no_game": [],
+     "lock_in": null,
+     "chopped": false
+    }
+   ],
+   "top_starters": [
+    {
+     "handle": "CodyPowers28",
+     "name": "Josh Allen",
+     "pos": "QB",
+     "team": "BUF",
+     "pts": 43.14,
+     "slot": 4
+    },
+    {
+     "handle": "nelsolson",
+     "name": "Jaxon Smith-Njigba",
+     "pos": "WR",
+     "team": "SEA",
+     "pts": 42.1,
+     "slot": 3
+    },
+    {
+     "handle": "nelsolson",
+     "name": "Chuba Hubbard",
+     "pos": "RB",
+     "team": "CAR",
+     "pts": 39.5,
+     "slot": 1
+    },
+    {
+     "handle": "ButtFumble06",
+     "name": "Jordan Love",
+     "pos": "QB",
+     "team": "GB",
+     "pts": 35.28,
+     "slot": 4
+    },
+    {
+     "handle": "joefanelli90",
+     "name": "James Cook III",
+     "pos": "RB",
+     "team": "BUF",
+     "pts": 26.7,
+     "slot": 4
+    },
+    {
+     "handle": "nelsolson",
+     "name": "Drake London",
+     "pos": "WR",
+     "team": "ATL",
+     "pts": 26.6,
+     "slot": 1
+    },
+    {
+     "handle": "nelsolson",
+     "name": "Matthew Golden",
+     "pos": "WR",
+     "team": "GB",
+     "pts": 25.4,
+     "slot": 4
+    },
+    {
+     "handle": "avobttam",
+     "name": "Amon-Ra St. Brown",
+     "pos": "WR",
+     "team": "DET",
+     "pts": 25.2,
+     "slot": 1
+    }
+   ],
+   "dud_starters": [
+    {
+     "handle": "joefanelli90",
+     "name": "DeVonta Smith",
+     "pos": "WR",
+     "team": "PHI",
+     "pts": 0.0,
+     "slot": 1
+    },
+    {
+     "handle": "CodyPowers28",
+     "name": "Mike Evans",
+     "pos": "WR",
+     "team": "SF",
+     "pts": 2.8,
+     "slot": 3
+    },
+    {
+     "handle": "CodyPowers28",
+     "name": "Rhamondre Stevenson",
+     "pos": "RB",
+     "team": "NE",
+     "pts": 7.5,
+     "slot": 0
+    },
+    {
+     "handle": "avobttam",
+     "name": "Tee Higgins",
+     "pos": "WR",
+     "team": "CIN",
+     "pts": 7.6,
+     "slot": 1
+    },
+    {
+     "handle": "CodyPowers28",
+     "name": "Brock Bowers",
+     "pos": "TE",
+     "team": "LV",
+     "pts": 8.5,
+     "slot": 2
+    },
+    {
+     "handle": "avobttam",
+     "name": "Derrick Henry",
+     "pos": "RB",
+     "team": "BAL",
+     "pts": 8.6,
+     "slot": 1
+    },
+    {
+     "handle": "ButtFumble06",
+     "name": "T.J. Hockenson",
+     "pos": "TE",
+     "team": "MIN",
+     "pts": 9.8,
+     "slot": 0
+    },
+    {
+     "handle": "joefanelli90",
+     "name": "Bucky Irving",
+     "pos": "RB",
+     "team": "TB",
+     "pts": 9.8,
+     "slot": 1
+    }
+   ],
+   "transactions": {
+    "waivers": [
+     {
+      "player_id": "5844",
+      "player": "T.J. Hockenson",
+      "pos": "TE",
+      "handle": "ButtFumble06",
+      "bid": 3,
+      "bidders": 1,
+      "runner_up": null,
+      "losers": []
+     },
+     {
+      "player_id": "7543",
+      "player": "Travis Etienne Jr.",
+      "pos": "RB",
+      "handle": "CodyPowers28",
+      "bid": 0,
+      "bidders": 1,
+      "runner_up": null,
+      "losers": []
+     },
+     {
+      "player_id": "10236",
+      "player": "Dalton Kincaid",
+      "pos": "TE",
+      "handle": "joefanelli90",
+      "bid": 0,
+      "bidders": 1,
+      "runner_up": null,
+      "losers": []
+     },
+     {
+      "player_id": "11635",
+      "player": "Ladd McConkey",
+      "pos": "WR",
+      "handle": "ButtFumble06",
+      "bid": 0,
+      "bidders": 1,
+      "runner_up": null,
+      "losers": []
+     },
+     {
+      "player_id": "8144",
+      "player": "Chris Olave",
+      "pos": "WR",
+      "handle": "CodyPowers28",
+      "bid": 0,
+      "bidders": 1,
+      "runner_up": null,
+      "losers": []
+     }
+    ],
+    "lost_bids": [],
+    "faab_spent": 3,
+    "free_agents": [
+     {
+      "handle": "avobttam",
+      "player": "Derrick Henry",
+      "drops": [
+       "Jayden Daniels"
+      ]
+     },
+     {
+      "handle": "CodyPowers28",
+      "player": "Kyle Monangai",
+      "drops": [
+       "Bhayshul Tuten"
+      ]
+     }
+    ],
+    "trades": []
+   },
+   "death": {
+    "kind": "death",
+    "confirmed": false,
+    "handle": "avobttam",
+    "name": "avobttam",
+    "team_name": "The Executioner",
+    "points": 123.38,
+    "proj": 141.51,
+    "place": 5,
+    "teams": 18,
+    "ordinal": "5th",
+    "survivor": {
+     "handle": "CodyPowers28",
+     "points": 124.44
+    },
+    "margin": 1.06,
+    "champion": null,
+    "lineup": [
+     {
+      "name": "Joe Burrow",
+      "pos": "QB",
+      "team": "CIN",
+      "pts": 14.68,
+      "proj": 23.23
+     },
+     {
+      "name": "Christian McCaffrey",
+      "pos": "RB",
+      "team": "SF",
+      "pts": 13.6,
+      "proj": 18.85
+     },
+     {
+      "name": "Derrick Henry",
+      "pos": "RB",
+      "team": "BAL",
+      "pts": 8.6,
+      "proj": 14.64
+     },
+     {
+      "name": "Amon-Ra St. Brown",
+      "pos": "WR",
+      "team": "DET",
+      "pts": 25.2,
+      "proj": 23.03
+     },
+     {
+      "name": "Zay Flowers",
+      "pos": "WR",
+      "team": "BAL",
+      "pts": 18.8,
+      "proj": 16.61
+     },
+     {
+      "name": "Isaiah Likely",
+      "pos": "TE",
+      "team": "NYG",
+      "pts": 19.6,
+      "proj": 11.66
+     },
+     {
+      "name": "Tee Higgins",
+      "pos": "WR",
+      "team": "CIN",
+      "pts": 7.6,
+      "proj": 15.29
+     },
+     {
+      "name": "Justin Jefferson",
+      "pos": "WR",
+      "team": "MIN",
+      "pts": 15.3,
+      "proj": 18.2
+     }
+    ],
+    "bench": [
+     {
+      "name": "DJ Moore",
+      "pos": "WR",
+      "team": "BUF",
+      "pts": 20.0,
+      "proj": 12.59
+     },
+     {
+      "name": "Sam LaPorta",
+      "pos": "TE",
+      "team": "DET",
+      "pts": 5.8,
+      "proj": 12.8
+     },
+     {
+      "name": "Ollie Gordon II",
+      "pos": "RB",
+      "team": "MIA",
+      "pts": 0.0,
+      "proj": 0.0
+     },
+     {
+      "name": "D'Andre Swift",
+      "pos": "RB",
+      "team": "CHI",
+      "pts": 0.0,
+      "proj": 0.0
+     },
+     {
+      "name": "George Pickens",
+      "pos": "WR",
+      "team": "DAL",
+      "pts": 0.0,
+      "proj": 0.0
+     }
+    ],
+    "blame": {
+     "kind": "start_sit",
+     "gain": 12.4,
+     "in": "DJ Moore",
+     "in_pts": 20.0,
+     "out": "Tee Higgins",
+     "out_pts": 7.6,
+     "slot": "WRRB_FLEX",
+     "out_proj": 15.29
+    },
+    "busts": [
+     {
+      "name": "Joe Burrow",
+      "pos": "QB",
+      "team": "CIN",
+      "pts": 14.68,
+      "proj": 23.23
+     },
+     {
+      "name": "Tee Higgins",
+      "pos": "WR",
+      "team": "CIN",
+      "pts": 7.6,
+      "proj": 15.29
+     },
+     {
+      "name": "Derrick Henry",
+      "pos": "RB",
+      "team": "BAL",
+      "pts": 8.6,
+      "proj": 14.64
+     }
+    ],
+    "zeros": [],
+    "optimal": 135.78,
+    "season_weeks": [
+     {
+      "week": 1,
+      "points": 155.0,
+      "rank": 2,
+      "alive": 18
+     },
+     {
+      "week": 2,
+      "points": 114.28,
+      "rank": 4,
+      "alive": 17
+     },
+     {
+      "week": 3,
+      "points": 124.7,
+      "rank": 3,
+      "alive": 16
+     },
+     {
+      "week": 4,
+      "points": 121.64,
+      "rank": 7,
+      "alive": 15
+     },
+     {
+      "week": 5,
+      "points": 138.5,
+      "rank": 4,
+      "alive": 14
+     },
+     {
+      "week": 6,
+      "points": 145.86,
+      "rank": 1,
+      "alive": 13
+     },
+     {
+      "week": 7,
+      "points": 135.48,
+      "rank": 1,
+      "alive": 12
+     },
+     {
+      "week": 8,
+      "points": 173.88,
+      "rank": 1,
+      "alive": 11
+     },
+     {
+      "week": 9,
+      "points": 120.64,
+      "rank": 5,
+      "alive": 10
+     },
+     {
+      "week": 10,
+      "points": 189.46,
+      "rank": 1,
+      "alive": 9
+     },
+     {
+      "week": 11,
+      "points": 120.0,
+      "rank": 5,
+      "alive": 8
+     },
+     {
+      "week": 12,
+      "points": 136.7,
+      "rank": 5,
+      "alive": 7
+     },
+     {
+      "week": 13,
+      "points": 123.04,
+      "rank": 5,
+      "alive": 6
+     },
+     {
+      "week": 14,
+      "points": 123.38,
+      "rank": 5,
+      "alive": 5
+     }
+    ],
+    "faab": {
+     "budget": 1000,
+     "spent": 998,
+     "left": 2,
+     "claims_won": 9,
+     "biggest": {
+      "week": 6,
+      "player": "Justin Jefferson",
+      "bid": 422
+     }
+    },
+    "career": [
+     {
+      "season": 2023,
+      "place": 7,
+      "teams": 18,
+      "team_name": "The Executioner",
+      "chopped_week": 12,
+      "place_prize": 0,
+      "weekly_highs": [],
+      "weekly_prize": 0
+     },
+     {
+      "season": 2024,
+      "place": 1,
+      "teams": 18,
+      "team_name": "The Executioner",
+      "chopped_week": null,
+      "place_prize": 350,
+      "weekly_highs": [
+       10,
+       12,
+       14,
+       15,
+       17
+      ],
+      "weekly_prize": 125
+     },
+     {
+      "season": 2025,
+      "place": 17,
+      "teams": 18,
+      "team_name": "The Executioner",
+      "chopped_week": 2,
+      "place_prize": 0,
+      "weekly_highs": [],
+      "weekly_prize": 0
+     },
+     {
+      "season": 2026,
+      "place": 5,
+      "teams": 18,
+      "team_name": "The Executioner",
+      "chopped_week": 14,
+      "place_prize": 0,
+      "weekly_highs": [
+       6,
+       7,
+       8,
+       10
+      ],
+      "weekly_prize": 100,
+      "current": true
+     }
+    ],
+    "lifetime": {
+     "earned": 575,
+     "seasons": 4,
+     "cashes": 1,
+     "weekly_highs": 9,
+     "best_place": 1
+    }
+   }
+  },
+  "two_mitchs": {
+   "league_id": "1383837552376545280",
+   "league_name": "2 Mitchs 1 Cup",
+   "provisional": false,
+   "outlook": {
+    "through_week": 14,
+    "power": [
+     {
+      "rank": 1,
+      "prev_rank": 1,
+      "name": "Austin Hendrickson",
+      "handle": "Bogeyman28",
+      "record": "8-6",
+      "allplay": "107-47",
+      "allplay_pct": 69.5,
+      "ppg": 138.44,
+      "last3": 144.14,
+      "luck": -1.7,
+      "score": 1.432
+     },
+     {
+      "rank": 2,
+      "prev_rank": 2,
+      "name": "Matt Bova",
+      "handle": "avobttam",
+      "record": "12-2",
+      "allplay": "113-41",
+      "allplay_pct": 73.4,
+      "ppg": 143.3,
+      "last3": 119.47,
+      "luck": 1.7,
+      "score": 1.281
+     },
+     {
+      "rank": 3,
+      "prev_rank": 3,
+      "name": "Andrew Evans",
+      "handle": "BigOleTDs21",
+      "record": "7-7",
+      "allplay": "96-58",
+      "allplay_pct": 62.3,
+      "ppg": 130.74,
+      "last3": 122.77,
+      "luck": -1.7,
+      "score": 0.645
+     },
+     {
+      "rank": 4,
+      "prev_rank": 4,
+      "name": "Nick Merkel",
+      "handle": "MerkDaddy36",
+      "record": "6-8",
+      "allplay": "92-62",
+      "allplay_pct": 59.7,
+      "ppg": 129.19,
+      "last3": 115.15,
+      "luck": -2.4,
+      "score": 0.393
+     },
+     {
+      "rank": 5,
+      "prev_rank": 6,
+      "name": "Jack Hawkins",
+      "handle": "JellyRoll6884",
+      "record": "7-7",
+      "allplay": "85-69",
+      "allplay_pct": 55.2,
+      "ppg": 129.12,
+      "last3": 114.85,
+      "luck": -0.7,
+      "score": 0.233
+     },
+     {
+      "rank": 6,
+      "prev_rank": 7,
+      "name": "Mitch Blackwell",
+      "handle": "MJBlack",
+      "record": "10-4",
+      "allplay": "81-73",
+      "allplay_pct": 52.6,
+      "ppg": 123.74,
+      "last3": 124.05,
+      "luck": 2.6,
+      "score": 0.16
+     },
+     {
+      "rank": 7,
+      "prev_rank": 5,
+      "name": "Katie Bogardus",
+      "handle": "katiestout13",
+      "record": "5-9",
+      "allplay": "76-78",
+      "allplay_pct": 49.4,
+      "ppg": 120.45,
+      "last3": 131.59,
+      "luck": -1.9,
+      "score": 0.091
+     },
+     {
+      "rank": 8,
+      "prev_rank": 9,
+      "name": "Jon Carter",
+      "handle": "jonicarter89",
+      "record": "9-5",
+      "allplay": "74-80",
+      "allplay_pct": 48.1,
+      "ppg": 118.79,
+      "last3": 131.29,
+      "luck": 2.3,
+      "score": 0.0
+     },
+     {
+      "rank": 9,
+      "prev_rank": 8,
+      "name": "Chris Merkel",
+      "handle": "CHRISMERKELDUH",
+      "record": "6-8",
+      "allplay": "65-89",
+      "allplay_pct": 42.2,
+      "ppg": 118.76,
+      "last3": 133.07,
+      "luck": 0.1,
+      "score": -0.169
+     },
+     {
+      "rank": 10,
+      "prev_rank": 11,
+      "name": "Jake Bogardus",
+      "handle": "djbogardus72",
+      "record": "4-10",
+      "allplay": "45-109",
+      "allplay_pct": 29.2,
+      "ppg": 106.44,
+      "last3": 115.29,
+      "luck": -0.1,
+      "score": -1.211
+     },
+     {
+      "rank": 11,
+      "prev_rank": 10,
+      "name": "Chris Bova",
+      "handle": "cbova1222",
+      "record": "7-7",
+      "allplay": "53-101",
+      "allplay_pct": 34.4,
+      "ppg": 110.35,
+      "last3": 96.55,
+      "luck": 2.2,
+      "score": -1.244
+     },
+     {
+      "rank": 12,
+      "prev_rank": 12,
+      "name": "Mitch Pletcher",
+      "handle": "Mpletcher",
+      "record": "3-11",
+      "allplay": "37-117",
+      "allplay_pct": 24.0,
+      "ppg": 102.13,
+      "last3": 108.21,
+      "luck": -0.4,
+      "score": -1.612
+     }
+    ],
+    "power_weights": {
+     "allplay_pct": 0.5,
+     "ppg": 0.3,
+     "last3": 0.2
+    },
+    "odds": {
+     "sims": 10000,
+     "team_cv": 0.17,
+     "calibration": null,
+     "in_band": false,
+     "teams": [
+      {
+       "name": "Matt Bova",
+       "handle": "avobttam",
+       "record": "12-2",
+       "proj_record": "12.0-2.0",
+       "proj_pf": 2006.2,
+       "playoff": 100.0,
+       "bye": 100.0,
+       "final": 45.9,
+       "title": 29.5,
+       "seed_pct": [
+        100.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+       ],
+       "prev_playoff": 100.0,
+       "prev_title": 30.2
+      },
+      {
+       "name": "Austin Hendrickson",
+       "handle": "Bogeyman28",
+       "record": "8-6",
+       "proj_record": "8.0-6.0",
+       "proj_pf": 1938.1,
+       "playoff": 100.0,
+       "bye": 0.0,
+       "final": 41.1,
+       "title": 28.6,
+       "seed_pct": [
+        0.0,
+        0.0,
+        0.0,
+        100.0,
+        0.0,
+        0.0
+       ],
+       "prev_playoff": 96.6,
+       "prev_title": 27.0
+      },
+      {
+       "name": "Jack Hawkins",
+       "handle": "JellyRoll6884",
+       "record": "7-7",
+       "proj_record": "7.0-7.0",
+       "proj_pf": 1807.7,
+       "playoff": 100.0,
+       "bye": 0.0,
+       "final": 37.6,
+       "title": 12.0,
+       "seed_pct": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        100.0
+       ],
+       "prev_playoff": 77.0,
+       "prev_title": 8.2
+      },
+      {
+       "name": "Mitch Blackwell",
+       "handle": "MJBlack",
+       "record": "10-4",
+       "proj_record": "10.0-4.0",
+       "proj_pf": 1732.3,
+       "playoff": 100.0,
+       "bye": 100.0,
+       "final": 37.2,
+       "title": 11.7,
+       "seed_pct": [
+        0.0,
+        100.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+       ],
+       "prev_playoff": 100.0,
+       "prev_title": 10.9
+      },
+      {
+       "name": "Jon Carter",
+       "handle": "jonicarter89",
+       "record": "9-5",
+       "proj_record": "9.0-5.0",
+       "proj_pf": 1663.1,
+       "playoff": 100.0,
+       "bye": 0.0,
+       "final": 25.1,
+       "title": 9.8,
+       "seed_pct": [
+        0.0,
+        0.0,
+        100.0,
+        0.0,
+        0.0,
+        0.0
+       ],
+       "prev_playoff": 98.8,
+       "prev_title": 7.5
+      },
+      {
+       "name": "Andrew Evans",
+       "handle": "BigOleTDs21",
+       "record": "7-7",
+       "proj_record": "7.0-7.0",
+       "proj_pf": 1830.3,
+       "playoff": 100.0,
+       "bye": 0.0,
+       "final": 12.9,
+       "title": 8.5,
+       "seed_pct": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        100.0,
+        0.0
+       ],
+       "prev_playoff": 90.8,
+       "prev_title": 12.8
+      },
+      {
+       "name": "Mitch Pletcher",
+       "handle": "Mpletcher",
+       "record": "3-11",
+       "proj_record": "3.0-11.0",
+       "proj_pf": 1429.8,
+       "playoff": 0.0,
+       "bye": 0.0,
+       "final": 0.0,
+       "title": 0.0,
+       "seed_pct": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+       ],
+       "prev_playoff": 0.0,
+       "prev_title": 0.0
+      },
+      {
+       "name": "Nick Merkel",
+       "handle": "MerkDaddy36",
+       "record": "6-8",
+       "proj_record": "6.0-8.0",
+       "proj_pf": 1808.6,
+       "playoff": 0.0,
+       "bye": 0.0,
+       "final": 0.0,
+       "title": 0.0,
+       "seed_pct": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+       ],
+       "prev_playoff": 6.9,
+       "prev_title": 1.0
+      },
+      {
+       "name": "Katie Bogardus",
+       "handle": "katiestout13",
+       "record": "5-9",
+       "proj_record": "5.0-9.0",
+       "proj_pf": 1686.3,
+       "playoff": 0.0,
+       "bye": 0.0,
+       "final": 0.0,
+       "title": 0.0,
+       "seed_pct": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+       ],
+       "prev_playoff": 0.0,
+       "prev_title": 0.0
+      },
+      {
+       "name": "Jake Bogardus",
+       "handle": "djbogardus72",
+       "record": "4-10",
+       "proj_record": "4.0-10.0",
+       "proj_pf": 1490.1,
+       "playoff": 0.0,
+       "bye": 0.0,
+       "final": 0.0,
+       "title": 0.0,
+       "seed_pct": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+       ],
+       "prev_playoff": 0.0,
+       "prev_title": 0.0
+      },
+      {
+       "name": "Chris Merkel",
+       "handle": "CHRISMERKELDUH",
+       "record": "6-8",
+       "proj_record": "6.0-8.0",
+       "proj_pf": 1662.6,
+       "playoff": 0.0,
+       "bye": 0.0,
+       "final": 0.0,
+       "title": 0.0,
+       "seed_pct": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+       ],
+       "prev_playoff": 0.0,
+       "prev_title": 0.0
+      },
+      {
+       "name": "Chris Bova",
+       "handle": "cbova1222",
+       "record": "7-7",
+       "proj_record": "7.0-7.0",
+       "proj_pf": 1545.0,
+       "playoff": 0.0,
+       "bye": 0.0,
+       "final": 0.0,
+       "title": 0.0,
+       "seed_pct": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+       ],
+       "prev_playoff": 29.9,
+       "prev_title": 2.5
+      }
+     ]
+    }
+   },
+   "proj_bias": -0.2,
+   "roster_positions": [
+    "QB",
+    "RB",
+    "RB",
+    "WR",
+    "WR",
+    "TE",
+    "FLEX",
+    "WRRB_FLEX",
+    "WRRB_FLEX"
+   ],
+   "matchups": [
+    {
+     "matchup_id": 1,
+     "winner": {
+      "roster_id": 12,
+      "handle": "jonicarter89",
+      "name": "Jon Carter",
+      "team_name": "The Fighting Jonicart89s",
+      "matchup_id": 1,
+      "points": 171.14,
+      "proj": 124.16,
+      "delta": 46.98,
+      "starters": [
+       {
+        "pid": "4984",
+        "name": "Josh Allen",
+        "pos": "QB",
+        "team": "BUF",
+        "pts": 44.14,
+        "proj": 23.31,
+        "slot": 4,
+        "injury": null
+       },
+       {
+        "pid": "4034",
+        "name": "Christian McCaffrey",
+        "pos": "RB",
+        "team": "SF",
+        "pts": 13.6,
+        "proj": 18.85,
+        "slot": 3,
+        "injury": null
+       },
+       {
+        "pid": "12469",
+        "name": "Dylan Sampson",
+        "pos": "RB",
+        "team": "CLE",
+        "pts": 16.1,
+        "proj": 11.99,
+        "slot": 1,
+        "injury": null
+       },
+       {
+        "pid": "8148",
+        "name": "Jameson Williams",
+        "pos": "WR",
+        "team": "DET",
+        "pts": 31.5,
+        "proj": 15.65,
+        "slot": 1,
+        "injury": null
+       },
+       {
+        "pid": "7569",
+        "name": "Nico Collins",
+        "pos": "WR",
+        "team": "HOU",
+        "pts": 15.3,
+        "proj": 14.97,
+        "slot": 1,
+        "injury": null
+       },
+       {
+        "pid": "5844",
+        "name": "T.J. Hockenson",
+        "pos": "TE",
+        "team": "MIN",
+        "pts": 9.8,
+        "proj": 11.88,
+        "slot": 0,
+        "injury": null
+       },
+       {
+        "pid": "1479",
+        "name": "Keenan Allen",
+        "pos": "WR",
+        "team": "SF",
+        "pts": 5.9,
+        "proj": 6.67,
+        "slot": 3,
+        "injury": null
+       },
+       {
+        "pid": "13298",
+        "name": "KC Concepcion Jr.",
+        "pos": "WR",
+        "team": "CLE",
+        "pts": 16.9,
+        "proj": 10.87,
+        "slot": 1,
+        "injury": null
+       },
+       {
+        "pid": "12492",
+        "name": "Pat Bryant",
+        "pos": "WR",
+        "team": "DEN",
+        "pts": 17.9,
+        "proj": 9.97,
+        "slot": 1,
+        "injury": null
+       }
+      ],
+      "bench": [
+       {
+        "pid": "12524",
+        "name": "Shedeur Sanders",
+        "pos": "QB",
+        "team": "CLE",
+        "pts": 17.7,
+        "proj": 15.67,
+        "injury": null
+       },
+       {
+        "pid": "13414",
+        "name": "Kaelon Black",
+        "pos": "RB",
+        "team": "SF",
+        "pts": 13.0,
+        "proj": 4.15,
+        "injury": null
+       },
+       {
+        "pid": "8121",
+        "name": "Romeo Doubs",
+        "pos": "WR",
+        "team": "NE",
+        "pts": 9.4,
+        "proj": 6.19,
+        "injury": null
+       },
+       {
+        "pid": "4147",
+        "name": "Samaje Perine",
+        "pos": "RB",
+        "team": "CIN",
+        "pts": 3.1,
+        "proj": 8.14,
+        "injury": null
+       },
+       {
+        "pid": "12517",
+        "name": "Colston Loveland",
+        "pos": "TE",
+        "team": "CHI",
+        "pts": 0.0,
+        "proj": 0.0,
+        "injury": "Out"
+       },
+       {
+        "pid": "12529",
+        "name": "TreVeyon Henderson",
+        "pos": "RB",
+        "team": "NE",
+        "pts": 0.0,
+        "proj": 0.0,
+        "injury": "IR"
+       }
+      ],
+      "bench_points": 43.2,
+      "left_on_bench": 7.1,
+      "best_swap": {
+       "gain": 7.1,
+       "in": "Kaelon Black",
+       "in_pts": 13.0,
+       "out": "Keenan Allen",
+       "out_pts": 5.9,
+       "slot": "FLEX"
+      },
+      "zeros": [],
+      "injured_starters": [],
+      "record": "9-5",
+      "delta_net": 47.18
+     },
+     "loser": {
+      "roster_id": 8,
+      "handle": "CHRISMERKELDUH",
+      "name": "Chris Merkel",
+      "team_name": "The PRICE is Wrong, Bob",
+      "matchup_id": 1,
+      "points": 132.66,
+      "proj": 113.06,
+      "delta": 19.6,
+      "starters": [
+       {
+        "pid": "9758",
+        "name": "C.J. Stroud",
+        "pos": "QB",
+        "team": "HOU",
+        "pts": 16.26,
+        "proj": 23.46,
+        "slot": 1,
+        "injury": null
+       },
+       {
+        "pid": "7543",
+        "name": "Travis Etienne Jr.",
+        "pos": "RB",
+        "team": "NO",
+        "pts": 14.9,
+        "proj": 10.62,
+        "slot": 1,
+        "injury": null
+       },
+       {
+        "pid": "9511",
+        "name": "Keaton Mitchell",
+        "pos": "RB",
+        "team": "LAC",
+        "pts": 0.0,
+        "proj": 8.08,
+        "slot": 2,
+        "injury": null
+       },
+       {
+        "pid": "13281",
+        "name": "Jordyn Tyson",
+        "pos": "WR",
+        "team": "NO",
+        "pts": 11.6,
+        "proj": 7.35,
+        "slot": 1,
+        "injury": null
+       },
+       {
+        "pid": "13279",
+        "name": "Carnell Tate",
+        "pos": "WR",
+        "team": "TEN",
+        "pts": 23.2,
+        "proj": 14.89,
+        "slot": 1,
+        "injury": null
+       },
+       {
+        "pid": "9484",
+        "name": "Tucker Kraft",
+        "pos": "TE",
+        "team": "GB",
+        "pts": 8.7,
+        "proj": 10.6,
+        "slot": 4,
+        "injury": "Out"
+       },
+       {
+        "pid": "9502",
+        "name": "Tank Dell",
+        "pos": "WR",
+        "team": "HOU",
+        "pts": 6.0,
+        "proj": 7.82,
+        "slot": 1,
+        "injury": null
+       },
+       {
+        "pid": "12501",
+        "name": "Matthew Golden",
+        "pos": "WR",
+        "team": "GB",
+        "pts": 25.4,
+        "proj": 15.85,
+        "slot": 4,
+        "injury": null
+       },
+       {
+        "pid": "8112",
+        "name": "Drake London",
+        "pos": "WR",
+        "team": "ATL",
+        "pts": 26.6,
+        "proj": 14.39,
+        "slot": 1,
+        "injury": null
+       }
+      ],
+      "bench": [
+       {
+        "pid": "13317",
+        "name": "Ted Hurst III",
+        "pos": "WR",
+        "team": "TB",
+        "pts": 25.5,
+        "proj": 7.58,
+        "injury": null
+       },
+       {
+        "pid": "11834",
+        "name": "Devaughn Vele",
+        "pos": "WR",
+        "team": "NO",
+        "pts": 6.1,
+        "proj": 8.0,
+        "injury": null
+       },
+       {
+        "pid": "2505",
+        "name": "Darren Waller",
+        "pos": "TE",
+        "team": "CAR",
+        "pts": 0.0,
+        "proj": 0.0,
+        "injury": "Out"
+       },
+       {
+        "pid": "4881",
+        "name": "Lamar Jackson",
+        "pos": "QB",
+        "team": "BAL",
+        "pts": 0.0,
+        "proj": 0.0,
+        "injury": "IR"
+       },
+       {
+        "pid": "7567",
+        "name": "Kenny Gainwell",
+        "pos": "RB",
+        "team": "TB",
+        "pts": 0.0,
+        "proj": 0.0,
+        "injury": "IR"
+       },
+       {
+        "pid": "8132",
+        "name": "Tyler Allgeier",
+        "pos": "RB",
+        "team": "ARI",
+        "pts": 0.0,
+        "proj": 0.0,
+        "injury": null
+       },
+       {
+        "pid": "9493",
+        "name": "Puka Nacua",
+        "pos": "WR",
+        "team": "LAR",
+        "pts": 0.0,
+        "proj": 0.0,
+        "injury": "IR"
+       }
+      ],
+      "bench_points": 31.6,
+      "left_on_bench": 19.5,
+      "best_swap": {
+       "gain": 19.5,
+       "in": "Ted Hurst III",
+       "in_pts": 25.5,
+       "out": "Tank Dell",
+       "out_pts": 6.0,
+       "slot": "FLEX"
+      },
+      "zeros": [
+       "Keaton Mitchell"
+      ],
+      "injured_starters": [
+       "Tucker Kraft (Out)"
+      ],
+      "record": "6-8",
+      "delta_net": 19.8
+     },
+     "margin": 38.48,
+     "tags": []
+    },
+    {
+     "matchup_id": 2,
+     "winner": {
+      "roster_id": 7,
+      "handle": "djbogardus72",
+      "name": "Jake Bogardus",
+      "team_name": "BoKnows",
+      "matchup_id": 2,
+      "points": 141.38,
+      "proj": 123.92,
+      "delta": 17.46,
+      "starters": [
+       {
+        "pid": "6804",
+        "name": "Jordan Love",
+        "pos": "QB",
+        "team": "GB",
+        "pts": 35.28,
+        "proj": 22.21,
+        "slot": 4,
+        "injury": null
+       },
+       {
+        "pid": "9509",
+        "name": "Bijan Robinson",
+        "pos": "RB",
+        "team": "ATL",
+        "pts": 14.4,
+        "proj": 20.07,
+        "slot": 1,
+        "injury": null
+       },
+       {
+        "pid": "12489",
+        "name": "RJ Harvey",
+        "pos": "RB",
+        "team": "DEN",
+        "pts": 15.1,
+        "proj": 8.83,
+        "slot": 1,
+        "injury": null
+       },
+       {
+        "pid": "11632",
+        "name": "Malik Nabers",
+        "pos": "WR",
+        "team": "NYG",
+        "pts": 13.6,
+        "proj": 12.8,
+        "slot": 3,
+        "injury": null
+       },
+       {
+        "pid": "11635",
+        "name": "Ladd McConkey",
+        "pos": "WR",
+        "team": "LAC",
+        "pts": 18.0,
+        "proj": 13.4,
+        "slot": 2,
+        "injury": null
+       },
+       {
+        "pid": "7553",
+        "name": "Kyle Pitts Sr.",
+        "pos": "TE",
+        "team": "ATL",
+        "pts": 6.8,
+        "proj": 7.72,
+        "slot": 1,
+        "injury": null
+       },
+       {
+        "pid": "13296",
+        "name": "Caleb Douglas",
+        "pos": "WR",
+        "team": "MIA",
+        "pts": 12.4,
+        "proj": 9.02,
+        "slot": 1,
+        "injury": "Questionable"
+       },
+       {
+        "pid": "12534",
+        "name": "Kyle Monangai",
+        "pos": "RB",
+        "team": "CHI",
+        "pts": 16.2,
+        "proj": 16.01,
+        "slot": 1,
+        "injury": null
+       },
+       {
+        "pid": "8146",
+        "name": "Garrett Wilson",
+        "pos": "WR",
+        "team": "NYJ",
+        "pts": 9.6,
+        "proj": 13.86,
+        "slot": 1,
+        "injury": null
+       }
+      ],
+      "bench": [
+       {
+        "pid": "11583",
+        "name": "Jonathon Brooks",
+        "pos": "RB",
+        "team": "CAR",
+        "pts": 14.9,
+        "proj": 6.09,
+        "injury": null
+       },
+       {
+        "pid": "5995",
+        "name": "Justice Hill",
+        "pos": "RB",
+        "team": "BAL",
+        "pts": 12.9,
+        "proj": 5.63,
+        "injury": null
+       },
+       {
+        "pid": "4993",
+        "name": "Mike Gesicki",
+        "pos": "TE",
+        "team": "CIN",
+        "pts": 5.9,
+        "proj": 7.9,
+        "injury": null
+       },
+       {
+        "pid": "5045",
+        "name": "Courtland Sutton",
+        "pos": "WR",
+        "team": "DEN",
+        "pts": 5.5,
+        "proj": 5.13,
+        "injury": null
+       },
+       {
+        "pid": "13285",
+        "name": "Malachi Fields",
+        "pos": "WR",
+        "team": "NYG",
+        "pts": 0.0,
+        "proj": 6.52,
+        "injury": null
+       },
+       {
+        "pid": "13287",
+        "name": "Jeremiyah Love",
+        "pos": "RB",
+        "team": "ARI",
+        "pts": 0.0,
+        "proj": 0.0,
+        "injury": "IR"
+       },
+       {
+        "pid": "13417",
+        "name": "De'Zhaun Stribling",
+        "pos": "WR",
+        "team": "SF",
+        "pts": 0.0,
+        "proj": 0.0,
+        "injury": "IR"
+       }
+      ],
+      "bench_points": 39.2,
+      "left_on_bench": 5.8,
+      "best_swap": {
+       "gain": 5.3,
+       "in": "Jonathon Brooks",
+       "in_pts": 14.9,
+       "out": "Garrett Wilson",
+       "out_pts": 9.6,
+       "slot": "WRRB_FLEX"
+      },
+      "zeros": [],
+      "injured_starters": [],
+      "record": "4-10",
+      "delta_net": 17.66
+     },
+     "loser": {
+      "roster_id": 4,
+      "handle": "JellyRoll6884",
+      "name": "Jack Hawkins",
+      "team_name": "DABUCKS",
+      "matchup_id": 2,
+      "points": 115.38,
+      "proj": 120.77,
+      "delta": -5.39,
+      "starters": [
+       {
+        "pid": "6770",
+        "name": "Joe Burrow",
+        "pos": "QB",
+        "team": "CIN",
+        "pts": 14.68,
+        "proj": 23.82,
+        "slot": 1,
+        "injury": null
+       },
+       {
+        "pid": "8150",
+        "name": "Kyren Williams",
+        "pos": "RB",
+        "team": "LAR",
+        "pts": 3.5,
+        "proj": 10.32,
+        "slot": 3,
+        "injury": null
+       },
+       {
+        "pid": "5967",
+        "name": "Tony Pollard",
+        "pos": "RB",
+        "team": "TEN",
+        "pts": 24.8,
+        "proj": 16.27,
+        "slot": 1,
+        "injury": null
+       },
+       {
+        "pid": "7564",
+        "name": "Ja'Marr Chase",
+        "pos": "WR",
+        "team": "CIN",
+        "pts": 15.0,
+        "proj": 17.73,
+        "slot": 1,
+        "injury": null
+       },
+       {
+        "pid": "11646",
+        "name": "Jalen Coker",
+        "pos": "WR",
+        "team": "CAR",
+        "pts": 17.0,
+        "proj": 13.18,
+        "slot": 1,
+        "injury": null
+       },
+       {
+        "pid": "8131",
+        "name": "Isaiah Likely",
+        "pos": "TE",
+        "team": "NYG",
+        "pts": 19.6,
+        "proj": 11.66,
+        "slot": 3,
+        "injury": null
+       },
+       {
+        "pid": "13294",
+        "name": "Makai Lemon",
+        "pos": "WR",
+        "team": "PHI",
+        "pts": 8.7,
+        "proj": 7.12,
+        "slot": 1,
+        "injury": null
+       },
+       {
+        "pid": "13346",
+        "name": "Denzel Boston",
+        "pos": "WR",
+        "team": "CLE",
+        "pts": 3.2,
+        "proj": 9.88,
+        "slot": 1,
+        "injury": "Out"
+       },
+       {
+        "pid": "12514",
+        "name": "Emeka Egbuka",
+        "pos": "WR",
+        "team": "TB",
+        "pts": 8.9,
+        "proj": 10.79,
+        "slot": 1,
+        "injury": null
+       }
+      ],
+      "bench": [
+       {
+        "pid": "4046",
+        "name": "Patrick Mahomes",
+        "pos": "QB",
+        "team": "KC",
+        "pts": 19.92,
+        "proj": 24.39,
+        "injury": "Questionable"
+       },
+       {
+        "pid": "7021",
+        "name": "Rico Dowdle",
+        "pos": "RB",
+        "team": "PIT",
+        "pts": 4.5,
+        "proj": 7.91,
+        "injury": null
+       },
+       {
+        "pid": "12495",
+        "name": "Ollie Gordon II",
+        "pos": "RB",
+        "team": "MIA",
+        "pts": 0.0,
+        "proj": 0.0,
+        "injury": "Out"
+       },
+       {
+        "pid": "13301",
+        "name": "Antonio Williams",
+        "pos": "WR",
+        "team": "WAS",
+        "pts": 0.0,
+        "proj": 0.0,
+        "injury": "Out"
+       },
+       {
+        "pid": "9480",
+        "name": "Brenton Strange",
+        "pos": "TE",
+        "team": "JAX",
+        "pts": 0.0,
+        "proj": 9.33,
+        "injury": null
+       }
+      ],
+      "bench_points": 24.42,
+      "left_on_bench": 6.54,
+      "best_swap": {
+       "gain": 5.24,
+       "in": "Patrick Mahomes",
+       "in_pts": 19.92,
+       "out": "Joe Burrow",
+       "out_pts": 14.68,
+       "slot": "QB"
+      },
+      "zeros": [],
+      "injured_starters": [
+       "Denzel Boston (Out)"
+      ],
+      "record": "7-7",
+      "delta_net": -5.19
+     },
+     "margin": 26.0,
+     "tags": []
+    },
+    {
+     "matchup_id": 3,
+     "winner": {
+      "roster_id": 3,
+      "handle": "Bogeyman28",
+      "name": "Austin Hendrickson",
+      "team_name": "Bogeyman ",
+      "matchup_id": 3,
+      "points": 142.78,
+      "proj": 154.37,
+      "delta": -11.59,
+      "starters": [
+       {
+        "pid": "8183",
+        "name": "Brock Purdy",
+        "pos": "QB",
+        "team": "SF",
+        "pts": 23.48,
+        "proj": 22.93,
+        "slot": 3,
+        "injury": null
+       },
+       {
+        "pid": "7611",
+        "name": "Rhamondre Stevenson",
+        "pos": "RB",
+        "team": "NE",
+        "pts": 7.5,
+        "proj": 15.3,
+        "slot": 0,
+        "injury": null
+       },
+       {
+        "pid": "6813",
+        "name": "Jonathan Taylor",
+        "pos": "RB",
+        "team": "IND",
+        "pts": 23.5,
+        "proj": 17.46,
+        "slot": 1,
+        "injury": null
+       },
+       {
+        "pid": "10229",
+        "name": "Rashee Rice",
+        "pos": "WR",
+        "team": "KC",
+        "pts": 5.5,
+        "proj": 13.29,
+        "slot": 1,
+        "injury": null
+       },
+       {
+        "pid": "12519",
+        "name": "Luther Burden III",
+        "pos": "WR",
+        "team": "CHI",
+        "pts": 14.1,
+        "proj": 13.9,
+        "slot": 1,
+        "injury": null
+       },
+       {
+        "pid": "11604",
+        "name": "Brock Bowers",
+        "pos": "TE",
+        "team": "LV",
+        "pts": 8.5,
+        "proj": 18.17,
+        "slot": 2,
+        "injury": null
+       },
+       {
+        "pid": "13345",
+        "name": "Jonah Coleman",
+        "pos": "RB",
+        "team": "DEN",
+        "pts": 10.9,
+        "proj": 14.2,
+        "slot": 1,
+        "injury": null
+       },
+       {
+        "pid": "11584",
+        "name": "Bucky Irving",
+        "pos": "RB",
+        "team": "TB",
+        "pts": 9.8,
+        "proj": 19.63,
+        "slot": 1,
+        "injury": null
+       },
+       {
+        "pid": "7594",
+        "name": "Chuba Hubbard",
+        "pos": "RB",
+        "team": "CAR",
+        "pts": 39.5,
+        "proj": 19.49,
+        "slot": 1,
+        "injury": null
+       }
+      ],
+      "bench": [
+       {
+        "pid": "3163",
+        "name": "Jared Goff",
+        "pos": "QB",
+        "team": "DET",
+        "pts": 29.84,
+        "proj": 26.36,
+        "injury": null
+       },
+       {
+        "pid": "7002",
+        "name": "Juwan Johnson",
+        "pos": "TE",
+        "team": "NO",
+        "pts": 13.0,
+        "proj": 6.54,
+        "injury": null
+       },
+       {
+        "pid": "4199",
+        "name": "Aaron Jones Sr.",
+        "pos": "RB",
+        "team": "MIN",
+        "pts": 9.7,
+        "proj": 10.67,
+        "injury": null
+       },
+       {
+        "pid": "9482",
+        "name": "Michael Mayer",
+        "pos": "TE",
+        "team": "LV",
+        "pts": 5.7,
+        "proj": 6.61,
+        "injury": null
+       },
+       {
+        "pid": "4177",
+        "name": "Mack Hollins",
+        "pos": "WR",
+        "team": "NE",
+        "pts": 3.4,
+        "proj": 9.09,
+        "injury": null
+       }
+      ],
+      "bench_points": 61.64,
+      "left_on_bench": 13.06,
+      "best_swap": {
+       "gain": 6.36,
+       "in": "Jared Goff",
+       "in_pts": 29.84,
+       "out": "Brock Purdy",
+       "out_pts": 23.48,
+       "slot": "QB"
+      },
+      "zeros": [],
+      "injured_starters": [],
+      "record": "8-6",
+      "delta_net": -11.39
+     },
+     "loser": {
+      "roster_id": 5,
+      "handle": "MerkDaddy36",
+      "name": "Nick Merkel",
+      "team_name": "Moore Woody til it Hurts",
+      "matchup_id": 3,
+      "points": 129.26,
+      "proj": 127.7,
+      "delta": 1.56,
+      "starters": [
+       {
+        "pid": "11563",
+        "name": "Bo Nix",
+        "pos": "QB",
+        "team": "DEN",
+        "pts": 20.16,
+        "proj": 18.45,
+        "slot": 1,
+        "injury": null
+       },
+       {
+        "pid": "8138",
+        "name": "James Cook III",
+        "pos": "RB",
+        "team": "BUF",
+        "pts": 26.7,
+        "proj": 17.12,
+        "slot": 4,
+        "injury": null
+       },
+       {
+        "pid": "4866",
+        "name": "Saquon Barkley",
+        "pos": "RB",
+        "team": "PHI",
+        "pts": 6.1,
+        "proj": 13.09,
+        "slot": 1,
+        "injury": null
+       },
+       {
+        "pid": "8144",
+        "name": "Chris Olave",
+        "pos": "WR",
+        "team": "NO",
+        "pts": 27.6,
+        "proj": 14.11,
+        "slot": 1,
+        "injury": null
+       },
+       {
+        "pid": "4983",
+        "name": "DJ Moore",
+        "pos": "WR",
+        "team": "BUF",
+        "pts": 20.0,
+        "proj": 12.59,
+        "slot": 4,
+        "injury": null
+       },
+       {
+        "pid": "4217",
+        "name": "George Kittle",
+        "pos": "TE",
+        "team": "SF",
+        "pts": 11.0,
+        "proj": 13.4,
+        "slot": 3,
+        "injury": null
+       },
+       {
+        "pid": "11729",
+        "name": "Sione Vaki",
+        "pos": "RB",
+        "team": "DET",
+        "pts": 6.4,
+        "proj": 13.87,
+        "slot": 1,
+        "injury": "Out"
+       },
+       {
+        "pid": "2216",
+        "name": "Mike Evans",
+        "pos": "WR",
+        "team": "SF",
+        "pts": 2.8,
+        "proj": 14.43,
+        "slot": 3,
+        "injury": "Questionable"
+       },
+       {
+        "pid": "12474",
+        "name": "Woody Marks",
+        "pos": "RB",
+        "team": "HOU",
+        "pts": 8.5,
+        "proj": 10.64,
+        "slot": 1,
+        "injury": null
+       }
+      ],
+      "bench": [
+       {
+        "pid": "12472",
+        "name": "Raheim Sanders",
+        "pos": "RB",
+        "team": "CLE",
+        "pts": 22.7,
+        "proj": 9.07,
+        "injury": null
+       },
+       {
+        "pid": "11643",
+        "name": "Jaylen Wright",
+        "pos": "RB",
+        "team": "MIA",
+        "pts": 14.7,
+        "proj": 3.26,
+        "injury": null
+       },
+       {
+        "pid": "11576",
+        "name": "Braelon Allen",
+        "pos": "RB",
+        "team": "NYJ",
+        "pts": 8.3,
+        "proj": 8.49,
+        "injury": null
+       },
+       {
+        "pid": "11557",
+        "name": "Joe Milton",
+        "pos": "QB",
+        "team": "PHI",
+        "pts": 2.96,
+        "proj": 17.98,
+        "injury": null
+       },
+       {
+        "pid": "10232",
+        "name": "Michael Wilson",
+        "pos": "WR",
+        "team": "ARI",
+        "pts": 0.0,
+        "proj": 0.0,
+        "injury": "IR"
+       },
+       {
+        "pid": "5859",
+        "name": "A.J. Brown",
+        "pos": "WR",
+        "team": "NE",
+        "pts": 0.0,
+        "proj": 0.0,
+        "injury": "IR"
+       },
+       {
+        "pid": "7588",
+        "name": "Javonte Williams",
+        "pos": "RB",
+        "team": "DAL",
+        "pts": 0.0,
+        "proj": 0.0,
+        "injury": "Questionable"
+       }
+      ],
+      "bench_points": 48.66,
+      "left_on_bench": 30.4,
+      "best_swap": {
+       "gain": 19.9,
+       "in": "Raheim Sanders",
+       "in_pts": 22.7,
+       "out": "Mike Evans",
+       "out_pts": 2.8,
+       "slot": "WRRB_FLEX"
+      },
+      "zeros": [],
+      "injured_starters": [
+       "Sione Vaki (Out)"
+      ],
+      "record": "6-8",
+      "delta_net": 1.76
+     },
+     "margin": 13.52,
+     "tags": [
+      "BENCHED THE WIN"
+     ]
+    },
+    {
+     "matchup_id": 4,
+     "winner": {
+      "roster_id": 1,
+      "handle": "avobttam",
+      "name": "Matt Bova",
+      "team_name": "Tuten, Scootin & Bootin",
+      "matchup_id": 4,
+      "points": 136.84,
+      "proj": 123.94,
+      "delta": 12.9,
+      "starters": [
+       {
+        "pid": "12522",
+        "name": "Cam Ward",
+        "pos": "QB",
+        "team": "TEN",
+        "pts": 25.54,
+        "proj": 19.48,
+        "slot": 1,
+        "injury": null
+       },
+       {
+        "pid": "8151",
+        "name": "Kenneth Walker III",
+        "pos": "RB",
+        "team": "KC",
+        "pts": 10.5,
+        "proj": 23.33,
+        "slot": 1,
+        "injury": null
+       },
+       {
+        "pid": "8228",
+        "name": "Jaylen Warren",
+        "pos": "RB",
+        "team": "PIT",
+        "pts": 9.4,
+        "proj": 11.2,
+        "slot": 5,
+        "injury": null
+       },
+       {
+        "pid": "11625",
+        "name": "Adonai Mitchell",
+        "pos": "WR",
+        "team": "NYJ",
+        "pts": 7.1,
+        "proj": 8.06,
+        "slot": 1,
+        "injury": null
+       },
+       {
+        "pid": "9488",
+        "name": "Jaxon Smith-Njigba",
+        "pos": "WR",
+        "team": "SEA",
+        "pts": 42.1,
+        "proj": 21.81,
+        "slot": 3,
+        "injury": null
+       },
+       {
+        "pid": "7600",
+        "name": "Pat Freiermuth",
+        "pos": "TE",
+        "team": "PIT",
+        "pts": 9.2,
+        "proj": 7.45,
+        "slot": 5,
+        "injury": null
+       },
+       {
+        "pid": "12518",
+        "name": "Tyler Warren",
+        "pos": "TE",
+        "team": "IND",
+        "pts": 6.4,
+        "proj": 10.32,
+        "slot": 1,
+        "injury": null
+       },
+       {
+        "pid": "4663",
+        "name": "Austin Ekeler",
+        "pos": "RB",
+        "team": "WAS",
+        "pts": 9.8,
+        "proj": 5.84,
+        "slot": 1,
+        "injury": null
+       },
+       {
+        "pid": "8167",
+        "name": "Christian Watson",
+        "pos": "WR",
+        "team": "GB",
+        "pts": 16.8,
+        "proj": 16.45,
+        "slot": 4,
+        "injury": null
+       }
+      ],
+      "bench": [
+       {
+        "pid": "12490",
+        "name": "Bhayshul Tuten",
+        "pos": "RB",
+        "team": "JAX",
+        "pts": 13.9,
+        "proj": 12.58,
+        "injury": null
+       },
+       {
+        "pid": "11618",
+        "name": "Jalen McMillan",
+        "pos": "WR",
+        "team": "TB",
+        "pts": 11.2,
+        "proj": 5.48,
+        "injury": null
+       },
+       {
+        "pid": "12508",
+        "name": "Jaxson Dart",
+        "pos": "QB",
+        "team": "NYG",
+        "pts": 0.0,
+        "proj": 0.0,
+        "injury": "IR"
+       },
+       {
+        "pid": "12540",
+        "name": "Chimere Dike",
+        "pos": "WR",
+        "team": "TEN",
+        "pts": 0.0,
+        "proj": 0.0,
+        "injury": "IR"
+       },
+       {
+        "pid": "3294",
+        "name": "Dak Prescott",
+        "pos": "QB",
+        "team": "DAL",
+        "pts": 0.0,
+        "proj": 0.0,
+        "injury": null
+       },
+       {
+        "pid": "4037",
+        "name": "Chris Godwin Jr.",
+        "pos": "WR",
+        "team": "TB",
+        "pts": 0.0,
+        "proj": 0.0,
+        "injury": "Out"
+       },
+       {
+        "pid": "8137",
+        "name": "George Pickens",
+        "pos": "WR",
+        "team": "DAL",
+        "pts": 0.0,
+        "proj": 0.0,
+        "injury": null
+       }
+      ],
+      "bench_points": 25.1,
+      "left_on_bench": 11.6,
+      "best_swap": {
+       "gain": 7.5,
+       "in": "Bhayshul Tuten",
+       "in_pts": 13.9,
+       "out": "Tyler Warren",
+       "out_pts": 6.4,
+       "slot": "FLEX"
+      },
+      "zeros": [],
+      "injured_starters": [],
+      "record": "12-2",
+      "delta_net": 13.1
+     },
+     "loser": {
+      "roster_id": 6,
+      "handle": "katiestout13",
+      "name": "Katie Bogardus",
+      "team_name": "Mrs. BoKnows ",
+      "matchup_id": 4,
+      "points": 103.0,
+      "proj": 114.3,
+      "delta": -11.3,
+      "starters": [
+       {
+        "pid": "7523",
+        "name": "Trevor Lawrence",
+        "pos": "QB",
+        "team": "JAX",
+        "pts": 10.2,
+        "proj": 21.17,
+        "slot": 5,
+        "injury": "Questionable"
+       },
+       {
+        "pid": "12507",
+        "name": "Omarion Hampton",
+        "pos": "RB",
+        "team": "LAC",
+        "pts": 12.9,
+        "proj": 14.65,
+        "slot": 2,
+        "injury": null
+       },
+       {
+        "pid": "11586",
+        "name": "Blake Corum",
+        "pos": "RB",
+        "team": "LAR",
+        "pts": 12.1,
+        "proj": 15.08,
+        "slot": 3,
+        "injury": null
+       },
+       {
+        "pid": "12526",
+        "name": "Tetairoa McMillan",
+        "pos": "WR",
+        "team": "CAR",
+        "pts": 18.1,
+        "proj": 15.24,
+        "slot": 1,
+        "injury": null
+       },
+       {
+        "pid": "11620",
+        "name": "Rome Odunze",
+        "pos": "WR",
+        "team": "CHI",
+        "pts": 10.3,
+        "proj": 13.42,
+        "slot": 1,
+        "injury": null
+       },
+       {
+        "pid": "1466",
+        "name": "Travis Kelce",
+        "pos": "TE",
+        "team": "KC",
+        "pts": 23.0,
+        "proj": 13.25,
+        "slot": 1,
+        "injury": null
+       },
+       {
+        "pid": "12520",
+        "name": "Xavier Restrepo",
+        "pos": "WR",
+        "team": "TEN",
+        "pts": 5.9,
+        "proj": 7.78,
+        "slot": 1,
+        "injury": null
+       },
+       {
+        "pid": "6819",
+        "name": "Michael Pittman Jr.",
+        "pos": "WR",
+        "team": "PIT",
+        "pts": 1.7,
+        "proj": 6.22,
+        "slot": 5,
+        "injury": null
+       },
+       {
+        "pid": "11628",
+        "name": "Marvin Harrison Jr.",
+        "pos": "WR",
+        "team": "HOU",
+        "pts": 8.8,
+        "proj": 7.49,
+        "slot": 1,
+        "injury": null
+       }
+      ],
+      "bench": [
+       {
+        "pid": "13293",
+        "name": "Ja'Kobi Lane",
+        "pos": "WR",
+        "team": "BAL",
+        "pts": 11.0,
+        "proj": 5.78,
+        "injury": null
+       },
+       {
+        "pid": "8205",
+        "name": "Isiah Pacheco",
+        "pos": "RB",
+        "team": "DET",
+        "pts": 8.7,
+        "proj": 10.64,
+        "injury": null
+       },
+       {
+        "pid": "8210",
+        "name": "Chig Okonkwo",
+        "pos": "TE",
+        "team": "WAS",
+        "pts": 4.2,
+        "proj": 9.08,
+        "injury": null
+       },
+       {
+        "pid": "12512",
+        "name": "Quinshon Judkins",
+        "pos": "RB",
+        "team": "CLE",
+        "pts": 0.0,
+        "proj": 0.0,
+        "injury": "Out"
+       },
+       {
+        "pid": "6786",
+        "name": "CeeDee Lamb",
+        "pos": "WR",
+        "team": "DAL",
+        "pts": 0.0,
+        "proj": 0.0,
+        "injury": "Questionable"
+       },
+       {
+        "pid": "8126",
+        "name": "Wan'Dale Robinson",
+        "pos": "WR",
+        "team": "TEN",
+        "pts": 0.0,
+        "proj": 0.0,
+        "injury": "IR"
+       }
+      ],
+      "bench_points": 23.9,
+      "left_on_bench": 12.1,
+      "best_swap": {
+       "gain": 9.3,
+       "in": "Ja'Kobi Lane",
+       "in_pts": 11.0,
+       "out": "Michael Pittman Jr.",
+       "out_pts": 1.7,
+       "slot": "WRRB_FLEX"
+      },
+      "zeros": [],
+      "injured_starters": [],
+      "record": "5-9",
+      "delta_net": -11.1
+     },
+     "margin": 33.84,
+     "tags": []
+    },
+    {
+     "matchup_id": 5,
+     "winner": {
+      "roster_id": 9,
+      "handle": "MJBlack",
+      "name": "Mitch Blackwell",
+      "team_name": "Oh Mitchard",
+      "matchup_id": 5,
+      "points": 148.06,
+      "proj": 122.11,
+      "delta": 25.95,
+      "starters": [
+       {
+        "pid": "4943",
+        "name": "Sam Darnold",
+        "pos": "QB",
+        "team": "SEA",
+        "pts": 39.36,
+        "proj": 18.34,
+        "slot": 3,
+        "injury": null
+       },
+       {
+        "pid": "12527",
+        "name": "Ashton Jeanty",
+        "pos": "RB",
+        "team": "LV",
+        "pts": 12.5,
+        "proj": 15.55,
+        "slot": 2,
+        "injury": null
+       },
+       {
+        "pid": "9753",
+        "name": "Zach Charbonnet",
+        "pos": "RB",
+        "team": "SEA",
+        "pts": 16.9,
+        "proj": 15.78,
+        "slot": 3,
+        "injury": null
+       },
+       {
+        "pid": "9997",
+        "name": "Zay Flowers",
+        "pos": "WR",
+        "team": "BAL",
+        "pts": 18.8,
+        "proj": 16.61,
+        "slot": 1,
+        "injury": null
+       },
+       {
+        "pid": "7525",
+        "name": "DeVonta Smith",
+        "pos": "WR",
+        "team": "PHI",
+        "pts": 0.0,
+        "proj": 14.87,
+        "slot": 1,
+        "injury": null
+       },
+       {
+        "pid": "12506",
+        "name": "Harold Fannin Jr.",
+        "pos": "TE",
+        "team": "CLE",
+        "pts": 16.5,
+        "proj": 10.22,
+        "slot": 1,
+        "injury": null
+       },
+       {
+        "pid": "5872",
+        "name": "Deebo Samuel Sr.",
+        "pos": "WR",
+        "team": "SF",
+        "pts": 14.2,
+        "proj": 8.9,
+        "slot": 3,
+        "injury": "Questionable"
+       },
+       {
+        "pid": "2449",
+        "name": "Stefon Diggs",
+        "pos": "WR",
+        "team": "WAS",
+        "pts": 8.8,
+        "proj": 11.95,
+        "slot": 1,
+        "injury": null
+       },
+       {
+        "pid": "9224",
+        "name": "Chase Brown",
+        "pos": "RB",
+        "team": "CIN",
+        "pts": 21.0,
+        "proj": 9.89,
+        "slot": 1,
+        "injury": null
+       }
+      ],
+      "bench": [
+       {
+        "pid": "5001",
+        "name": "Dalton Schultz",
+        "pos": "TE",
+        "team": "HOU",
+        "pts": 6.1,
+        "proj": 7.68,
+        "injury": null
+       },
+       {
+        "pid": "8136",
+        "name": "Rachaad White",
+        "pos": "RB",
+        "team": "WAS",
+        "pts": 3.5,
+        "proj": 3.33,
+        "injury": null
+       },
+       {
+        "pid": "11603",
+        "name": "AJ Barner",
+        "pos": "TE",
+        "team": "SEA",
+        "pts": 2.0,
+        "proj": 6.94,
+        "injury": null
+       },
+       {
+        "pid": "11564",
+        "name": "Drake Maye",
+        "pos": "QB",
+        "team": "NE",
+        "pts": 0.0,
+        "proj": 0.0,
+        "injury": "Out"
+       },
+       {
+        "pid": "11610",
+        "name": "Malik Washington",
+        "pos": "WR",
+        "team": "MIA",
+        "pts": 0.0,
+        "proj": 0.0,
+        "injury": "IR"
+       },
+       {
+        "pid": "8135",
+        "name": "Treylon Burks",
+        "pos": "WR",
+        "team": "WAS",
+        "pts": 0.0,
+        "proj": 8.03,
+        "injury": null
+       },
+       {
+        "pid": "8142",
+        "name": "Alec Pierce",
+        "pos": "WR",
+        "team": "IND",
+        "pts": 0.0,
+        "proj": 0.0,
+        "injury": "IR"
+       }
+      ],
+      "bench_points": 11.6,
+      "left_on_bench": 6.1,
+      "best_swap": null,
+      "zeros": [
+       "DeVonta Smith"
+      ],
+      "injured_starters": [],
+      "record": "10-4",
+      "delta_net": 26.15
+     },
+     "loser": {
+      "roster_id": 10,
+      "handle": "cbova1222",
+      "name": "Chris Bova",
+      "team_name": "Titsburg Feelers",
+      "matchup_id": 5,
+      "points": 106.16,
+      "proj": 112.19,
+      "delta": -6.03,
+      "starters": [
+       {
+        "pid": "11566",
+        "name": "Jayden Daniels",
+        "pos": "QB",
+        "team": "WAS",
+        "pts": 16.66,
+        "proj": 19.83,
+        "slot": 1,
+        "injury": null
+       },
+       {
+        "pid": "13337",
+        "name": "Emmett Johnson",
+        "pos": "RB",
+        "team": "KC",
+        "pts": 0.4,
+        "proj": 7.61,
+        "slot": 1,
+        "injury": null
+       },
+       {
+        "pid": "8155",
+        "name": "Breece Hall",
+        "pos": "RB",
+        "team": "NYJ",
+        "pts": 8.6,
+        "proj": 11.43,
+        "slot": 1,
+        "injury": null
+       },
+       {
+        "pid": "6794",
+        "name": "Justin Jefferson",
+        "pos": "WR",
+        "team": "MIN",
+        "pts": 15.3,
+        "proj": 18.2,
+        "slot": 0,
+        "injury": null
+       },
+       {
+        "pid": "6801",
+        "name": "Tee Higgins",
+        "pos": "WR",
+        "team": "CIN",
+        "pts": 7.6,
+        "proj": 15.29,
+        "slot": 1,
+        "injury": null
+       },
+       {
+        "pid": "10859",
+        "name": "Sam LaPorta",
+        "pos": "TE",
+        "team": "DET",
+        "pts": 5.8,
+        "proj": 12.8,
+        "slot": 1,
+        "injury": null
+       },
+       {
+        "pid": "3271",
+        "name": "Tyler Higbee",
+        "pos": "TE",
+        "team": "LAR",
+        "pts": 6.7,
+        "proj": 7.82,
+        "slot": 3,
+        "injury": null
+       },
+       {
+        "pid": "8134",
+        "name": "Khalil Shakir",
+        "pos": "WR",
+        "team": "BUF",
+        "pts": 21.3,
+        "proj": 9.22,
+        "slot": 4,
+        "injury": null
+       },
+       {
+        "pid": "5947",
+        "name": "Jakobi Meyers",
+        "pos": "WR",
+        "team": "JAX",
+        "pts": 23.8,
+        "proj": 9.99,
+        "slot": 5,
+        "injury": null
+       }
+      ],
+      "bench": [
+       {
+        "pid": "12718",
+        "name": "Konata Mumpfield",
+        "pos": "WR",
+        "team": "LAR",
+        "pts": 9.7,
+        "proj": 9.12,
+        "injury": null
+       },
+       {
+        "pid": "1166",
+        "name": "Kirk Cousins",
+        "pos": "QB",
+        "team": "MIN",
+        "pts": 6.54,
+        "proj": 20.74,
+        "injury": null
+       },
+       {
+        "pid": "6130",
+        "name": "Devin Singletary",
+        "pos": "RB",
+        "team": "NYG",
+        "pts": 1.3,
+        "proj": 2.32,
+        "injury": null
+       },
+       {
+        "pid": "11647",
+        "name": "Kimani Vidal",
+        "pos": "RB",
+        "team": "LAC",
+        "pts": 0.0,
+        "proj": 0.0,
+        "injury": "Out"
+       },
+       {
+        "pid": "2133",
+        "name": "Davante Adams",
+        "pos": "WR",
+        "team": "LAR",
+        "pts": 0.0,
+        "proj": 0.0,
+        "injury": "IR"
+       },
+       {
+        "pid": "8122",
+        "name": "Zonovan Knight",
+        "pos": "RB",
+        "team": "ARI",
+        "pts": 0.0,
+        "proj": 0.0,
+        "injury": "Out"
+       },
+       {
+        "pid": "9226",
+        "name": "De'Von Achane",
+        "pos": "RB",
+        "team": "MIA",
+        "pts": 0.0,
+        "proj": 0.0,
+        "injury": "IR"
+       }
+      ],
+      "bench_points": 17.54,
+      "left_on_bench": 4.8,
+      "best_swap": {
+       "gain": 3.0,
+       "in": "Konata Mumpfield",
+       "in_pts": 9.7,
+       "out": "Tyler Higbee",
+       "out_pts": 6.7,
+       "slot": "FLEX"
+      },
+      "zeros": [],
+      "injured_starters": [],
+      "record": "7-7",
+      "delta_net": -5.83
+     },
+     "margin": 41.9,
+     "tags": [
+      "BLOWOUT"
+     ]
+    },
+    {
+     "matchup_id": 6,
+     "winner": {
+      "roster_id": 2,
+      "handle": "Mpletcher",
+      "name": "Mitch Pletcher",
+      "team_name": "Mpletcher",
+      "matchup_id": 6,
+      "points": 111.68,
+      "proj": 113.64,
+      "delta": -1.96,
+      "starters": [
+       {
+        "pid": "11560",
+        "name": "Caleb Williams",
+        "pos": "QB",
+        "team": "CHI",
+        "pts": 21.88,
+        "proj": 22.72,
+        "slot": 1,
+        "injury": null
+       },
+       {
+        "pid": "11579",
+        "name": "Audric Estime",
+        "pos": "RB",
+        "team": "NO",
+        "pts": 0.8,
+        "proj": 9.01,
+        "slot": 1,
+        "injury": null
+       },
+       {
+        "pid": "5850",
+        "name": "Josh Jacobs",
+        "pos": "RB",
+        "team": "GB",
+        "pts": 18.1,
+        "proj": 12.91,
+        "slot": 4,
+        "injury": null
+       },
+       {
+        "pid": "7547",
+        "name": "Amon-Ra St. Brown",
+        "pos": "WR",
+        "team": "DET",
+        "pts": 25.2,
+        "proj": 23.03,
+        "slot": 1,
+        "injury": null
+       },
+       {
+        "pid": "9756",
+        "name": "Jordan Addison",
+        "pos": "WR",
+        "team": "MIN",
+        "pts": 10.0,
+        "proj": 9.98,
+        "slot": 0,
+        "injury": null
+       },
+       {
+        "pid": "3214",
+        "name": "Hunter Henry",
+        "pos": "TE",
+        "team": "NE",
+        "pts": 7.3,
+        "proj": 8.89,
+        "slot": 0,
+        "injury": null
+       },
+       {
+        "pid": "10236",
+        "name": "Dalton Kincaid",
+        "pos": "TE",
+        "team": "BUF",
+        "pts": 7.8,
+        "proj": 9.41,
+        "slot": 4,
+        "injury": null
+       },
+       {
+        "pid": "12533",
+        "name": "Jacory Croskey-Merritt",
+        "pos": "RB",
+        "team": "WAS",
+        "pts": 14.4,
+        "proj": 9.8,
+        "slot": 1,
+        "injury": null
+       },
+       {
+        "pid": "12481",
+        "name": "Cam Skattebo",
+        "pos": "RB",
+        "team": "NYG",
+        "pts": 6.2,
+        "proj": 7.89,
+        "slot": 3,
+        "injury": null
+       }
+      ],
+      "bench": [
+       {
+        "pid": "13394",
+        "name": "Josh Cameron",
+        "pos": "WR",
+        "team": "JAX",
+        "pts": 9.9,
+        "proj": 9.1,
+        "injury": null
+       },
+       {
+        "pid": "421",
+        "name": "Matthew Stafford",
+        "pos": "QB",
+        "team": "LAR",
+        "pts": 7.04,
+        "proj": 17.0,
+        "injury": null
+       },
+       {
+        "pid": "13274",
+        "name": "Germie Bernard",
+        "pos": "WR",
+        "team": "PIT",
+        "pts": 5.6,
+        "proj": 7.13,
+        "injury": null
+       },
+       {
+        "pid": "11624",
+        "name": "Xavier Worthy",
+        "pos": "WR",
+        "team": "KC",
+        "pts": 0.0,
+        "proj": 6.74,
+        "injury": null
+       },
+       {
+        "pid": "5892",
+        "name": "David Montgomery",
+        "pos": "RB",
+        "team": "HOU",
+        "pts": 0.0,
+        "proj": 0.0,
+        "injury": "IR"
+       }
+      ],
+      "bench_points": 22.54,
+      "left_on_bench": 9.1,
+      "best_swap": {
+       "gain": 3.7,
+       "in": "Josh Cameron",
+       "in_pts": 9.9,
+       "out": "Cam Skattebo",
+       "out_pts": 6.2,
+       "slot": "WRRB_FLEX"
+      },
+      "zeros": [],
+      "injured_starters": [],
+      "record": "3-11",
+      "delta_net": -1.76
+     },
+     "loser": {
+      "roster_id": 11,
+      "handle": "BigOleTDs21",
+      "name": "Andrew Evans",
+      "team_name": "I Frowed Up",
+      "matchup_id": 6,
+      "points": 93.54,
+      "proj": 98.4,
+      "delta": -4.86,
+      "starters": [
+       {
+        "pid": "13269",
+        "name": "Fernando Mendoza",
+        "pos": "QB",
+        "team": "LV",
+        "pts": 10.34,
+        "proj": 21.36,
+        "slot": 2,
+        "injury": null
+       },
+       {
+        "pid": "3198",
+        "name": "Derrick Henry",
+        "pos": "RB",
+        "team": "BAL",
+        "pts": 8.6,
+        "proj": 14.64,
+        "slot": 1,
+        "injury": null
+       },
+       {
+        "pid": "6918",
+        "name": "Salvon Ahmed",
+        "pos": "RB",
+        "team": "CHI",
+        "pts": 3.0,
+        "proj": 7.25,
+        "slot": 1,
+        "injury": null
+       },
+       {
+        "pid": "10213",
+        "name": "Tre Tucker",
+        "pos": "WR",
+        "team": "LV",
+        "pts": 19.7,
+        "proj": 10.06,
+        "slot": 2,
+        "injury": null
+       },
+       {
+        "pid": "7526",
+        "name": "Jaylen Waddle",
+        "pos": "WR",
+        "team": "DEN",
+        "pts": 9.7,
+        "proj": 10.52,
+        "slot": 1,
+        "injury": null
+       },
+       {
+        "pid": "8111",
+        "name": "Cade Otton",
+        "pos": "TE",
+        "team": "TB",
+        "pts": 21.5,
+        "proj": 6.73,
+        "slot": 1,
+        "injury": null
+       },
+       {
+        "pid": "13276",
+        "name": "Omar Cooper Jr.",
+        "pos": "WR",
+        "team": "NYJ",
+        "pts": 4.9,
+        "proj": 9.34,
+        "slot": 1,
+        "injury": null
+       },
+       {
+        "pid": "5846",
+        "name": "DK Metcalf",
+        "pos": "WR",
+        "team": "PIT",
+        "pts": 12.1,
+        "proj": 8.52,
+        "slot": 5,
+        "injury": null
+       },
+       {
+        "pid": "9500",
+        "name": "Josh Downs",
+        "pos": "WR",
+        "team": "KC",
+        "pts": 3.7,
+        "proj": 9.98,
+        "slot": 1,
+        "injury": null
+       }
+      ],
+      "bench": [
+       {
+        "pid": "8408",
+        "name": "Jordan Mason",
+        "pos": "RB",
+        "team": "MIN",
+        "pts": 11.0,
+        "proj": 9.79,
+        "injury": null
+       },
+       {
+        "pid": "6790",
+        "name": "D'Andre Swift",
+        "pos": "RB",
+        "team": "CHI",
+        "pts": 0.0,
+        "proj": 0.0,
+        "injury": "Out"
+       },
+       {
+        "pid": "8130",
+        "name": "Trey McBride",
+        "pos": "TE",
+        "team": "ARI",
+        "pts": 0.0,
+        "proj": 0.0,
+        "injury": null
+       },
+       {
+        "pid": "9221",
+        "name": "Jahmyr Gibbs",
+        "pos": "RB",
+        "team": "DET",
+        "pts": 0.0,
+        "proj": 0.0,
+        "injury": "Out"
+       },
+       {
+        "pid": "9487",
+        "name": "Parker Washington",
+        "pos": "WR",
+        "team": "JAX",
+        "pts": 0.0,
+        "proj": 0.0,
+        "injury": "Out"
+       }
+      ],
+      "bench_points": 11.0,
+      "left_on_bench": 8.0,
+      "best_swap": {
+       "gain": 8.0,
+       "in": "Jordan Mason",
+       "in_pts": 11.0,
+       "out": "Salvon Ahmed",
+       "out_pts": 3.0,
+       "slot": "RB"
+      },
+      "zeros": [],
+      "injured_starters": [],
+      "record": "7-7",
+      "delta_net": -4.66
+     },
+     "margin": 18.14,
+     "tags": []
+    }
+   ],
+   "high": "jonicarter89",
+   "low": "BigOleTDs21",
+   "bench_kings": [
+    {
+     "handle": "MerkDaddy36",
+     "name": "Nick Merkel",
+     "left": 30.4,
+     "swap": {
+      "gain": 19.9,
+      "in": "Raheim Sanders",
+      "in_pts": 22.7,
+      "out": "Mike Evans",
+      "out_pts": 2.8,
+      "slot": "WRRB_FLEX"
+     }
+    },
+    {
+     "handle": "CHRISMERKELDUH",
+     "name": "Chris Merkel",
+     "left": 19.5,
+     "swap": {
+      "gain": 19.5,
+      "in": "Ted Hurst III",
+      "in_pts": 25.5,
+      "out": "Tank Dell",
+      "out_pts": 6.0,
+      "slot": "FLEX"
+     }
+    },
+    {
+     "handle": "Bogeyman28",
+     "name": "Austin Hendrickson",
+     "left": 13.06,
+     "swap": {
+      "gain": 6.36,
+      "in": "Jared Goff",
+      "in_pts": 29.84,
+      "out": "Brock Purdy",
+      "out_pts": 23.48,
+      "slot": "QB"
+     }
+    },
+    {
+     "handle": "katiestout13",
+     "name": "Katie Bogardus",
+     "left": 12.1,
+     "swap": {
+      "gain": 9.3,
+      "in": "Ja'Kobi Lane",
+      "in_pts": 11.0,
+      "out": "Michael Pittman Jr.",
+      "out_pts": 1.7,
+      "slot": "WRRB_FLEX"
+     }
+    },
+    {
+     "handle": "avobttam",
+     "name": "Matt Bova",
+     "left": 11.6,
+     "swap": {
+      "gain": 7.5,
+      "in": "Bhayshul Tuten",
+      "in_pts": 13.9,
+      "out": "Tyler Warren",
+      "out_pts": 6.4,
+      "slot": "FLEX"
+     }
+    }
+   ],
+   "over": [
+    {
+     "handle": "MJBlack",
+     "name": "Sam Darnold",
+     "pos": "QB",
+     "pts": 39.36,
+     "proj": 18.34
+    },
+    {
+     "handle": "jonicarter89",
+     "name": "Josh Allen",
+     "pos": "QB",
+     "pts": 44.14,
+     "proj": 23.31
+    },
+    {
+     "handle": "avobttam",
+     "name": "Jaxon Smith-Njigba",
+     "pos": "WR",
+     "pts": 42.1,
+     "proj": 21.81
+    },
+    {
+     "handle": "Bogeyman28",
+     "name": "Chuba Hubbard",
+     "pos": "RB",
+     "pts": 39.5,
+     "proj": 19.49
+    },
+    {
+     "handle": "jonicarter89",
+     "name": "Jameson Williams",
+     "pos": "WR",
+     "pts": 31.5,
+     "proj": 15.65
+    },
+    {
+     "handle": "BigOleTDs21",
+     "name": "Cade Otton",
+     "pos": "TE",
+     "pts": 21.5,
+     "proj": 6.73
+    },
+    {
+     "handle": "cbova1222",
+     "name": "Jakobi Meyers",
+     "pos": "WR",
+     "pts": 23.8,
+     "proj": 9.99
+    },
+    {
+     "handle": "MerkDaddy36",
+     "name": "Chris Olave",
+     "pos": "WR",
+     "pts": 27.6,
+     "proj": 14.11
+    }
+   ],
+   "under": [
+    {
+     "handle": "MJBlack",
+     "name": "DeVonta Smith",
+     "pos": "WR",
+     "pts": 0.0,
+     "proj": 14.87
+    },
+    {
+     "handle": "avobttam",
+     "name": "Kenneth Walker III",
+     "pos": "RB",
+     "pts": 10.5,
+     "proj": 23.33
+    },
+    {
+     "handle": "MerkDaddy36",
+     "name": "Mike Evans",
+     "pos": "WR",
+     "pts": 2.8,
+     "proj": 14.43
+    },
+    {
+     "handle": "BigOleTDs21",
+     "name": "Fernando Mendoza",
+     "pos": "QB",
+     "pts": 10.34,
+     "proj": 21.36
+    },
+    {
+     "handle": "katiestout13",
+     "name": "Trevor Lawrence",
+     "pos": "QB",
+     "pts": 10.2,
+     "proj": 21.17
+    },
+    {
+     "handle": "Bogeyman28",
+     "name": "Bucky Irving",
+     "pos": "RB",
+     "pts": 9.8,
+     "proj": 19.63
+    },
+    {
+     "handle": "Bogeyman28",
+     "name": "Brock Bowers",
+     "pos": "TE",
+     "pts": 8.5,
+     "proj": 18.17
+    },
+    {
+     "handle": "JellyRoll6884",
+     "name": "Joe Burrow",
+     "pos": "QB",
+     "pts": 14.68,
+     "proj": 23.82
+    }
+   ],
+   "standings": [
+    {
+     "handle": "avobttam",
+     "name": "Matt Bova",
+     "record": "12-2",
+     "pf": 2006.22
+    },
+    {
+     "handle": "MJBlack",
+     "name": "Mitch Blackwell",
+     "record": "10-4",
+     "pf": 1732.32
+    },
+    {
+     "handle": "jonicarter89",
+     "name": "Jon Carter",
+     "record": "9-5",
+     "pf": 1663.12
+    },
+    {
+     "handle": "Bogeyman28",
+     "name": "Austin Hendrickson",
+     "record": "8-6",
+     "pf": 1938.14
+    },
+    {
+     "handle": "BigOleTDs21",
+     "name": "Andrew Evans",
+     "record": "7-7",
+     "pf": 1830.3
+    },
+    {
+     "handle": "JellyRoll6884",
+     "name": "Jack Hawkins",
+     "record": "7-7",
+     "pf": 1807.68
+    },
+    {
+     "handle": "cbova1222",
+     "name": "Chris Bova",
+     "record": "7-7",
+     "pf": 1544.96
+    },
+    {
+     "handle": "MerkDaddy36",
+     "name": "Nick Merkel",
+     "record": "6-8",
+     "pf": 1808.64
+    },
+    {
+     "handle": "CHRISMERKELDUH",
+     "name": "Chris Merkel",
+     "record": "6-8",
+     "pf": 1662.58
+    },
+    {
+     "handle": "katiestout13",
+     "name": "Katie Bogardus",
+     "record": "5-9",
+     "pf": 1686.3
+    },
+    {
+     "handle": "djbogardus72",
+     "name": "Jake Bogardus",
+     "record": "4-10",
+     "pf": 1490.14
+    },
+    {
+     "handle": "Mpletcher",
+     "name": "Mitch Pletcher",
+     "record": "3-11",
+     "pf": 1429.82
+    }
+   ],
+   "transactions": {
+    "waivers": [
+     {
+      "player_id": "13394",
+      "player": "Josh Cameron",
+      "pos": "WR",
+      "handle": "Mpletcher",
+      "bid": 20,
+      "bidders": 1,
+      "runner_up": null,
+      "losers": []
+     }
+    ],
+    "lost_bids": [],
+    "faab_spent": 20,
+    "free_agents": [
+     {
+      "handle": "katiestout13",
+      "player": "Michael Pittman Jr.",
+      "drops": [
+       "Chris Rodriguez Jr."
+      ]
+     },
+     {
+      "handle": "CHRISMERKELDUH",
+      "player": "Keaton Mitchell",
+      "drops": [
+       "Jadarian Price"
+      ]
+     },
+     {
+      "handle": "BigOleTDs21",
+      "player": "Salvon Ahmed",
+      "drops": [
+       "Bryce Young"
+      ]
+     },
+     {
+      "handle": "MerkDaddy36",
+      "player": "Raheim Sanders",
+      "drops": [
+       "Dallas Goedert"
+      ]
+     },
+     {
+      "handle": "MerkDaddy36",
+      "player": "Jaylen Wright",
+      "drops": [
+       "Josh Cameron"
+      ]
+     },
+     {
+      "handle": "Bogeyman28",
+      "player": "Mack Hollins",
+      "drops": [
+       "Sam Roush"
+      ]
+     },
+     {
+      "handle": "MerkDaddy36",
+      "player": "Sione Vaki",
+      "drops": [
+       "Will Shipley"
+      ]
+     },
+     {
+      "handle": "avobttam",
+      "player": "Cam Ward",
+      "drops": [
+       "Kaleb Johnson"
+      ]
+     },
+     {
+      "handle": "jonicarter89",
+      "player": "Shedeur Sanders",
+      "drops": [
+       "Jerry Jeudy"
+      ]
+     }
+    ],
+    "trades": []
+   }
+  },
+  "infinity_war": {
+   "league_id": "1400511807180828672",
+   "league_name": "Inifnity War",
+   "provisional": false,
+   "kind": "pickem",
+   "entries_total": 18,
+   "weekly_pick_limit": 8,
+   "revives_allowed": 0,
+   "payouts": {
+    "weekly": 20,
+    "first": 380,
+    "second": 160
+   },
+   "field": [
+    {
+     "game_id": "202611421",
+     "game": "MIN @ NE",
+     "winner": "MIN",
+     "upset": false,
+     "fav": "MIN",
+     "fav_prob": 0.701,
+     "picks": {
+      "MIN": 8
+     }
+    },
+    {
+     "game_id": "202611411",
+     "game": "TEN @ DET",
+     "winner": "DET",
+     "upset": false,
+     "fav": "DET",
+     "fav_prob": 0.863,
+     "picks": {
+      "DET": 17
+     }
+    },
+    {
+     "game_id": "202611419",
+     "game": "CHI @ MIA",
+     "winner": "CHI",
+     "upset": false,
+     "fav": "CHI",
+     "fav_prob": 0.904,
+     "picks": {
+      "CHI": 18
+     }
+    },
+    {
+     "game_id": "202611424",
+     "game": "DEN @ NYJ",
+     "winner": "DEN",
+     "upset": false,
+     "fav": "DEN",
+     "fav_prob": 0.606,
+     "picks": {
+      "DEN": 13
+     }
+    },
+    {
+     "game_id": "202611426",
+     "game": "IND @ PHI",
+     "winner": "IND",
+     "upset": true,
+     "fav": "PHI",
+     "fav_prob": 0.627,
+     "picks": {
+      "PHI": 6,
+      "IND": 3
+     }
+    },
+    {
+     "game_id": "202611435",
+     "game": "HOU @ WAS",
+     "winner": "WAS",
+     "upset": true,
+     "fav": "HOU",
+     "fav_prob": 0.549,
+     "picks": {
+      "WAS": 1,
+      "HOU": 3
+     }
+    },
+    {
+     "game_id": "202611408",
+     "game": "ATL @ CLE",
+     "winner": "CLE",
+     "upset": false,
+     "fav": "CLE",
+     "fav_prob": 0.521,
+     "picks": {
+      "CLE": 12
+     }
+    },
+    {
+     "game_id": "202611405",
+     "game": "NO @ CAR",
+     "winner": "CAR",
+     "upset": false,
+     "fav": "CAR",
+     "fav_prob": 0.717,
+     "picks": {
+      "CAR": 11
+     }
+    },
+    {
+     "game_id": "202611407",
+     "game": "KC @ CIN",
+     "winner": "CIN",
+     "upset": false,
+     "fav": "CIN",
+     "fav_prob": 0.511,
+     "picks": {
+      "CIN": 2,
+      "KC": 1
+     }
+    },
+    {
+     "game_id": "202611403",
+     "game": "TB @ BAL",
+     "winner": "TB",
+     "upset": true,
+     "fav": "BAL",
+     "fav_prob": 0.551,
+     "picks": {
+      "TB": 1,
+      "BAL": 1
+     }
+    },
+    {
+     "game_id": "202611425",
+     "game": "LAC @ LV",
+     "winner": "LAC",
+     "upset": true,
+     "fav": "LV",
+     "fav_prob": 0.613,
+     "picks": {
+      "LV": 4
+     }
+    },
+    {
+     "game_id": "202611430",
+     "game": "NYG @ SEA",
+     "winner": "SEA",
+     "upset": false,
+     "fav": "SEA",
+     "fav_prob": 0.74,
+     "picks": {
+      "SEA": 17
+     }
+    },
+    {
+     "game_id": "202611431",
+     "game": "LAR @ SF",
+     "winner": "SF",
+     "upset": false,
+     "fav": "SF",
+     "fav_prob": 0.631,
+     "picks": {
+      "SF": 10
+     }
+    },
+    {
+     "game_id": "202611412",
+     "game": "BUF @ GB",
+     "winner": "BUF",
+     "upset": false,
+     "fav": "BUF",
+     "fav_prob": 0.585,
+     "picks": {
+      "BUF": 5,
+      "GB": 1
+     }
+    },
+    {
+     "game_id": "202611415",
+     "game": "PIT @ JAX",
+     "winner": "JAX",
+     "upset": false,
+     "fav": "JAX",
+     "fav_prob": 0.721,
+     "picks": {
+      "JAX": 10
+     }
+    }
+   ],
+   "entries": [
+    {
+     "roster_id": 8,
+     "handle": "bjander110",
+     "name": "bjander110",
+     "picks": [
+      {
+       "game_id": "202611421",
+       "team": "MIN",
+       "opp": "NE",
+       "game": "MIN @ NE",
+       "outcome": "win",
+       "prob": 0.701,
+       "hidden": false,
+       "score": "MIN 10-9 NE",
+       "slot_label": "Thu 8:15 PM"
+      },
+      {
+       "game_id": "202611405",
+       "team": "CAR",
+       "opp": "NO",
+       "game": "NO @ CAR",
+       "outcome": "win",
+       "prob": 0.717,
+       "hidden": false,
+       "score": "NO 35-52 CAR",
+       "slot_label": "Sun 1:00 PM"
+      },
+      {
+       "game_id": "202611419",
+       "team": "CHI",
+       "opp": "MIA",
+       "game": "CHI @ MIA",
+       "outcome": "win",
+       "prob": 0.904,
+       "hidden": false,
+       "score": "CHI 29-23 MIA",
+       "slot_label": "Sun 1:00 PM"
+      },
+      {
+       "game_id": "202611408",
+       "team": "CLE",
+       "opp": "ATL",
+       "game": "ATL @ CLE",
+       "outcome": "win",
+       "prob": 0.521,
+       "hidden": false,
+       "score": "ATL 13-27 CLE",
+       "slot_label": "Sun 1:00 PM"
+      },
+      {
+       "game_id": "202611424",
+       "team": "DEN",
+       "opp": "NYJ",
+       "game": "DEN @ NYJ",
+       "outcome": "win",
+       "prob": 0.606,
+       "hidden": false,
+       "score": "DEN 24-22 NYJ",
+       "slot_label": "Sun 1:00 PM"
+      },
+      {
+       "game_id": "202611411",
+       "team": "DET",
+       "opp": "TEN",
+       "game": "TEN @ DET",
+       "outcome": "win",
+       "prob": 0.863,
+       "hidden": false,
+       "score": "TEN 24-31 DET",
+       "slot_label": "Sun 1:00 PM"
+      },
+      {
+       "game_id": "202611430",
+       "team": "SEA",
+       "opp": "NYG",
+       "game": "NYG @ SEA",
+       "outcome": "win",
+       "prob": 0.74,
+       "hidden": false,
+       "score": "NYG 10-38 SEA",
+       "slot_label": "Sun 4:25 PM"
+      },
+      {
+       "game_id": "202611431",
+       "team": "SF",
+       "opp": "LAR",
+       "game": "LAR @ SF",
+       "outcome": "win",
+       "prob": 0.631,
+       "hidden": false,
+       "score": "LAR 12-27 SF",
+       "slot_label": "Sun 4:25 PM"
+      }
+     ],
+     "no_pick": false,
+     "correct": 8,
+     "wrong": 0,
+     "pending": 0,
+     "week_points": 8.0,
+     "season_points": 85.0,
+     "lost_this_week": false,
+     "strikes_before": 0,
+     "strikes_after": 0,
+     "eliminated_now": false,
+     "tiebreaker": {
+      "type": "total_points",
+      "game_id": "202611415",
+      "game": "PIT @ JAX",
+      "guess": 42,
+      "hidden": false
+     },
+     "hidden": 0,
+     "lonely_wins": [],
+     "upset_wins": [],
+     "chalk_losses": []
+    },
+    {
+     "roster_id": 7,
+     "handle": "Bogeyman28",
+     "name": "Bogeyman28",
+     "picks": [
+      {
+       "game_id": "202611405",
+       "team": "CAR",
+       "opp": "NO",
+       "game": "NO @ CAR",
+       "outcome": "win",
+       "prob": 0.717,
+       "hidden": false,
+       "score": "NO 35-52 CAR",
+       "slot_label": "Sun 1:00 PM"
+      },
+      {
+       "game_id": "202611419",
+       "team": "CHI",
+       "opp": "MIA",
+       "game": "CHI @ MIA",
+       "outcome": "win",
+       "prob": 0.904,
+       "hidden": false,
+       "score": "CHI 29-23 MIA",
+       "slot_label": "Sun 1:00 PM"
+      },
+      {
+       "game_id": "202611407",
+       "team": "CIN",
+       "opp": "KC",
+       "game": "KC @ CIN",
+       "outcome": "win",
+       "prob": 0.511,
+       "hidden": false,
+       "score": "KC 20-30 CIN",
+       "slot_label": "Sun 1:00 PM"
+      },
+      {
+       "game_id": "202611408",
+       "team": "CLE",
+       "opp": "ATL",
+       "game": "ATL @ CLE",
+       "outcome": "win",
+       "prob": 0.521,
+       "hidden": false,
+       "score": "ATL 13-27 CLE",
+       "slot_label": "Sun 1:00 PM"
+      },
+      {
+       "game_id": "202611424",
+       "team": "DEN",
+       "opp": "NYJ",
+       "game": "DEN @ NYJ",
+       "outcome": "win",
+       "prob": 0.606,
+       "hidden": false,
+       "score": "DEN 24-22 NYJ",
+       "slot_label": "Sun 1:00 PM"
+      },
+      {
+       "game_id": "202611411",
+       "team": "DET",
+       "opp": "TEN",
+       "game": "TEN @ DET",
+       "outcome": "win",
+       "prob": 0.863,
+       "hidden": false,
+       "score": "TEN 24-31 DET",
+       "slot_label": "Sun 1:00 PM"
+      },
+      {
+       "game_id": "202611426",
+       "team": "IND",
+       "opp": "PHI",
+       "game": "IND @ PHI",
+       "outcome": "win",
+       "prob": 0.373,
+       "hidden": false,
+       "score": "IND 27-0 PHI",
+       "slot_label": "Sun 1:00 PM"
+      },
+      {
+       "game_id": "202611403",
+       "team": "TB",
+       "opp": "BAL",
+       "game": "TB @ BAL",
+       "outcome": "win",
+       "prob": 0.449,
+       "hidden": false,
+       "score": "TB 33-32 BAL",
+       "slot_label": "Sun 1:00 PM"
+      }
+     ],
+     "no_pick": false,
+     "correct": 8,
+     "wrong": 0,
+     "pending": 0,
+     "week_points": 8.0,
+     "season_points": 79.0,
+     "lost_this_week": false,
+     "strikes_before": 0,
+     "strikes_after": 0,
+     "eliminated_now": false,
+     "tiebreaker": {
+      "type": "total_points",
+      "game_id": "202611415",
+      "game": "PIT @ JAX",
+      "guess": 35,
+      "hidden": false
+     },
+     "hidden": 0,
+     "lonely_wins": [
+      "TB"
+     ],
+     "upset_wins": [
+      "IND",
+      "TB"
+     ],
+     "chalk_losses": []
+    },
+    {
+     "roster_id": 9,
+     "handle": "Bustersx8",
+     "name": "Bustersx8",
+     "picks": [
+      {
+       "game_id": "202611405",
+       "team": "CAR",
+       "opp": "NO",
+       "game": "NO @ CAR",
+       "outcome": "win",
+       "prob": 0.717,
+       "hidden": false,
+       "score": "NO 35-52 CAR",
+       "slot_label": "Sun 1:00 PM"
+      },
+      {
+       "game_id": "202611419",
+       "team": "CHI",
+       "opp": "MIA",
+       "game": "CHI @ MIA",
+       "outcome": "win",
+       "prob": 0.904,
+       "hidden": false,
+       "score": "CHI 29-23 MIA",
+       "slot_label": "Sun 1:00 PM"
+      },
+      {
+       "game_id": "202611408",
+       "team": "CLE",
+       "opp": "ATL",
+       "game": "ATL @ CLE",
+       "outcome": "win",
+       "prob": 0.521,
+       "hidden": false,
+       "score": "ATL 13-27 CLE",
+       "slot_label": "Sun 1:00 PM"
+      },
+      {
+       "game_id": "202611424",
+       "team": "DEN",
+       "opp": "NYJ",
+       "game": "DEN @ NYJ",
+       "outcome": "win",
+       "prob": 0.606,
+       "hidden": false,
+       "score": "DEN 24-22 NYJ",
+       "slot_label": "Sun 1:00 PM"
+      },
+      {
+       "game_id": "202611411",
+       "team": "DET",
+       "opp": "TEN",
+       "game": "TEN @ DET",
+       "outcome": "win",
+       "prob": 0.863,
+       "hidden": false,
+       "score": "TEN 24-31 DET",
+       "slot_label": "Sun 1:00 PM"
+      },
+      {
+       "game_id": "202611430",
+       "team": "SEA",
+       "opp": "NYG",
+       "game": "NYG @ SEA",
+       "outcome": "win",
+       "prob": 0.74,
+       "hidden": false,
+       "score": "NYG 10-38 SEA",
+       "slot_label": "Sun 4:25 PM"
+      },
+      {
+       "game_id": "202611431",
+       "team": "SF",
+       "opp": "LAR",
+       "game": "LAR @ SF",
+       "outcome": "win",
+       "prob": 0.631,
+       "hidden": false,
+       "score": "LAR 12-27 SF",
+       "slot_label": "Sun 4:25 PM"
+      },
+      {
+       "game_id": "202611415",
+       "team": "JAX",
+       "opp": "PIT",
+       "game": "PIT @ JAX",
+       "outcome": "win",
+       "prob": 0.721,
+       "hidden": false,
+       "score": "PIT 9-27 JAX",
+       "slot_label": "Mon 8:15 PM"
+      }
+     ],
+     "no_pick": false,
+     "correct": 8,
+     "wrong": 0,
+     "pending": 0,
+     "week_points": 8.0,
+     "season_points": 80.0,
+     "lost_this_week": false,
+     "strikes_before": 0,
+     "strikes_after": 0,
+     "eliminated_now": false,
+     "tiebreaker": {
+      "type": "total_points",
+      "game_id": "202611415",
+      "game": "PIT @ JAX",
+      "guess": 35,
+      "hidden": false
+     },
+     "hidden": 0,
+     "lonely_wins": [],
+     "upset_wins": [],
+     "chalk_losses": []
+    },
+    {
+     "roster_id": 4,
+     "handle": "camschnick",
+     "name": "camschnick",
+     "picks": [
+      {
+       "game_id": "202611421",
+       "team": "MIN",
+       "opp": "NE",
+       "game": "MIN @ NE",
+       "outcome": "win",
+       "prob": 0.701,
+       "hidden": false,
+       "score": "MIN 10-9 NE",
+       "slot_label": "Thu 8:15 PM"
+      },
+      {
+       "game_id": "202611405",
+       "team": "CAR",
+       "opp": "NO",
+       "game": "NO @ CAR",
+       "outcome": "win",
+       "prob": 0.717,
+       "hidden": false,
+       "score": "NO 35-52 CAR",
+       "slot_label": "Sun 1:00 PM"
+      },
+      {
+       "game_id": "202611419",
+       "team": "CHI",
+       "opp": "MIA",
+       "game": "CHI @ MIA",
+       "outcome": "win",
+       "prob": 0.904,
+       "hidden": false,
+       "score": "CHI 29-23 MIA",
+       "slot_label": "Sun 1:00 PM"
+      },
+      {
+       "game_id": "202611408",
+       "team": "CLE",
+       "opp": "ATL",
+       "game": "ATL @ CLE",
+       "outcome": "win",
+       "prob": 0.521,
+       "hidden": false,
+       "score": "ATL 13-27 CLE",
+       "slot_label": "Sun 1:00 PM"
+      },
+      {
+       "game_id": "202611411",
+       "team": "DET",
+       "opp": "TEN",
+       "game": "TEN @ DET",
+       "outcome": "win",
+       "prob": 0.863,
+       "hidden": false,
+       "score": "TEN 24-31 DET",
+       "slot_label": "Sun 1:00 PM"
+      },
+      {
+       "game_id": "202611430",
+       "team": "SEA",
+       "opp": "NYG",
+       "game": "NYG @ SEA",
+       "outcome": "win",
+       "prob": 0.74,
+       "hidden": false,
+       "score": "NYG 10-38 SEA",
+       "slot_label": "Sun 4:25 PM"
+      },
+      {
+       "game_id": "202611431",
+       "team": "SF",
+       "opp": "LAR",
+       "game": "LAR @ SF",
+       "outcome": "win",
+       "prob": 0.631,
+       "hidden": false,
+       "score": "LAR 12-27 SF",
+       "slot_label": "Sun 4:25 PM"
+      },
+      {
+       "game_id": "202611415",
+       "team": "JAX",
+       "opp": "PIT",
+       "game": "PIT @ JAX",
+       "outcome": "win",
+       "prob": 0.721,
+       "hidden": false,
+       "score": "PIT 9-27 JAX",
+       "slot_label": "Mon 8:15 PM"
+      }
+     ],
+     "no_pick": false,
+     "correct": 8,
+     "wrong": 0,
+     "pending": 0,
+     "week_points": 8.0,
+     "season_points": 87.0,
+     "lost_this_week": false,
+     "strikes_before": 0,
+     "strikes_after": 0,
+     "eliminated_now": false,
+     "tiebreaker": {
+      "type": "total_points",
+      "game_id": "202611415",
+      "game": "PIT @ JAX",
+      "guess": 38,
+      "hidden": false
+     },
+     "hidden": 0,
+     "lonely_wins": [],
+     "upset_wins": [],
+     "chalk_losses": []
+    },
+    {
+     "roster_id": 14,
+     "handle": "cbova1222",
+     "name": "cbova1222",
+     "picks": [
+      {
+       "game_id": "202611405",
+       "team": "CAR",
+       "opp": "NO",
+       "game": "NO @ CAR",
+       "outcome": "win",
+       "prob": 0.717,
+       "hidden": false,
+       "score": "NO 35-52 CAR",
+       "slot_label": "Sun 1:00 PM"
+      },
+      {
+       "game_id": "202611419",
+       "team": "CHI",
+       "opp": "MIA",
+       "game": "CHI @ MIA",
+       "outcome": "win",
+       "prob": 0.904,
+       "hidden": false,
+       "score": "CHI 29-23 MIA",
+       "slot_label": "Sun 1:00 PM"
+      },
+      {
+       "game_id": "202611408",
+       "team": "CLE",
+       "opp": "ATL",
+       "game": "ATL @ CLE",
+       "outcome": "win",
+       "prob": 0.521,
+       "hidden": false,
+       "score": "ATL 13-27 CLE",
+       "slot_label": "Sun 1:00 PM"
+      },
+      {
+       "game_id": "202611411",
+       "team": "DET",
+       "opp": "TEN",
+       "game": "TEN @ DET",
+       "outcome": "win",
+       "prob": 0.863,
+       "hidden": false,
+       "score": "TEN 24-31 DET",
+       "slot_label": "Sun 1:00 PM"
+      },
+      {
+       "game_id": "202611430",
+       "team": "SEA",
+       "opp": "NYG",
+       "game": "NYG @ SEA",
+       "outcome": "win",
+       "prob": 0.74,
+       "hidden": false,
+       "score": "NYG 10-38 SEA",
+       "slot_label": "Sun 4:25 PM"
+      },
+      {
+       "game_id": "202611431",
+       "team": "SF",
+       "opp": "LAR",
+       "game": "LAR @ SF",
+       "outcome": "win",
+       "prob": 0.631,
+       "hidden": false,
+       "score": "LAR 12-27 SF",
+       "slot_label": "Sun 4:25 PM"
+      },
+      {
+       "game_id": "202611412",
+       "team": "BUF",
+       "opp": "GB",
+       "game": "BUF @ GB",
+       "outcome": "win",
+       "prob": 0.585,
+       "hidden": false,
+       "score": "BUF 40-37 GB",
+       "slot_label": "Sun 8:20 PM"
+      },
+      {
+       "game_id": "202611415",
+       "team": "JAX",
+       "opp": "PIT",
+       "game": "PIT @ JAX",
+       "outcome": "win",
+       "prob": 0.721,
+       "hidden": false,
+       "score": "PIT 9-27 JAX",
+       "slot_label": "Mon 8:15 PM"
+      }
+     ],
+     "no_pick": false,
+     "correct": 8,
+     "wrong": 0,
+     "pending": 0,
+     "week_points": 8.0,
+     "season_points": 83.0,
+     "lost_this_week": false,
+     "strikes_before": 0,
+     "strikes_after": 0,
+     "eliminated_now": false,
+     "tiebreaker": {
+      "type": "total_points",
+      "game_id": "202611415",
+      "game": "PIT @ JAX",
+      "guess": 42,
+      "hidden": false
+     },
+     "hidden": 0,
+     "lonely_wins": [],
+     "upset_wins": [],
+     "chalk_losses": []
+    },
+    {
+     "roster_id": 17,
+     "handle": "Kolisekj52",
+     "name": "Kolisekj52",
+     "picks": [
+      {
+       "game_id": "202611421",
+       "team": "MIN",
+       "opp": "NE",
+       "game": "MIN @ NE",
+       "outcome": "win",
+       "prob": 0.701,
+       "hidden": false,
+       "score": "MIN 10-9 NE",
+       "slot_label": "Thu 8:15 PM"
+      },
+      {
+       "game_id": "202611405",
+       "team": "CAR",
+       "opp": "NO",
+       "game": "NO @ CAR",
+       "outcome": "win",
+       "prob": 0.717,
+       "hidden": false,
+       "score": "NO 35-52 CAR",
+       "slot_label": "Sun 1:00 PM"
+      },
+      {
+       "game_id": "202611419",
+       "team": "CHI",
+       "opp": "MIA",
+       "game": "CHI @ MIA",
+       "outcome": "win",
+       "prob": 0.904,
+       "hidden": false,
+       "score": "CHI 29-23 MIA",
+       "slot_label": "Sun 1:00 PM"
+      },
+      {
+       "game_id": "202611424",
+       "team": "DEN",
+       "opp": "NYJ",
+       "game": "DEN @ NYJ",
+       "outcome": "win",
+       "prob": 0.606,
+       "hidden": false,
+       "score": "DEN 24-22 NYJ",
+       "slot_label": "Sun 1:00 PM"
+      },
+      {
+       "game_id": "202611411",
+       "team": "DET",
+       "opp": "TEN",
+       "game": "TEN @ DET",
+       "outcome": "win",
+       "prob": 0.863,
+       "hidden": false,
+       "score": "TEN 24-31 DET",
+       "slot_label": "Sun 1:00 PM"
+      },
+      {
+       "game_id": "202611430",
+       "team": "SEA",
+       "opp": "NYG",
+       "game": "NYG @ SEA",
+       "outcome": "win",
+       "prob": 0.74,
+       "hidden": false,
+       "score": "NYG 10-38 SEA",
+       "slot_label": "Sun 4:25 PM"
+      },
+      {
+       "game_id": "202611412",
+       "team": "BUF",
+       "opp": "GB",
+       "game": "BUF @ GB",
+       "outcome": "win",
+       "prob": 0.585,
+       "hidden": false,
+       "score": "BUF 40-37 GB",
+       "slot_label": "Sun 8:20 PM"
+      },
+      {
+       "game_id": "202611415",
+       "team": "JAX",
+       "opp": "PIT",
+       "game": "PIT @ JAX",
+       "outcome": "win",
+       "prob": 0.721,
+       "hidden": false,
+       "score": "PIT 9-27 JAX",
+       "slot_label": "Mon 8:15 PM"
+      }
+     ],
+     "no_pick": false,
+     "correct": 8,
+     "wrong": 0,
+     "pending": 0,
+     "week_points": 8.0,
+     "season_points": 81.0,
+     "lost_this_week": false,
+     "strikes_before": 0,
+     "strikes_after": 0,
+     "eliminated_now": false,
+     "tiebreaker": {
+      "type": "total_points",
+      "game_id": "202611415",
+      "game": "PIT @ JAX",
+      "guess": 48,
+      "hidden": false
+     },
+     "hidden": 0,
+     "lonely_wins": [],
+     "upset_wins": [],
+     "chalk_losses": []
+    },
+    {
+     "roster_id": 2,
+     "handle": "NickBova",
+     "name": "NickBova",
+     "picks": [
+      {
+       "game_id": "202611421",
+       "team": "MIN",
+       "opp": "NE",
+       "game": "MIN @ NE",
+       "outcome": "win",
+       "prob": 0.701,
+       "hidden": false,
+       "score": "MIN 10-9 NE",
+       "slot_label": "Thu 8:15 PM"
+      },
+      {
+       "game_id": "202611419",
+       "team": "CHI",
+       "opp": "MIA",
+       "game": "CHI @ MIA",
+       "outcome": "win",
+       "prob": 0.904,
+       "hidden": false,
+       "score": "CHI 29-23 MIA",
+       "slot_label": "Sun 1:00 PM"
+      },
+      {
+       "game_id": "202611408",
+       "team": "CLE",
+       "opp": "ATL",
+       "game": "ATL @ CLE",
+       "outcome": "win",
+       "prob": 0.521,
+       "hidden": false,
+       "score": "ATL 13-27 CLE",
+       "slot_label": "Sun 1:00 PM"
+      },
+      {
+       "game_id": "202611424",
+       "team": "DEN",
+       "opp": "NYJ",
+       "game": "DEN @ NYJ",
+       "outcome": "win",
+       "prob": 0.606,
+       "hidden": false,
+       "score": "DEN 24-22 NYJ",
+       "slot_label": "Sun 1:00 PM"
+      },
+      {
+       "game_id": "202611411",
+       "team": "DET",
+       "opp": "TEN",
+       "game": "TEN @ DET",
+       "outcome": "win",
+       "prob": 0.863,
+       "hidden": false,
+       "score": "TEN 24-31 DET",
+       "slot_label": "Sun 1:00 PM"
+      },
+      {
+       "game_id": "202611430",
+       "team": "SEA",
+       "opp": "NYG",
+       "game": "NYG @ SEA",
+       "outcome": "win",
+       "prob": 0.74,
+       "hidden": false,
+       "score": "NYG 10-38 SEA",
+       "slot_label": "Sun 4:25 PM"
+      },
+      {
+       "game_id": "202611431",
+       "team": "SF",
+       "opp": "LAR",
+       "game": "LAR @ SF",
+       "outcome": "win",
+       "prob": 0.631,
+       "hidden": false,
+       "score": "LAR 12-27 SF",
+       "slot_label": "Sun 4:25 PM"
+      },
+      {
+       "game_id": "202611415",
+       "team": "JAX",
+       "opp": "PIT",
+       "game": "PIT @ JAX",
+       "outcome": "win",
+       "prob": 0.721,
+       "hidden": false,
+       "score": "PIT 9-27 JAX",
+       "slot_label": "Mon 8:15 PM"
+      }
+     ],
+     "no_pick": false,
+     "correct": 8,
+     "wrong": 0,
+     "pending": 0,
+     "week_points": 8.0,
+     "season_points": 76.0,
+     "lost_this_week": false,
+     "strikes_before": 0,
+     "strikes_after": 0,
+     "eliminated_now": false,
+     "tiebreaker": null,
+     "hidden": 0,
+     "lonely_wins": [],
+     "upset_wins": [],
+     "chalk_losses": []
+    },
+    {
+     "roster_id": 15,
+     "handle": "AngryWillis",
+     "name": "AngryWillis",
+     "picks": [
+      {
+       "game_id": "202611419",
+       "team": "CHI",
+       "opp": "MIA",
+       "game": "CHI @ MIA",
+       "outcome": "win",
+       "prob": 0.904,
+       "hidden": false,
+       "score": "CHI 29-23 MIA",
+       "slot_label": "Sun 1:00 PM"
+      },
+      {
+       "game_id": "202611424",
+       "team": "DEN",
+       "opp": "NYJ",
+       "game": "DEN @ NYJ",
+       "outcome": "win",
+       "prob": 0.606,
+       "hidden": false,
+       "score": "DEN 24-22 NYJ",
+       "slot_label": "Sun 1:00 PM"
+      },
+      {
+       "game_id": "202611411",
+       "team": "DET",
+       "opp": "TEN",
+       "game": "TEN @ DET",
+       "outcome": "win",
+       "prob": 0.863,
+       "hidden": false,
+       "score": "TEN 24-31 DET",
+       "slot_label": "Sun 1:00 PM"
+      },
+      {
+       "game_id": "202611435",
+       "team": "HOU",
+       "opp": "WAS",
+       "game": "HOU @ WAS",
+       "outcome": "loss",
+       "prob": 0.549,
+       "hidden": false,
+       "score": "HOU 19-22 WAS",
+       "slot_label": "Sun 1:00 PM"
+      },
+      {
+       "game_id": "202611430",
+       "team": "SEA",
+       "opp": "NYG",
+       "game": "NYG @ SEA",
+       "outcome": "win",
+       "prob": 0.74,
+       "hidden": false,
+       "score": "NYG 10-38 SEA",
+       "slot_label": "Sun 4:25 PM"
+      },
+      {
+       "game_id": "202611431",
+       "team": "SF",
+       "opp": "LAR",
+       "game": "LAR @ SF",
+       "outcome": "win",
+       "prob": 0.631,
+       "hidden": false,
+       "score": "LAR 12-27 SF",
+       "slot_label": "Sun 4:25 PM"
+      },
+      {
+       "game_id": "202611412",
+       "team": "BUF",
+       "opp": "GB",
+       "game": "BUF @ GB",
+       "outcome": "win",
+       "prob": 0.585,
+       "hidden": false,
+       "score": "BUF 40-37 GB",
+       "slot_label": "Sun 8:20 PM"
+      },
+      {
+       "game_id": "202611415",
+       "team": "JAX",
+       "opp": "PIT",
+       "game": "PIT @ JAX",
+       "outcome": "win",
+       "prob": 0.721,
+       "hidden": false,
+       "score": "PIT 9-27 JAX",
+       "slot_label": "Mon 8:15 PM"
+      }
+     ],
+     "no_pick": false,
+     "correct": 7,
+     "wrong": 1,
+     "pending": 0,
+     "week_points": 7.0,
+     "season_points": 83.0,
+     "lost_this_week": false,
+     "strikes_before": 0,
+     "strikes_after": 0,
+     "eliminated_now": false,
+     "tiebreaker": null,
+     "hidden": 0,
+     "lonely_wins": [],
+     "upset_wins": [],
+     "chalk_losses": []
+    },
+    {
+     "roster_id": 16,
+     "handle": "CHRISMERKELDUH",
+     "name": "CHRISMERKELDUH",
+     "picks": [
+      {
+       "game_id": "202611419",
+       "team": "CHI",
+       "opp": "MIA",
+       "game": "CHI @ MIA",
+       "outcome": "win",
+       "prob": 0.904,
+       "hidden": false,
+       "score": "CHI 29-23 MIA",
+       "slot_label": "Sun 1:00 PM"
+      },
+      {
+       "game_id": "202611408",
+       "team": "CLE",
+       "opp": "ATL",
+       "game": "ATL @ CLE",
+       "outcome": "win",
+       "prob": 0.521,
+       "hidden": false,
+       "score": "ATL 13-27 CLE",
+       "slot_label": "Sun 1:00 PM"
+      },
+      {
+       "game_id": "202611424",
+       "team": "DEN",
+       "opp": "NYJ",
+       "game": "DEN @ NYJ",
+       "outcome": "win",
+       "prob": 0.606,
+       "hidden": false,
+       "score": "DEN 24-22 NYJ",
+       "slot_label": "Sun 1:00 PM"
+      },
+      {
+       "game_id": "202611411",
+       "team": "DET",
+       "opp": "TEN",
+       "game": "TEN @ DET",
+       "outcome": "win",
+       "prob": 0.863,
+       "hidden": false,
+       "score": "TEN 24-31 DET",
+       "slot_label": "Sun 1:00 PM"
+      },
+      {
+       "game_id": "202611407",
+       "team": "KC",
+       "opp": "CIN",
+       "game": "KC @ CIN",
+       "outcome": "loss",
+       "prob": 0.489,
+       "hidden": false,
+       "score": "KC 20-30 CIN",
+       "slot_label": "Sun 1:00 PM"
+      },
+      {
+       "game_id": "202611430",
+       "team": "SEA",
+       "opp": "NYG",
+       "game": "NYG @ SEA",
+       "outcome": "win",
+       "prob": 0.74,
+       "hidden": false,
+       "score": "NYG 10-38 SEA",
+       "slot_label": "Sun 4:25 PM"
+      },
+      {
+       "game_id": "202611431",
+       "team": "SF",
+       "opp": "LAR",
+       "game": "LAR @ SF",
+       "outcome": "win",
+       "prob": 0.631,
+       "hidden": false,
+       "score": "LAR 12-27 SF",
+       "slot_label": "Sun 4:25 PM"
+      },
+      {
+       "game_id": "202611412",
+       "team": "BUF",
+       "opp": "GB",
+       "game": "BUF @ GB",
+       "outcome": "win",
+       "prob": 0.585,
+       "hidden": false,
+       "score": "BUF 40-37 GB",
+       "slot_label": "Sun 8:20 PM"
+      }
+     ],
+     "no_pick": false,
+     "correct": 7,
+     "wrong": 1,
+     "pending": 0,
+     "week_points": 7.0,
+     "season_points": 85.0,
+     "lost_this_week": false,
+     "strikes_before": 0,
+     "strikes_after": 0,
+     "eliminated_now": false,
+     "tiebreaker": {
+      "type": "total_points",
+      "game_id": "202611415",
+      "game": "PIT @ JAX",
+      "guess": 38,
+      "hidden": false
+     },
+     "hidden": 0,
+     "lonely_wins": [],
+     "upset_wins": [],
+     "chalk_losses": []
+    },
+    {
+     "roster_id": 3,
+     "handle": "Cubbiesftw23",
+     "name": "Cubbiesftw23",
+     "picks": [
+      {
+       "game_id": "202611419",
+       "team": "CHI",
+       "opp": "MIA",
+       "game": "CHI @ MIA",
+       "outcome": "win",
+       "prob": 0.904,
+       "hidden": false,
+       "score": "CHI 29-23 MIA",
+       "slot_label": "Sun 1:00 PM"
+      },
+      {
+       "game_id": "202611408",
+       "team": "CLE",
+       "opp": "ATL",
+       "game": "ATL @ CLE",
+       "outcome": "win",
+       "prob": 0.521,
+       "hidden": false,
+       "score": "ATL 13-27 CLE",
+       "slot_label": "Sun 1:00 PM"
+      },
+      {
+       "game_id": "202611424",
+       "team": "DEN",
+       "opp": "NYJ",
+       "game": "DEN @ NYJ",
+       "outcome": "win",
+       "prob": 0.606,
+       "hidden": false,
+       "score": "DEN 24-22 NYJ",
+       "slot_label": "Sun 1:00 PM"
+      },
+      {
+       "game_id": "202611411",
+       "team": "DET",
+       "opp": "TEN",
+       "game": "TEN @ DET",
+       "outcome": "win",
+       "prob": 0.863,
+       "hidden": false,
+       "score": "TEN 24-31 DET",
+       "slot_label": "Sun 1:00 PM"
+      },
+      {
+       "game_id": "202611426",
+       "team": "PHI",
+       "opp": "IND",
+       "game": "IND @ PHI",
+       "outcome": "loss",
+       "prob": 0.627,
+       "hidden": false,
+       "score": "IND 27-0 PHI",
+       "slot_label": "Sun 1:00 PM"
+      },
+      {
+       "game_id": "202611430",
+       "team": "SEA",
+       "opp": "NYG",
+       "game": "NYG @ SEA",
+       "outcome": "win",
+       "prob": 0.74,
+       "hidden": false,
+       "score": "NYG 10-38 SEA",
+       "slot_label": "Sun 4:25 PM"
+      },
+      {
+       "game_id": "202611412",
+       "team": "BUF",
+       "opp": "GB",
+       "game": "BUF @ GB",
+       "outcome": "win",
+       "prob": 0.585,
+       "hidden": false,
+       "score": "BUF 40-37 GB",
+       "slot_label": "Sun 8:20 PM"
+      },
+      {
+       "game_id": "202611415",
+       "team": "JAX",
+       "opp": "PIT",
+       "game": "PIT @ JAX",
+       "outcome": "win",
+       "prob": 0.721,
+       "hidden": false,
+       "score": "PIT 9-27 JAX",
+       "slot_label": "Mon 8:15 PM"
+      }
+     ],
+     "no_pick": false,
+     "correct": 7,
+     "wrong": 1,
+     "pending": 0,
+     "week_points": 7.0,
+     "season_points": 83.0,
+     "lost_this_week": false,
+     "strikes_before": 0,
+     "strikes_after": 0,
+     "eliminated_now": false,
+     "tiebreaker": {
+      "type": "total_points",
+      "game_id": "202611415",
+      "game": "PIT @ JAX",
+      "guess": 42,
+      "hidden": false
+     },
+     "hidden": 0,
+     "lonely_wins": [],
+     "upset_wins": [],
+     "chalk_losses": []
+    },
+    {
+     "roster_id": 6,
+     "handle": "djbogardus72",
+     "name": "djbogardus72",
+     "picks": [
+      {
+       "game_id": "202611421",
+       "team": "MIN",
+       "opp": "NE",
+       "game": "MIN @ NE",
+       "outcome": "win",
+       "prob": 0.701,
+       "hidden": false,
+       "score": "MIN 10-9 NE",
+       "slot_label": "Thu 8:15 PM"
+      },
+      {
+       "game_id": "202611419",
+       "team": "CHI",
+       "opp": "MIA",
+       "game": "CHI @ MIA",
+       "outcome": "win",
+       "prob": 0.904,
+       "hidden": false,
+       "score": "CHI 29-23 MIA",
+       "slot_label": "Sun 1:00 PM"
+      },
+      {
+       "game_id": "202611424",
+       "team": "DEN",
+       "opp": "NYJ",
+       "game": "DEN @ NYJ",
+       "outcome": "win",
+       "prob": 0.606,
+       "hidden": false,
+       "score": "DEN 24-22 NYJ",
+       "slot_label": "Sun 1:00 PM"
+      },
+      {
+       "game_id": "202611411",
+       "team": "DET",
+       "opp": "TEN",
+       "game": "TEN @ DET",
+       "outcome": "win",
+       "prob": 0.863,
+       "hidden": false,
+       "score": "TEN 24-31 DET",
+       "slot_label": "Sun 1:00 PM"
+      },
+      {
+       "game_id": "202611426",
+       "team": "PHI",
+       "opp": "IND",
+       "game": "IND @ PHI",
+       "outcome": "loss",
+       "prob": 0.627,
+       "hidden": false,
+       "score": "IND 27-0 PHI",
+       "slot_label": "Sun 1:00 PM"
+      },
+      {
+       "game_id": "202611430",
+       "team": "SEA",
+       "opp": "NYG",
+       "game": "NYG @ SEA",
+       "outcome": "win",
+       "prob": 0.74,
+       "hidden": false,
+       "score": "NYG 10-38 SEA",
+       "slot_label": "Sun 4:25 PM"
+      },
+      {
+       "game_id": "202611431",
+       "team": "SF",
+       "opp": "LAR",
+       "game": "LAR @ SF",
+       "outcome": "win",
+       "prob": 0.631,
+       "hidden": false,
+       "score": "LAR 12-27 SF",
+       "slot_label": "Sun 4:25 PM"
+      },
+      {
+       "game_id": "202611415",
+       "team": "JAX",
+       "opp": "PIT",
+       "game": "PIT @ JAX",
+       "outcome": "win",
+       "prob": 0.721,
+       "hidden": false,
+       "score": "PIT 9-27 JAX",
+       "slot_label": "Mon 8:15 PM"
+      }
+     ],
+     "no_pick": false,
+     "correct": 7,
+     "wrong": 1,
+     "pending": 0,
+     "week_points": 7.0,
+     "season_points": 83.0,
+     "lost_this_week": false,
+     "strikes_before": 0,
+     "strikes_after": 0,
+     "eliminated_now": false,
+     "tiebreaker": {
+      "type": "total_points",
+      "game_id": "202611415",
+      "game": "PIT @ JAX",
+      "guess": 38,
+      "hidden": false
+     },
+     "hidden": 0,
+     "lonely_wins": [],
+     "upset_wins": [],
+     "chalk_losses": []
+    },
+    {
+     "roster_id": 11,
+     "handle": "MJBlack",
+     "name": "MJBlack",
+     "picks": [
+      {
+       "game_id": "202611405",
+       "team": "CAR",
+       "opp": "NO",
+       "game": "NO @ CAR",
+       "outcome": "win",
+       "prob": 0.717,
+       "hidden": false,
+       "score": "NO 35-52 CAR",
+       "slot_label": "Sun 1:00 PM"
+      },
+      {
+       "game_id": "202611419",
+       "team": "CHI",
+       "opp": "MIA",
+       "game": "CHI @ MIA",
+       "outcome": "win",
+       "prob": 0.904,
+       "hidden": false,
+       "score": "CHI 29-23 MIA",
+       "slot_label": "Sun 1:00 PM"
+      },
+      {
+       "game_id": "202611408",
+       "team": "CLE",
+       "opp": "ATL",
+       "game": "ATL @ CLE",
+       "outcome": "win",
+       "prob": 0.521,
+       "hidden": false,
+       "score": "ATL 13-27 CLE",
+       "slot_label": "Sun 1:00 PM"
+      },
+      {
+       "game_id": "202611411",
+       "team": "DET",
+       "opp": "TEN",
+       "game": "TEN @ DET",
+       "outcome": "win",
+       "prob": 0.863,
+       "hidden": false,
+       "score": "TEN 24-31 DET",
+       "slot_label": "Sun 1:00 PM"
+      },
+      {
+       "game_id": "202611426",
+       "team": "IND",
+       "opp": "PHI",
+       "game": "IND @ PHI",
+       "outcome": "win",
+       "prob": 0.373,
+       "hidden": false,
+       "score": "IND 27-0 PHI",
+       "slot_label": "Sun 1:00 PM"
+      },
+      {
+       "game_id": "202611425",
+       "team": "LV",
+       "opp": "LAC",
+       "game": "LAC @ LV",
+       "outcome": "loss",
+       "prob": 0.613,
+       "hidden": false,
+       "score": "LAC 41-18 LV",
+       "slot_label": "Sun 4:05 PM"
+      },
+      {
+       "game_id": "202611430",
+       "team": "SEA",
+       "opp": "NYG",
+       "game": "NYG @ SEA",
+       "outcome": "win",
+       "prob": 0.74,
+       "hidden": false,
+       "score": "NYG 10-38 SEA",
+       "slot_label": "Sun 4:25 PM"
+      },
+      {
+       "game_id": "202611431",
+       "team": "SF",
+       "opp": "LAR",
+       "game": "LAR @ SF",
+       "outcome": "win",
+       "prob": 0.631,
+       "hidden": false,
+       "score": "LAR 12-27 SF",
+       "slot_label": "Sun 4:25 PM"
+      }
+     ],
+     "no_pick": false,
+     "correct": 7,
+     "wrong": 1,
+     "pending": 0,
+     "week_points": 7.0,
+     "season_points": 78.0,
+     "lost_this_week": false,
+     "strikes_before": 0,
+     "strikes_after": 0,
+     "eliminated_now": false,
+     "tiebreaker": null,
+     "hidden": 0,
+     "lonely_wins": [],
+     "upset_wins": [
+      "IND"
+     ],
+     "chalk_losses": []
+    },
+    {
+     "roster_id": 18,
+     "handle": "steveedwards",
+     "name": "steveedwards",
+     "picks": [
+      {
+       "game_id": "202611421",
+       "team": "MIN",
+       "opp": "NE",
+       "game": "MIN @ NE",
+       "outcome": "win",
+       "prob": 0.701,
+       "hidden": false,
+       "score": "MIN 10-9 NE",
+       "slot_label": "Thu 8:15 PM"
+      },
+      {
+       "game_id": "202611405",
+       "team": "CAR",
+       "opp": "NO",
+       "game": "NO @ CAR",
+       "outcome": "win",
+       "prob": 0.717,
+       "hidden": false,
+       "score": "NO 35-52 CAR",
+       "slot_label": "Sun 1:00 PM"
+      },
+      {
+       "game_id": "202611419",
+       "team": "CHI",
+       "opp": "MIA",
+       "game": "CHI @ MIA",
+       "outcome": "win",
+       "prob": 0.904,
+       "hidden": false,
+       "score": "CHI 29-23 MIA",
+       "slot_label": "Sun 1:00 PM"
+      },
+      {
+       "game_id": "202611408",
+       "team": "CLE",
+       "opp": "ATL",
+       "game": "ATL @ CLE",
+       "outcome": "win",
+       "prob": 0.521,
+       "hidden": false,
+       "score": "ATL 13-27 CLE",
+       "slot_label": "Sun 1:00 PM"
+      },
+      {
+       "game_id": "202611424",
+       "team": "DEN",
+       "opp": "NYJ",
+       "game": "DEN @ NYJ",
+       "outcome": "win",
+       "prob": 0.606,
+       "hidden": false,
+       "score": "DEN 24-22 NYJ",
+       "slot_label": "Sun 1:00 PM"
+      },
+      {
+       "game_id": "202611411",
+       "team": "DET",
+       "opp": "TEN",
+       "game": "TEN @ DET",
+       "outcome": "win",
+       "prob": 0.863,
+       "hidden": false,
+       "score": "TEN 24-31 DET",
+       "slot_label": "Sun 1:00 PM"
+      },
+      {
+       "game_id": "202611426",
+       "team": "PHI",
+       "opp": "IND",
+       "game": "IND @ PHI",
+       "outcome": "loss",
+       "prob": 0.627,
+       "hidden": false,
+       "score": "IND 27-0 PHI",
+       "slot_label": "Sun 1:00 PM"
+      },
+      {
+       "game_id": "202611430",
+       "team": "SEA",
+       "opp": "NYG",
+       "game": "NYG @ SEA",
+       "outcome": "win",
+       "prob": 0.74,
+       "hidden": false,
+       "score": "NYG 10-38 SEA",
+       "slot_label": "Sun 4:25 PM"
+      }
+     ],
+     "no_pick": false,
+     "correct": 7,
+     "wrong": 1,
+     "pending": 0,
+     "week_points": 7.0,
+     "season_points": 78.0,
+     "lost_this_week": false,
+     "strikes_before": 0,
+     "strikes_after": 0,
+     "eliminated_now": false,
+     "tiebreaker": {
+      "type": "total_points",
+      "game_id": "202611415",
+      "game": "PIT @ JAX",
+      "guess": 52,
+      "hidden": false
+     },
+     "hidden": 0,
+     "lonely_wins": [],
+     "upset_wins": [],
+     "chalk_losses": []
+    },
+    {
+     "roster_id": 1,
+     "handle": "avobttam",
+     "name": "avobttam",
+     "picks": [
+      {
+       "game_id": "202611419",
+       "team": "CHI",
+       "opp": "MIA",
+       "game": "CHI @ MIA",
+       "outcome": "win",
+       "prob": 0.904,
+       "hidden": false,
+       "score": "CHI 29-23 MIA",
+       "slot_label": "Sun 1:00 PM"
+      },
+      {
+       "game_id": "202611424",
+       "team": "DEN",
+       "opp": "NYJ",
+       "game": "DEN @ NYJ",
+       "outcome": "win",
+       "prob": 0.606,
+       "hidden": false,
+       "score": "DEN 24-22 NYJ",
+       "slot_label": "Sun 1:00 PM"
+      },
+      {
+       "game_id": "202611411",
+       "team": "DET",
+       "opp": "TEN",
+       "game": "TEN @ DET",
+       "outcome": "win",
+       "prob": 0.863,
+       "hidden": false,
+       "score": "TEN 24-31 DET",
+       "slot_label": "Sun 1:00 PM"
+      },
+      {
+       "game_id": "202611426",
+       "team": "PHI",
+       "opp": "IND",
+       "game": "IND @ PHI",
+       "outcome": "loss",
+       "prob": 0.627,
+       "hidden": false,
+       "score": "IND 27-0 PHI",
+       "slot_label": "Sun 1:00 PM"
+      },
+      {
+       "game_id": "202611435",
+       "team": "WAS",
+       "opp": "HOU",
+       "game": "HOU @ WAS",
+       "outcome": "win",
+       "prob": 0.451,
+       "hidden": false,
+       "score": "HOU 19-22 WAS",
+       "slot_label": "Sun 1:00 PM"
+      },
+      {
+       "game_id": "202611425",
+       "team": "LV",
+       "opp": "LAC",
+       "game": "LAC @ LV",
+       "outcome": "loss",
+       "prob": 0.613,
+       "hidden": false,
+       "score": "LAC 41-18 LV",
+       "slot_label": "Sun 4:05 PM"
+      },
+      {
+       "game_id": "202611430",
+       "team": "SEA",
+       "opp": "NYG",
+       "game": "NYG @ SEA",
+       "outcome": "win",
+       "prob": 0.74,
+       "hidden": false,
+       "score": "NYG 10-38 SEA",
+       "slot_label": "Sun 4:25 PM"
+      },
+      {
+       "game_id": "202611415",
+       "team": "JAX",
+       "opp": "PIT",
+       "game": "PIT @ JAX",
+       "outcome": "win",
+       "prob": 0.721,
+       "hidden": false,
+       "score": "PIT 9-27 JAX",
+       "slot_label": "Mon 8:15 PM"
+      }
+     ],
+     "no_pick": false,
+     "correct": 6,
+     "wrong": 2,
+     "pending": 0,
+     "week_points": 6.0,
+     "season_points": 77.0,
+     "lost_this_week": false,
+     "strikes_before": 0,
+     "strikes_after": 0,
+     "eliminated_now": false,
+     "tiebreaker": {
+      "type": "total_points",
+      "game_id": "202611415",
+      "game": "PIT @ JAX",
+      "guess": 41,
+      "hidden": false
+     },
+     "hidden": 0,
+     "lonely_wins": [
+      "WAS"
+     ],
+     "upset_wins": [
+      "WAS"
+     ],
+     "chalk_losses": []
+    },
+    {
+     "roster_id": 5,
+     "handle": "katiestout13",
+     "name": "katiestout13",
+     "picks": [
+      {
+       "game_id": "202611421",
+       "team": "MIN",
+       "opp": "NE",
+       "game": "MIN @ NE",
+       "outcome": "win",
+       "prob": 0.701,
+       "hidden": false,
+       "score": "MIN 10-9 NE",
+       "slot_label": "Thu 8:15 PM"
+      },
+      {
+       "game_id": "202611419",
+       "team": "CHI",
+       "opp": "MIA",
+       "game": "CHI @ MIA",
+       "outcome": "win",
+       "prob": 0.904,
+       "hidden": false,
+       "score": "CHI 29-23 MIA",
+       "slot_label": "Sun 1:00 PM"
+      },
+      {
+       "game_id": "202611407",
+       "team": "CIN",
+       "opp": "KC",
+       "game": "KC @ CIN",
+       "outcome": "win",
+       "prob": 0.511,
+       "hidden": false,
+       "score": "KC 20-30 CIN",
+       "slot_label": "Sun 1:00 PM"
+      },
+      {
+       "game_id": "202611424",
+       "team": "DEN",
+       "opp": "NYJ",
+       "game": "DEN @ NYJ",
+       "outcome": "win",
+       "prob": 0.606,
+       "hidden": false,
+       "score": "DEN 24-22 NYJ",
+       "slot_label": "Sun 1:00 PM"
+      },
+      {
+       "game_id": "202611435",
+       "team": "HOU",
+       "opp": "WAS",
+       "game": "HOU @ WAS",
+       "outcome": "loss",
+       "prob": 0.549,
+       "hidden": false,
+       "score": "HOU 19-22 WAS",
+       "slot_label": "Sun 1:00 PM"
+      },
+      {
+       "game_id": "202611426",
+       "team": "IND",
+       "opp": "PHI",
+       "game": "IND @ PHI",
+       "outcome": "win",
+       "prob": 0.373,
+       "hidden": false,
+       "score": "IND 27-0 PHI",
+       "slot_label": "Sun 1:00 PM"
+      },
+      {
+       "game_id": "202611430",
+       "team": "SEA",
+       "opp": "NYG",
+       "game": "NYG @ SEA",
+       "outcome": "win",
+       "prob": 0.74,
+       "hidden": false,
+       "score": "NYG 10-38 SEA",
+       "slot_label": "Sun 4:25 PM"
+      },
+      {
+       "game_id": "202611412",
+       "team": "GB",
+       "opp": "BUF",
+       "game": "BUF @ GB",
+       "outcome": "loss",
+       "prob": 0.415,
+       "hidden": false,
+       "score": "BUF 40-37 GB",
+       "slot_label": "Sun 8:20 PM"
+      }
+     ],
+     "no_pick": false,
+     "correct": 6,
+     "wrong": 2,
+     "pending": 0,
+     "week_points": 6.0,
+     "season_points": 75.0,
+     "lost_this_week": false,
+     "strikes_before": 0,
+     "strikes_after": 0,
+     "eliminated_now": false,
+     "tiebreaker": {
+      "type": "total_points",
+      "game_id": "202611415",
+      "game": "PIT @ JAX",
+      "guess": 38,
+      "hidden": false
+     },
+     "hidden": 0,
+     "lonely_wins": [],
+     "upset_wins": [
+      "IND"
+     ],
+     "chalk_losses": []
+    },
+    {
+     "roster_id": 13,
+     "handle": "Mpletcher",
+     "name": "Mpletcher",
+     "picks": [
+      {
+       "game_id": "202611421",
+       "team": "MIN",
+       "opp": "NE",
+       "game": "MIN @ NE",
+       "outcome": "win",
+       "prob": 0.701,
+       "hidden": false,
+       "score": "MIN 10-9 NE",
+       "slot_label": "Thu 8:15 PM"
+      },
+      {
+       "game_id": "202611405",
+       "team": "CAR",
+       "opp": "NO",
+       "game": "NO @ CAR",
+       "outcome": "win",
+       "prob": 0.717,
+       "hidden": false,
+       "score": "NO 35-52 CAR",
+       "slot_label": "Sun 1:00 PM"
+      },
+      {
+       "game_id": "202611419",
+       "team": "CHI",
+       "opp": "MIA",
+       "game": "CHI @ MIA",
+       "outcome": "win",
+       "prob": 0.904,
+       "hidden": false,
+       "score": "CHI 29-23 MIA",
+       "slot_label": "Sun 1:00 PM"
+      },
+      {
+       "game_id": "202611408",
+       "team": "CLE",
+       "opp": "ATL",
+       "game": "ATL @ CLE",
+       "outcome": "win",
+       "prob": 0.521,
+       "hidden": false,
+       "score": "ATL 13-27 CLE",
+       "slot_label": "Sun 1:00 PM"
+      },
+      {
+       "game_id": "202611411",
+       "team": "DET",
+       "opp": "TEN",
+       "game": "TEN @ DET",
+       "outcome": "win",
+       "prob": 0.863,
+       "hidden": false,
+       "score": "TEN 24-31 DET",
+       "slot_label": "Sun 1:00 PM"
+      },
+      {
+       "game_id": "202611426",
+       "team": "PHI",
+       "opp": "IND",
+       "game": "IND @ PHI",
+       "outcome": "loss",
+       "prob": 0.627,
+       "hidden": false,
+       "score": "IND 27-0 PHI",
+       "slot_label": "Sun 1:00 PM"
+      },
+      {
+       "game_id": "202611425",
+       "team": "LV",
+       "opp": "LAC",
+       "game": "LAC @ LV",
+       "outcome": "loss",
+       "prob": 0.613,
+       "hidden": false,
+       "score": "LAC 41-18 LV",
+       "slot_label": "Sun 4:05 PM"
+      },
+      {
+       "game_id": "202611430",
+       "team": "SEA",
+       "opp": "NYG",
+       "game": "NYG @ SEA",
+       "outcome": "win",
+       "prob": 0.74,
+       "hidden": false,
+       "score": "NYG 10-38 SEA",
+       "slot_label": "Sun 4:25 PM"
+      }
+     ],
+     "no_pick": false,
+     "correct": 6,
+     "wrong": 2,
+     "pending": 0,
+     "week_points": 6.0,
+     "season_points": 82.0,
+     "lost_this_week": false,
+     "strikes_before": 0,
+     "strikes_after": 0,
+     "eliminated_now": false,
+     "tiebreaker": {
+      "type": "total_points",
+      "game_id": "202611415",
+      "game": "PIT @ JAX",
+      "guess": 45,
+      "hidden": false
+     },
+     "hidden": 0,
+     "lonely_wins": [],
+     "upset_wins": [],
+     "chalk_losses": []
+    },
+    {
+     "roster_id": 12,
+     "handle": "msymons713",
+     "name": "msymons713",
+     "picks": [
+      {
+       "game_id": "202611403",
+       "team": "BAL",
+       "opp": "TB",
+       "game": "TB @ BAL",
+       "outcome": "loss",
+       "prob": 0.551,
+       "hidden": false,
+       "score": "TB 33-32 BAL",
+       "slot_label": "Sun 1:00 PM"
+      },
+      {
+       "game_id": "202611405",
+       "team": "CAR",
+       "opp": "NO",
+       "game": "NO @ CAR",
+       "outcome": "win",
+       "prob": 0.717,
+       "hidden": false,
+       "score": "NO 35-52 CAR",
+       "slot_label": "Sun 1:00 PM"
+      },
+      {
+       "game_id": "202611419",
+       "team": "CHI",
+       "opp": "MIA",
+       "game": "CHI @ MIA",
+       "outcome": "win",
+       "prob": 0.904,
+       "hidden": false,
+       "score": "CHI 29-23 MIA",
+       "slot_label": "Sun 1:00 PM"
+      },
+      {
+       "game_id": "202611411",
+       "team": "DET",
+       "opp": "TEN",
+       "game": "TEN @ DET",
+       "outcome": "win",
+       "prob": 0.863,
+       "hidden": false,
+       "score": "TEN 24-31 DET",
+       "slot_label": "Sun 1:00 PM"
+      },
+      {
+       "game_id": "202611425",
+       "team": "LV",
+       "opp": "LAC",
+       "game": "LAC @ LV",
+       "outcome": "loss",
+       "prob": 0.613,
+       "hidden": false,
+       "score": "LAC 41-18 LV",
+       "slot_label": "Sun 4:05 PM"
+      },
+      {
+       "game_id": "202611430",
+       "team": "SEA",
+       "opp": "NYG",
+       "game": "NYG @ SEA",
+       "outcome": "win",
+       "prob": 0.74,
+       "hidden": false,
+       "score": "NYG 10-38 SEA",
+       "slot_label": "Sun 4:25 PM"
+      },
+      {
+       "game_id": "202611431",
+       "team": "SF",
+       "opp": "LAR",
+       "game": "LAR @ SF",
+       "outcome": "win",
+       "prob": 0.631,
+       "hidden": false,
+       "score": "LAR 12-27 SF",
+       "slot_label": "Sun 4:25 PM"
+      },
+      {
+       "game_id": "202611415",
+       "team": "JAX",
+       "opp": "PIT",
+       "game": "PIT @ JAX",
+       "outcome": "win",
+       "prob": 0.721,
+       "hidden": false,
+       "score": "PIT 9-27 JAX",
+       "slot_label": "Mon 8:15 PM"
+      }
+     ],
+     "no_pick": false,
+     "correct": 6,
+     "wrong": 2,
+     "pending": 0,
+     "week_points": 6.0,
+     "season_points": 81.0,
+     "lost_this_week": false,
+     "strikes_before": 0,
+     "strikes_after": 0,
+     "eliminated_now": false,
+     "tiebreaker": {
+      "type": "total_points",
+      "game_id": "202611415",
+      "game": "PIT @ JAX",
+      "guess": 44,
+      "hidden": false
+     },
+     "hidden": 0,
+     "lonely_wins": [],
+     "upset_wins": [],
+     "chalk_losses": []
+    },
+    {
+     "roster_id": 10,
+     "handle": "NastyNate725",
+     "name": "NastyNate725",
+     "picks": [
+      {
+       "game_id": "202611405",
+       "team": "CAR",
+       "opp": "NO",
+       "game": "NO @ CAR",
+       "outcome": "win",
+       "prob": 0.717,
+       "hidden": false,
+       "score": "NO 35-52 CAR",
+       "slot_label": "Sun 1:00 PM"
+      },
+      {
+       "game_id": "202611419",
+       "team": "CHI",
+       "opp": "MIA",
+       "game": "CHI @ MIA",
+       "outcome": "win",
+       "prob": 0.904,
+       "hidden": false,
+       "score": "CHI 29-23 MIA",
+       "slot_label": "Sun 1:00 PM"
+      },
+      {
+       "game_id": "202611408",
+       "team": "CLE",
+       "opp": "ATL",
+       "game": "ATL @ CLE",
+       "outcome": "win",
+       "prob": 0.521,
+       "hidden": false,
+       "score": "ATL 13-27 CLE",
+       "slot_label": "Sun 1:00 PM"
+      },
+      {
+       "game_id": "202611424",
+       "team": "DEN",
+       "opp": "NYJ",
+       "game": "DEN @ NYJ",
+       "outcome": "win",
+       "prob": 0.606,
+       "hidden": false,
+       "score": "DEN 24-22 NYJ",
+       "slot_label": "Sun 1:00 PM"
+      },
+      {
+       "game_id": "202611411",
+       "team": "DET",
+       "opp": "TEN",
+       "game": "TEN @ DET",
+       "outcome": "win",
+       "prob": 0.863,
+       "hidden": false,
+       "score": "TEN 24-31 DET",
+       "slot_label": "Sun 1:00 PM"
+      },
+      {
+       "game_id": "202611435",
+       "team": "HOU",
+       "opp": "WAS",
+       "game": "HOU @ WAS",
+       "outcome": "loss",
+       "prob": 0.549,
+       "hidden": false,
+       "score": "HOU 19-22 WAS",
+       "slot_label": "Sun 1:00 PM"
+      },
+      {
+       "game_id": "202611426",
+       "team": "PHI",
+       "opp": "IND",
+       "game": "IND @ PHI",
+       "outcome": "loss",
+       "prob": 0.627,
+       "hidden": false,
+       "score": "IND 27-0 PHI",
+       "slot_label": "Sun 1:00 PM"
+      },
+      {
+       "game_id": "202611430",
+       "team": "SEA",
+       "opp": "NYG",
+       "game": "NYG @ SEA",
+       "outcome": "win",
+       "prob": 0.74,
+       "hidden": false,
+       "score": "NYG 10-38 SEA",
+       "slot_label": "Sun 4:25 PM"
+      }
+     ],
+     "no_pick": false,
+     "correct": 6,
+     "wrong": 2,
+     "pending": 0,
+     "week_points": 6.0,
+     "season_points": 81.0,
+     "lost_this_week": false,
+     "strikes_before": 0,
+     "strikes_after": 0,
+     "eliminated_now": false,
+     "tiebreaker": {
+      "type": "total_points",
+      "game_id": "202611415",
+      "game": "PIT @ JAX",
+      "guess": 44,
+      "hidden": false
+     },
+     "hidden": 0,
+     "lonely_wins": [],
+     "upset_wins": [],
+     "chalk_losses": []
+    }
+   ],
+   "winners": [],
+   "best": 8,
+   "tied": [
+    "bjander110",
+    "Bogeyman28",
+    "Bustersx8",
+    "camschnick",
+    "cbova1222",
+    "Kolisekj52",
+    "NickBova"
+   ],
+   "tiebreak": {
+    "game": "PIT @ JAX",
+    "actual": 36,
+    "guesses": [
+     {
+      "handle": "Bogeyman28",
+      "guess": 35,
+      "off": 1
+     },
+     {
+      "handle": "Bustersx8",
+      "guess": 35,
+      "off": 1
+     },
+     {
+      "handle": "camschnick",
+      "guess": 38,
+      "off": 2
+     },
+     {
+      "handle": "bjander110",
+      "guess": 42,
+      "off": 6
+     },
+     {
+      "handle": "cbova1222",
+      "guess": 42,
+      "off": 6
+     },
+     {
+      "handle": "Kolisekj52",
+      "guess": 48,
+      "off": 12
+     },
+     {
+      "handle": "NickBova",
+      "guess": null,
+      "off": null
+     }
+    ]
+   },
+   "pot": 20,
+   "pot_carried": 0,
+   "rollover": true,
+   "worst": [
+    "avobttam",
+    "katiestout13",
+    "Mpletcher",
+    "msymons713",
+    "NastyNate725"
+   ],
+   "no_pick": [],
+   "leaderboard": [
+    {
+     "handle": "camschnick",
+     "points": 87.0
+    },
+    {
+     "handle": "bjander110",
+     "points": 85.0
+    },
+    {
+     "handle": "CHRISMERKELDUH",
+     "points": 85.0
+    },
+    {
+     "handle": "AngryWillis",
+     "points": 83.0
+    },
+    {
+     "handle": "cbova1222",
+     "points": 83.0
+    },
+    {
+     "handle": "Cubbiesftw23",
+     "points": 83.0
+    },
+    {
+     "handle": "djbogardus72",
+     "points": 83.0
+    },
+    {
+     "handle": "Mpletcher",
+     "points": 82.0
+    },
+    {
+     "handle": "Kolisekj52",
+     "points": 81.0
+    },
+    {
+     "handle": "msymons713",
+     "points": 81.0
+    },
+    {
+     "handle": "NastyNate725",
+     "points": 81.0
+    },
+    {
+     "handle": "Bustersx8",
+     "points": 80.0
+    },
+    {
+     "handle": "Bogeyman28",
+     "points": 79.0
+    },
+    {
+     "handle": "MJBlack",
+     "points": 78.0
+    },
+    {
+     "handle": "steveedwards",
+     "points": 78.0
+    },
+    {
+     "handle": "avobttam",
+     "points": 77.0
+    },
+    {
+     "handle": "NickBova",
+     "points": 76.0
+    },
+    {
+     "handle": "katiestout13",
+     "points": 75.0
+    }
+   ],
+   "upsets": [
+    {
+     "game_id": "202611426",
+     "game": "IND @ PHI",
+     "winner": "IND",
+     "upset": true,
+     "fav": "PHI",
+     "fav_prob": 0.627,
+     "picks": {
+      "PHI": 6,
+      "IND": 3
+     }
+    },
+    {
+     "game_id": "202611435",
+     "game": "HOU @ WAS",
+     "winner": "WAS",
+     "upset": true,
+     "fav": "HOU",
+     "fav_prob": 0.549,
+     "picks": {
+      "WAS": 1,
+      "HOU": 3
+     }
+    },
+    {
+     "game_id": "202611403",
+     "game": "TB @ BAL",
+     "winner": "TB",
+     "upset": true,
+     "fav": "BAL",
+     "fav_prob": 0.551,
+     "picks": {
+      "TB": 1,
+      "BAL": 1
+     }
+    },
+    {
+     "game_id": "202611425",
+     "game": "LAC @ LV",
+     "winner": "LAC",
+     "upset": true,
+     "fav": "LV",
+     "fav_prob": 0.613,
+     "picks": {
+      "LV": 4
+     }
+    }
+   ]
+  },
+  "deadpool": {
+   "league_id": "1400514368084451328",
+   "league_name": "Deadpool",
+   "provisional": false,
+   "kind": "survivor",
+   "entries_total": 20,
+   "weekly_pick_limit": 1,
+   "revives_allowed": 2,
+   "payouts": {},
+   "field": [
+    {
+     "game_id": "202611419",
+     "game": "CHI @ MIA",
+     "winner": "CHI",
+     "upset": false,
+     "fav": "CHI",
+     "fav_prob": 0.904,
+     "picks": {
+      "CHI": 2
+     }
+    },
+    {
+     "game_id": "202611411",
+     "game": "TEN @ DET",
+     "winner": "DET",
+     "upset": false,
+     "fav": "DET",
+     "fav_prob": 0.863,
+     "picks": {
+      "DET": 1
+     }
+    },
+    {
+     "game_id": "202611425",
+     "game": "LAC @ LV",
+     "winner": "LAC",
+     "upset": true,
+     "fav": "LV",
+     "fav_prob": 0.613,
+     "picks": {
+      "LV": 1
+     }
+    }
+   ],
+   "entries": [
+    {
+     "roster_id": 17,
+     "handle": "AngryWillis",
+     "name": "AngryWillis",
+     "picks": [
+      {
+       "game_id": "202611419",
+       "team": "CHI",
+       "opp": "MIA",
+       "game": "CHI @ MIA",
+       "outcome": "win",
+       "prob": 0.904,
+       "hidden": false,
+       "score": "CHI 29-23 MIA",
+       "slot_label": "Sun 1:00 PM"
+      }
+     ],
+     "no_pick": false,
+     "correct": 1,
+     "wrong": 0,
+     "pending": 0,
+     "week_points": 1.0,
+     "season_points": 13.0,
+     "lost_this_week": false,
+     "strikes_before": 1,
+     "strikes_after": 1,
+     "eliminated_now": false,
+     "tiebreaker": null,
+     "hidden": 0,
+     "lonely_wins": [],
+     "upset_wins": [],
+     "chalk_losses": []
+    },
+    {
+     "roster_id": 3,
+     "handle": "NickBova",
+     "name": "NickBova",
+     "picks": [
+      {
+       "game_id": "202611419",
+       "team": "CHI",
+       "opp": "MIA",
+       "game": "CHI @ MIA",
+       "outcome": "win",
+       "prob": 0.904,
+       "hidden": false,
+       "score": "CHI 29-23 MIA",
+       "slot_label": "Sun 1:00 PM"
+      }
+     ],
+     "no_pick": false,
+     "correct": 1,
+     "wrong": 0,
+     "pending": 0,
+     "week_points": 1.0,
+     "season_points": 13.0,
+     "lost_this_week": false,
+     "strikes_before": 1,
+     "strikes_after": 1,
+     "eliminated_now": false,
+     "tiebreaker": null,
+     "hidden": 0,
+     "lonely_wins": [],
+     "upset_wins": [],
+     "chalk_losses": []
+    },
+    {
+     "roster_id": 16,
+     "handle": "cbova1222",
+     "name": "cbova1222",
+     "picks": [
+      {
+       "game_id": "202611411",
+       "team": "DET",
+       "opp": "TEN",
+       "game": "TEN @ DET",
+       "outcome": "win",
+       "prob": 0.863,
+       "hidden": false,
+       "score": "TEN 24-31 DET",
+       "slot_label": "Sun 1:00 PM"
+      }
+     ],
+     "no_pick": false,
+     "correct": 1,
+     "wrong": 0,
+     "pending": 0,
+     "week_points": 1.0,
+     "season_points": 12.0,
+     "lost_this_week": false,
+     "strikes_before": 2,
+     "strikes_after": 2,
+     "eliminated_now": false,
+     "tiebreaker": null,
+     "hidden": 0,
+     "lonely_wins": [
+      "DET"
+     ],
+     "upset_wins": [],
+     "chalk_losses": []
+    },
+    {
+     "roster_id": 14,
+     "handle": "Mpletcher",
+     "name": "Mpletcher",
+     "picks": [
+      {
+       "game_id": "202611425",
+       "team": "LV",
+       "opp": "LAC",
+       "game": "LAC @ LV",
+       "outcome": "loss",
+       "prob": 0.613,
+       "hidden": false,
+       "score": "LAC 41-18 LV",
+       "slot_label": "Sun 4:05 PM"
+      }
+     ],
+     "no_pick": false,
+     "correct": 0,
+     "wrong": 1,
+     "pending": 0,
+     "week_points": 0.0,
+     "season_points": 11.0,
+     "lost_this_week": true,
+     "strikes_before": 2,
+     "strikes_after": 3,
+     "eliminated_now": true,
+     "tiebreaker": null,
+     "hidden": 0,
+     "lonely_wins": [],
+     "upset_wins": [],
+     "chalk_losses": []
+    }
+   ],
+   "died": [
+    {
+     "handle": "Mpletcher",
+     "pick": {
+      "game_id": "202611425",
+      "team": "LV",
+      "opp": "LAC",
+      "game": "LAC @ LV",
+      "outcome": "loss",
+      "prob": 0.613,
+      "hidden": false,
+      "score": "LAC 41-18 LV",
+      "slot_label": "Sun 4:05 PM"
+     },
+     "strikes_after": 3,
+     "eliminated_now": true
+    }
+   ],
+   "no_pick": [],
+   "alive_after": 3,
+   "consensus": [
+    {
+     "team": "CHI",
+     "count": 2
+    },
+    {
+     "team": "LV",
+     "count": 1
+    },
+    {
+     "team": "DET",
+     "count": 1
+    }
+   ],
+   "killer_games": [
+    {
+     "game_id": "202611425",
+     "game": "LAC @ LV",
+     "winner": "LAC",
+     "upset": true,
+     "fav": "LV",
+     "fav_prob": 0.613,
+     "picks": {
+      "LV": 1
+     }
+    }
+   ]
+  },
+  "poop": {
+   "league_id": "1392226517005635584",
+   "league_name": "Poop 2026",
+   "provisional": false,
+   "kind": "survivor",
+   "entries_total": 31,
+   "weekly_pick_limit": 1,
+   "revives_allowed": 2,
+   "payouts": {},
+   "field": [
+    {
+     "game_id": "202611419",
+     "game": "CHI @ MIA",
+     "winner": "CHI",
+     "upset": false,
+     "fav": "CHI",
+     "fav_prob": 0.904,
+     "picks": {
+      "CHI": 2
+     }
+    },
+    {
+     "game_id": "202611411",
+     "game": "TEN @ DET",
+     "winner": "DET",
+     "upset": false,
+     "fav": "DET",
+     "fav_prob": 0.863,
+     "picks": {
+      "DET": 5
+     }
+    },
+    {
+     "game_id": "202611405",
+     "game": "NO @ CAR",
+     "winner": "CAR",
+     "upset": false,
+     "fav": "CAR",
+     "fav_prob": 0.717,
+     "picks": {
+      "CAR": 1
+     }
+    },
+    {
+     "game_id": "202611424",
+     "game": "DEN @ NYJ",
+     "winner": "DEN",
+     "upset": false,
+     "fav": "DEN",
+     "fav_prob": 0.606,
+     "picks": {
+      "DEN": 1
+     }
+    },
+    {
+     "game_id": "202611430",
+     "game": "NYG @ SEA",
+     "winner": "SEA",
+     "upset": false,
+     "fav": "SEA",
+     "fav_prob": 0.74,
+     "picks": {
+      "SEA": 2
+     }
+    }
+   ],
+   "entries": [
+    {
+     "roster_id": 23,
+     "handle": "AFrange",
+     "name": "AFrange",
+     "picks": [
+      {
+       "game_id": "202611411",
+       "team": "DET",
+       "opp": "TEN",
+       "game": "TEN @ DET",
+       "outcome": "win",
+       "prob": 0.863,
+       "hidden": false,
+       "score": "TEN 24-31 DET",
+       "slot_label": "Sun 1:00 PM"
+      }
+     ],
+     "no_pick": false,
+     "correct": 1,
+     "wrong": 0,
+     "pending": 0,
+     "week_points": 1.0,
+     "season_points": 13.0,
+     "lost_this_week": false,
+     "strikes_before": 1,
+     "strikes_after": 1,
+     "eliminated_now": false,
+     "tiebreaker": null,
+     "hidden": 0,
+     "lonely_wins": [],
+     "upset_wins": [],
+     "chalk_losses": []
+    },
+    {
+     "roster_id": 30,
+     "handle": "CarlosDangers",
+     "name": "CarlosDangers",
+     "picks": [
+      {
+       "game_id": "202611411",
+       "team": "DET",
+       "opp": "TEN",
+       "game": "TEN @ DET",
+       "outcome": "win",
+       "prob": 0.863,
+       "hidden": false,
+       "score": "TEN 24-31 DET",
+       "slot_label": "Sun 1:00 PM"
+      }
+     ],
+     "no_pick": false,
+     "correct": 1,
+     "wrong": 0,
+     "pending": 0,
+     "week_points": 1.0,
+     "season_points": 13.0,
+     "lost_this_week": false,
+     "strikes_before": 1,
+     "strikes_after": 1,
+     "eliminated_now": false,
+     "tiebreaker": null,
+     "hidden": 0,
+     "lonely_wins": [],
+     "upset_wins": [],
+     "chalk_losses": []
+    },
+    {
+     "roster_id": 7,
+     "handle": "albuchan",
+     "name": "albuchan",
+     "picks": [
+      {
+       "game_id": "202611430",
+       "team": "SEA",
+       "opp": "NYG",
+       "game": "NYG @ SEA",
+       "outcome": "win",
+       "prob": 0.74,
+       "hidden": false,
+       "score": "NYG 10-38 SEA",
+       "slot_label": "Sun 4:25 PM"
+      }
+     ],
+     "no_pick": false,
+     "correct": 1,
+     "wrong": 0,
+     "pending": 0,
+     "week_points": 1.0,
+     "season_points": 12.0,
+     "lost_this_week": false,
+     "strikes_before": 2,
+     "strikes_after": 2,
+     "eliminated_now": false,
+     "tiebreaker": null,
+     "hidden": 0,
+     "lonely_wins": [],
+     "upset_wins": [],
+     "chalk_losses": []
+    },
+    {
+     "roster_id": 13,
+     "handle": "domfan",
+     "name": "domfan",
+     "picks": [
+      {
+       "game_id": "202611411",
+       "team": "DET",
+       "opp": "TEN",
+       "game": "TEN @ DET",
+       "outcome": "win",
+       "prob": 0.863,
+       "hidden": false,
+       "score": "TEN 24-31 DET",
+       "slot_label": "Sun 1:00 PM"
+      }
+     ],
+     "no_pick": false,
+     "correct": 1,
+     "wrong": 0,
+     "pending": 0,
+     "week_points": 1.0,
+     "season_points": 12.0,
+     "lost_this_week": false,
+     "strikes_before": 2,
+     "strikes_after": 2,
+     "eliminated_now": false,
+     "tiebreaker": null,
+     "hidden": 0,
+     "lonely_wins": [],
+     "upset_wins": [],
+     "chalk_losses": []
+    },
+    {
+     "roster_id": 4,
+     "handle": "Elworth",
+     "name": "Elworth",
+     "picks": [
+      {
+       "game_id": "202611430",
+       "team": "SEA",
+       "opp": "NYG",
+       "game": "NYG @ SEA",
+       "outcome": "win",
+       "prob": 0.74,
+       "hidden": false,
+       "score": "NYG 10-38 SEA",
+       "slot_label": "Sun 4:25 PM"
+      }
+     ],
+     "no_pick": false,
+     "correct": 1,
+     "wrong": 0,
+     "pending": 0,
+     "week_points": 1.0,
+     "season_points": 12.0,
+     "lost_this_week": false,
+     "strikes_before": 2,
+     "strikes_after": 2,
+     "eliminated_now": false,
+     "tiebreaker": null,
+     "hidden": 0,
+     "lonely_wins": [],
+     "upset_wins": [],
+     "chalk_losses": []
+    },
+    {
+     "roster_id": 22,
+     "handle": "Intipach",
+     "name": "Intipach",
+     "picks": [
+      {
+       "game_id": "202611411",
+       "team": "DET",
+       "opp": "TEN",
+       "game": "TEN @ DET",
+       "outcome": "win",
+       "prob": 0.863,
+       "hidden": false,
+       "score": "TEN 24-31 DET",
+       "slot_label": "Sun 1:00 PM"
+      }
+     ],
+     "no_pick": false,
+     "correct": 1,
+     "wrong": 0,
+     "pending": 0,
+     "week_points": 1.0,
+     "season_points": 12.0,
+     "lost_this_week": false,
+     "strikes_before": 2,
+     "strikes_after": 2,
+     "eliminated_now": false,
+     "tiebreaker": null,
+     "hidden": 0,
+     "lonely_wins": [],
+     "upset_wins": [],
+     "chalk_losses": []
+    },
+    {
+     "roster_id": 24,
+     "handle": "Isabelle312",
+     "name": "Isabelle312",
+     "picks": [
+      {
+       "game_id": "202611424",
+       "team": "DEN",
+       "opp": "NYJ",
+       "game": "DEN @ NYJ",
+       "outcome": "win",
+       "prob": 0.606,
+       "hidden": false,
+       "score": "DEN 24-22 NYJ",
+       "slot_label": "Sun 1:00 PM"
+      }
+     ],
+     "no_pick": false,
+     "correct": 1,
+     "wrong": 0,
+     "pending": 0,
+     "week_points": 1.0,
+     "season_points": 12.0,
+     "lost_this_week": false,
+     "strikes_before": 2,
+     "strikes_after": 2,
+     "eliminated_now": false,
+     "tiebreaker": null,
+     "hidden": 0,
+     "lonely_wins": [
+      "DEN"
+     ],
+     "upset_wins": [],
+     "chalk_losses": []
+    },
+    {
+     "roster_id": 19,
+     "handle": "jj833041",
+     "name": "jj833041",
+     "picks": [
+      {
+       "game_id": "202611405",
+       "team": "CAR",
+       "opp": "NO",
+       "game": "NO @ CAR",
+       "outcome": "win",
+       "prob": 0.717,
+       "hidden": false,
+       "score": "NO 35-52 CAR",
+       "slot_label": "Sun 1:00 PM"
+      }
+     ],
+     "no_pick": false,
+     "correct": 1,
+     "wrong": 0,
+     "pending": 0,
+     "week_points": 1.0,
+     "season_points": 12.0,
+     "lost_this_week": false,
+     "strikes_before": 2,
+     "strikes_after": 2,
+     "eliminated_now": false,
+     "tiebreaker": null,
+     "hidden": 0,
+     "lonely_wins": [
+      "CAR"
+     ],
+     "upset_wins": [],
+     "chalk_losses": []
+    },
+    {
+     "roster_id": 11,
+     "handle": "leftypapa",
+     "name": "leftypapa",
+     "picks": [
+      {
+       "game_id": "202611419",
+       "team": "CHI",
+       "opp": "MIA",
+       "game": "CHI @ MIA",
+       "outcome": "win",
+       "prob": 0.904,
+       "hidden": false,
+       "score": "CHI 29-23 MIA",
+       "slot_label": "Sun 1:00 PM"
+      }
+     ],
+     "no_pick": false,
+     "correct": 1,
+     "wrong": 0,
+     "pending": 0,
+     "week_points": 1.0,
+     "season_points": 12.0,
+     "lost_this_week": false,
+     "strikes_before": 2,
+     "strikes_after": 2,
+     "eliminated_now": false,
+     "tiebreaker": null,
+     "hidden": 0,
+     "lonely_wins": [],
+     "upset_wins": [],
+     "chalk_losses": []
+    },
+    {
+     "roster_id": 29,
+     "handle": "MichaelSeidl",
+     "name": "MichaelSeidl",
+     "picks": [
+      {
+       "game_id": "202611419",
+       "team": "CHI",
+       "opp": "MIA",
+       "game": "CHI @ MIA",
+       "outcome": "win",
+       "prob": 0.904,
+       "hidden": false,
+       "score": "CHI 29-23 MIA",
+       "slot_label": "Sun 1:00 PM"
+      }
+     ],
+     "no_pick": false,
+     "correct": 1,
+     "wrong": 0,
+     "pending": 0,
+     "week_points": 1.0,
+     "season_points": 12.0,
+     "lost_this_week": false,
+     "strikes_before": 2,
+     "strikes_after": 2,
+     "eliminated_now": false,
+     "tiebreaker": null,
+     "hidden": 0,
+     "lonely_wins": [],
+     "upset_wins": [],
+     "chalk_losses": []
+    },
+    {
+     "roster_id": 16,
+     "handle": "sydguthrie",
+     "name": "sydguthrie",
+     "picks": [
+      {
+       "game_id": "202611411",
+       "team": "DET",
+       "opp": "TEN",
+       "game": "TEN @ DET",
+       "outcome": "win",
+       "prob": 0.863,
+       "hidden": false,
+       "score": "TEN 24-31 DET",
+       "slot_label": "Sun 1:00 PM"
+      }
+     ],
+     "no_pick": false,
+     "correct": 1,
+     "wrong": 0,
+     "pending": 0,
+     "week_points": 1.0,
+     "season_points": 12.0,
+     "lost_this_week": false,
+     "strikes_before": 2,
+     "strikes_after": 2,
+     "eliminated_now": false,
+     "tiebreaker": null,
+     "hidden": 0,
+     "lonely_wins": [],
+     "upset_wins": [],
+     "chalk_losses": []
+    }
+   ],
+   "died": [],
+   "no_pick": [],
+   "alive_after": 11,
+   "consensus": [
+    {
+     "team": "DET",
+     "count": 5
+    },
+    {
+     "team": "SEA",
+     "count": 2
+    },
+    {
+     "team": "CHI",
+     "count": 2
+    },
+    {
+     "team": "CAR",
+     "count": 1
+    },
+    {
+     "team": "DEN",
+     "count": 1
+    }
+   ],
+   "killer_games": []
+  }
+ }
+}

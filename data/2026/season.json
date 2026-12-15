@@ -1,6 +1,6 @@
 {
  "season": 2026,
- "generated": "2026-12-09T06:41:25-05:00",
+ "generated": "2026-12-15T06:08:20-05:00",
  "last_week": 18,
  "weeks": [
   1,
@@ -15,7 +15,8 @@
   10,
   11,
   12,
-  13
+  13,
+  14
  ],
  "final_weeks": [
   1,
@@ -30,7 +31,8 @@
   10,
   11,
   12,
-  13
+  13,
+  14
  ],
  "leagues": {
   "kings_justice": {
@@ -224,6 +226,15 @@
       "points": 134.2
      },
      "chopped": "AllBidness",
+     "prize": 25
+    },
+    "14": {
+     "final": true,
+     "high": {
+      "handle": "nelsolson",
+      "points": 196.68
+     },
+     "chopped": "avobttam",
      "prize": 25
     }
    },
@@ -958,6 +969,54 @@
       "djbogardus72": 0,
       "Kolisekj52": 0
      }
+    },
+    "14": {
+     "final": true,
+     "pot": 20,
+     "pot_carried": 0,
+     "rollover": true,
+     "best": 8,
+     "winners": [],
+     "correct": {
+      "bjander110": 8,
+      "Bogeyman28": 8,
+      "Bustersx8": 8,
+      "camschnick": 8,
+      "cbova1222": 8,
+      "Kolisekj52": 8,
+      "NickBova": 8,
+      "AngryWillis": 7,
+      "CHRISMERKELDUH": 7,
+      "Cubbiesftw23": 7,
+      "djbogardus72": 7,
+      "MJBlack": 7,
+      "steveedwards": 7,
+      "avobttam": 6,
+      "katiestout13": 6,
+      "Mpletcher": 6,
+      "msymons713": 6,
+      "NastyNate725": 6
+     },
+     "pending": {
+      "bjander110": 0,
+      "Bogeyman28": 0,
+      "Bustersx8": 0,
+      "camschnick": 0,
+      "cbova1222": 0,
+      "Kolisekj52": 0,
+      "NickBova": 0,
+      "AngryWillis": 0,
+      "CHRISMERKELDUH": 0,
+      "Cubbiesftw23": 0,
+      "djbogardus72": 0,
+      "MJBlack": 0,
+      "steveedwards": 0,
+      "avobttam": 0,
+      "katiestout13": 0,
+      "Mpletcher": 0,
+      "msymons713": 0,
+      "NastyNate725": 0
+     }
     }
    },
    "payouts": {
@@ -966,24 +1025,24 @@
     "second": 160
    },
    "sleeper_points": {
-    "camschnick": 79.0,
-    "CHRISMERKELDUH": 78.0,
-    "bjander110": 77.0,
-    "AngryWillis": 76.0,
-    "Cubbiesftw23": 76.0,
-    "djbogardus72": 76.0,
-    "Mpletcher": 76.0,
-    "cbova1222": 75.0,
-    "msymons713": 75.0,
-    "NastyNate725": 75.0,
-    "Kolisekj52": 73.0,
-    "Bustersx8": 72.0,
-    "avobttam": 71.0,
-    "Bogeyman28": 71.0,
-    "MJBlack": 71.0,
-    "steveedwards": 71.0,
-    "katiestout13": 69.0,
-    "NickBova": 68.0
+    "camschnick": 87.0,
+    "bjander110": 85.0,
+    "CHRISMERKELDUH": 85.0,
+    "AngryWillis": 83.0,
+    "cbova1222": 83.0,
+    "Cubbiesftw23": 83.0,
+    "djbogardus72": 83.0,
+    "Mpletcher": 82.0,
+    "Kolisekj52": 81.0,
+    "msymons713": 81.0,
+    "NastyNate725": 81.0,
+    "Bustersx8": 80.0,
+    "Bogeyman28": 79.0,
+    "MJBlack": 78.0,
+    "steveedwards": 78.0,
+    "avobttam": 77.0,
+    "NickBova": 76.0,
+    "katiestout13": 75.0
    },
    "name": "Infinity War",
    "kind": "pickem"
@@ -1452,6 +1511,56 @@
       0.0
      ],
      "CHRISMERKELDUH": [
+      0.0,
+      0.0
+     ]
+    },
+    "14": {
+     "avobttam": [
+      100.0,
+      29.5
+     ],
+     "Bogeyman28": [
+      100.0,
+      28.6
+     ],
+     "JellyRoll6884": [
+      100.0,
+      12.0
+     ],
+     "MJBlack": [
+      100.0,
+      11.7
+     ],
+     "jonicarter89": [
+      100.0,
+      9.8
+     ],
+     "BigOleTDs21": [
+      100.0,
+      8.5
+     ],
+     "Mpletcher": [
+      0.0,
+      0.0
+     ],
+     "MerkDaddy36": [
+      0.0,
+      0.0
+     ],
+     "katiestout13": [
+      0.0,
+      0.0
+     ],
+     "djbogardus72": [
+      0.0,
+      0.0
+     ],
+     "CHRISMERKELDUH": [
+      0.0,
+      0.0
+     ],
+     "cbova1222": [
       0.0,
       0.0
      ]
