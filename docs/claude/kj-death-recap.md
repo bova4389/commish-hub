@@ -34,7 +34,9 @@ on the clipboard, so Matt can post the image and the text separately.
 - **The dead team is Sleeper's chopped roster if the chop has posted, otherwise the lowest
   score** among teams alive going in (the league rule, which has matched every chop since
   2023). `confirmed` says which. The chop usually posts Tuesday afternoon, after the 5am
-  build, so Tuesday's card carries a "Sleeper hasn't posted the chop yet" note. **The
+  build. Tuesday's card used to say "Sleeper hasn't posted the chop yet"; since 12/14/2026 it
+  says "has been chopped" regardless (owner: the chop has always happened by the time anyone
+  reads it), and `confirmed` only matters in the data. **The
   Wednesday waiver workflow re-runs King's Justice facts** (`--week latest --only
   kings_justice`) to confirm it. That re-run also picks up the claims Sleeper filed under the
   week that morning, so a week's Waiver wire panel fills in on Wednesday. It runs after the

@@ -135,6 +135,21 @@ leagues; roast his weeks on the same terms as everyone else's. Per league:
   **epitaph** is the exception: it stays in the house register (punch the decision, handle
   only). Week 7 shipped in the house voice because this rule wasn't written down yet, and was
   rewritten the same day (owner, 10/27/2026).
+  **The team on the chopping block is already chopped** (owner, 12/14/2026). By the time
+  anyone reads the recap, Sleeper has processed the chop, so write it in the past tense as
+  done: "X got chopped", never "is going to be chopped", "in the chop seat", or "Sleeper
+  hasn't stamped the paperwork yet". This applies whatever `death.confirmed` says. The Death
+  Recap panel and its copy text no longer carry a "not posted yet" note either.
+  **The Commish was chopped in week 14, 2026** (owner, 12/14/2026). Matt said before Monday
+  night that `avobttam` was going down; check the facts file, and if he somehow survived,
+  ignore this. The week 14 card is the Commish at his angriest: rigged, robbed, a crime
+  against greatness, every survivor a fraud. **From week 15 on he stays furious and bitter
+  every week**, like the league ended the day he left and nothing that happens in it
+  matters because he isn't in it. He still delivers every KJ beat (who got chopped, the
+  scraper-by, the chop-seat timeline, lock-in credit, the $25), but with contempt for all
+  of it. The own-team lines above (chopped means rigged, the $25 means greatness, surviving
+  "by design") no longer apply, and he can't be the weekly high. The epitaph stays in the
+  house register, including on his own week 14 Death Recap.
 - **2 Mitchs** — bench points, zeros started, injured starters, proj-vs-actual **net of
   `proj_bias`** (Sleeper's projections run hot by a different amount each week; the raw delta
   is not the story). One roast and one real compliment every week, per `LEAGUE.md` §13.

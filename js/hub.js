@@ -411,7 +411,7 @@
     const runnerUp = D.kind === 'runner_up';
     const lead = runnerUp
       ? `${D.handle} finishes 2nd and takes the $150. ${D.champion} is the champion.`
-      : D.confirmed ? `${D.handle} has been chopped.` : `${D.handle} is going to be chopped.`;
+      : `${D.handle} has been chopped.`;  // by the time anyone reads it, they have been (owner, 12/14/2026)
     const how = `${f2(D.points)} points, ${RANK(D.place)} of ${D.teams}` +
       (D.survivor ? `, ${f2(D.margin)} behind ${D.survivor.handle}.` : '.');
     const L = D.lifetime;
@@ -460,7 +460,6 @@
     }).join('');
     const body =
       `<div class="dr-lead">${esc(X.lead)}</div><div class="dr-how">${esc(X.how)}</div>` +
-      (D.confirmed ? '' : `<div class="dr-note">Sleeper hasn't posted the chop yet. Lowest score goes by league rule.</div>`) +
       (ep ? `<blockquote class="dr-epitaph">${md(ep)}</blockquote>` : '') +
       `<h4 class="dr-h">Career in review</h4>` +
       tbl('<th>Season</th><th>Finish</th><th class="num">Out</th><th class="num">Won</th>', career) +
@@ -486,7 +485,6 @@
       `🪓 ${cfg.name.toUpperCase()} · WEEK ${state.week} ${head} 🪓`, '',
       X.lead, X.how,
     ];
-    if (!D.confirmed) out.push('(Sleeper hasn\'t posted the chop yet.)');
     if (ep) out.push('', ep.replace(/\*\*?/g, ''));
     out.push('', '📜 CAREER IN REVIEW', ...D.career.map(careerLine),
       '', `💰 LIFETIME EARNINGS: ${cash(D.lifetime.earned)}`, X.earnSub,
