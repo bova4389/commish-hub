@@ -1,7 +1,7 @@
 {
  "season": 2026,
  "week": 14,
- "generated": "2026-12-15T06:08:05-05:00",
+ "generated": "2026-12-15T23:42:46-05:00",
  "all_final": true,
  "nfl": {
   "games": [
@@ -18,7 +18,7 @@
     "slot": 0,
     "slot_label": "Thu 8:15 PM",
     "fav": "MIN",
-    "fav_prob": 0.701,
+    "fav_prob": 0.669,
     "upset": false
    },
    {
@@ -34,7 +34,7 @@
     "slot": 1,
     "slot_label": "Sun 1:00 PM",
     "fav": "CLE",
-    "fav_prob": 0.521,
+    "fav_prob": 0.611,
     "upset": false
    },
    {
@@ -50,7 +50,7 @@
     "slot": 1,
     "slot_label": "Sun 1:00 PM",
     "fav": "CHI",
-    "fav_prob": 0.904,
+    "fav_prob": 0.912,
     "upset": false
    },
    {
@@ -66,7 +66,7 @@
     "slot": 1,
     "slot_label": "Sun 1:00 PM",
     "fav": "DEN",
-    "fav_prob": 0.606,
+    "fav_prob": 0.595,
     "upset": false
    },
    {
@@ -82,7 +82,7 @@
     "slot": 1,
     "slot_label": "Sun 1:00 PM",
     "fav": "HOU",
-    "fav_prob": 0.549,
+    "fav_prob": 0.595,
     "upset": true
    },
    {
@@ -98,7 +98,7 @@
     "slot": 1,
     "slot_label": "Sun 1:00 PM",
     "fav": "PHI",
-    "fav_prob": 0.627,
+    "fav_prob": 0.578,
     "upset": true
    },
    {
@@ -113,9 +113,9 @@
     "kickoff": "2026-12-13T18:00:00+00:00",
     "slot": 1,
     "slot_label": "Sun 1:00 PM",
-    "fav": "CIN",
-    "fav_prob": 0.511,
-    "upset": false
+    "fav": "KC",
+    "fav_prob": 0.567,
+    "upset": true
    },
    {
     "game_id": "202611405",
@@ -130,7 +130,7 @@
     "slot": 1,
     "slot_label": "Sun 1:00 PM",
     "fav": "CAR",
-    "fav_prob": 0.717,
+    "fav_prob": 0.689,
     "upset": false
    },
    {
@@ -162,7 +162,7 @@
     "slot": 1,
     "slot_label": "Sun 1:00 PM",
     "fav": "DET",
-    "fav_prob": 0.863,
+    "fav_prob": 0.805,
     "upset": false
    },
    {
@@ -178,7 +178,7 @@
     "slot": 2,
     "slot_label": "Sun 4:05 PM",
     "fav": "LV",
-    "fav_prob": 0.613,
+    "fav_prob": 0.601,
     "upset": true
    },
    {
@@ -194,7 +194,7 @@
     "slot": 3,
     "slot_label": "Sun 4:25 PM",
     "fav": "SF",
-    "fav_prob": 0.631,
+    "fav_prob": 0.683,
     "upset": false
    },
    {
@@ -210,7 +210,7 @@
     "slot": 3,
     "slot_label": "Sun 4:25 PM",
     "fav": "SEA",
-    "fav_prob": 0.74,
+    "fav_prob": 0.789,
     "upset": false
    },
    {
@@ -226,7 +226,7 @@
     "slot": 4,
     "slot_label": "Sun 8:20 PM",
     "fav": "BUF",
-    "fav_prob": 0.585,
+    "fav_prob": 0.567,
     "upset": false
    },
    {
@@ -242,7 +242,7 @@
     "slot": 5,
     "slot_label": "Mon 8:15 PM",
     "fav": "JAX",
-    "fav_prob": 0.721,
+    "fav_prob": 0.711,
     "upset": false
    }
   ],
@@ -322,7 +322,7 @@
     "handle": "avobttam",
     "team_name": "The Executioner",
     "points": 123.38,
-    "confirmed": false
+    "confirmed": true
    },
    "high": {
     "handle": "nelsolson",
@@ -536,7 +536,7 @@
      "last_slot_players": [],
      "no_game": [],
      "lock_in": null,
-     "chopped": false
+     "chopped": true
     }
    ],
    "top_starters": [
@@ -746,7 +746,7 @@
    },
    "death": {
     "kind": "death",
-    "confirmed": false,
+    "confirmed": true,
     "handle": "avobttam",
     "name": "avobttam",
     "team_name": "The Executioner",
@@ -845,13 +845,6 @@
       "name": "D'Andre Swift",
       "pos": "RB",
       "team": "CHI",
-      "pts": 0.0,
-      "proj": 0.0
-     },
-     {
-      "name": "George Pickens",
-      "pos": "WR",
-      "team": "DAL",
       "pts": 0.0,
       "proj": 0.0
      }
@@ -1234,8 +1227,8 @@
        "proj_pf": 2006.2,
        "playoff": 100.0,
        "bye": 100.0,
-       "final": 45.9,
-       "title": 29.5,
+       "final": 45.5,
+       "title": 29.6,
        "seed_pct": [
         100.0,
         0.0,
@@ -1255,8 +1248,8 @@
        "proj_pf": 1938.1,
        "playoff": 100.0,
        "bye": 0.0,
-       "final": 41.1,
-       "title": 28.6,
+       "final": 40.2,
+       "title": 27.9,
        "seed_pct": [
         0.0,
         0.0,
@@ -1269,27 +1262,6 @@
        "prev_title": 27.0
       },
       {
-       "name": "Jack Hawkins",
-       "handle": "JellyRoll6884",
-       "record": "7-7",
-       "proj_record": "7.0-7.0",
-       "proj_pf": 1807.7,
-       "playoff": 100.0,
-       "bye": 0.0,
-       "final": 37.6,
-       "title": 12.0,
-       "seed_pct": [
-        0.0,
-        0.0,
-        0.0,
-        0.0,
-        0.0,
-        100.0
-       ],
-       "prev_playoff": 77.0,
-       "prev_title": 8.2
-      },
-      {
        "name": "Mitch Blackwell",
        "handle": "MJBlack",
        "record": "10-4",
@@ -1297,8 +1269,8 @@
        "proj_pf": 1732.3,
        "playoff": 100.0,
        "bye": 100.0,
-       "final": 37.2,
-       "title": 11.7,
+       "final": 42.1,
+       "title": 12.8,
        "seed_pct": [
         0.0,
         100.0,
@@ -1311,25 +1283,25 @@
        "prev_title": 10.9
       },
       {
-       "name": "Jon Carter",
-       "handle": "jonicarter89",
-       "record": "9-5",
-       "proj_record": "9.0-5.0",
-       "proj_pf": 1663.1,
+       "name": "Jack Hawkins",
+       "handle": "JellyRoll6884",
+       "record": "7-7",
+       "proj_record": "7.0-7.0",
+       "proj_pf": 1807.7,
        "playoff": 100.0,
        "bye": 0.0,
-       "final": 25.1,
-       "title": 9.8,
+       "final": 35.9,
+       "title": 11.8,
        "seed_pct": [
         0.0,
         0.0,
-        100.0,
         0.0,
         0.0,
-        0.0
+        0.0,
+        100.0
        ],
-       "prev_playoff": 98.8,
-       "prev_title": 7.5
+       "prev_playoff": 77.0,
+       "prev_title": 8.2
       },
       {
        "name": "Andrew Evans",
@@ -1339,8 +1311,8 @@
        "proj_pf": 1830.3,
        "playoff": 100.0,
        "bye": 0.0,
-       "final": 12.9,
-       "title": 8.5,
+       "final": 14.3,
+       "title": 9.4,
        "seed_pct": [
         0.0,
         0.0,
@@ -1351,6 +1323,27 @@
        ],
        "prev_playoff": 90.8,
        "prev_title": 12.8
+      },
+      {
+       "name": "Jon Carter",
+       "handle": "jonicarter89",
+       "record": "9-5",
+       "proj_record": "9.0-5.0",
+       "proj_pf": 1663.1,
+       "playoff": 100.0,
+       "bye": 0.0,
+       "final": 22.0,
+       "title": 8.4,
+       "seed_pct": [
+        0.0,
+        0.0,
+        100.0,
+        0.0,
+        0.0,
+        0.0
+       ],
+       "prev_playoff": 98.8,
+       "prev_title": 7.5
       },
       {
        "name": "Mitch Pletcher",
@@ -3976,7 +3969,7 @@
      "winner": "MIN",
      "upset": false,
      "fav": "MIN",
-     "fav_prob": 0.701,
+     "fav_prob": 0.669,
      "picks": {
       "MIN": 8
      }
@@ -3987,7 +3980,7 @@
      "winner": "DET",
      "upset": false,
      "fav": "DET",
-     "fav_prob": 0.863,
+     "fav_prob": 0.805,
      "picks": {
       "DET": 17
      }
@@ -3998,7 +3991,7 @@
      "winner": "CHI",
      "upset": false,
      "fav": "CHI",
-     "fav_prob": 0.904,
+     "fav_prob": 0.912,
      "picks": {
       "CHI": 18
      }
@@ -4009,7 +4002,7 @@
      "winner": "DEN",
      "upset": false,
      "fav": "DEN",
-     "fav_prob": 0.606,
+     "fav_prob": 0.595,
      "picks": {
       "DEN": 13
      }
@@ -4020,7 +4013,7 @@
      "winner": "IND",
      "upset": true,
      "fav": "PHI",
-     "fav_prob": 0.627,
+     "fav_prob": 0.578,
      "picks": {
       "PHI": 6,
       "IND": 3
@@ -4032,7 +4025,7 @@
      "winner": "WAS",
      "upset": true,
      "fav": "HOU",
-     "fav_prob": 0.549,
+     "fav_prob": 0.595,
      "picks": {
       "WAS": 1,
       "HOU": 3
@@ -4044,7 +4037,7 @@
      "winner": "CLE",
      "upset": false,
      "fav": "CLE",
-     "fav_prob": 0.521,
+     "fav_prob": 0.611,
      "picks": {
       "CLE": 12
      }
@@ -4055,7 +4048,7 @@
      "winner": "CAR",
      "upset": false,
      "fav": "CAR",
-     "fav_prob": 0.717,
+     "fav_prob": 0.689,
      "picks": {
       "CAR": 11
      }
@@ -4064,9 +4057,9 @@
      "game_id": "202611407",
      "game": "KC @ CIN",
      "winner": "CIN",
-     "upset": false,
-     "fav": "CIN",
-     "fav_prob": 0.511,
+     "upset": true,
+     "fav": "KC",
+     "fav_prob": 0.567,
      "picks": {
       "CIN": 2,
       "KC": 1
@@ -4090,7 +4083,7 @@
      "winner": "LAC",
      "upset": true,
      "fav": "LV",
-     "fav_prob": 0.613,
+     "fav_prob": 0.601,
      "picks": {
       "LV": 4
      }
@@ -4101,7 +4094,7 @@
      "winner": "SEA",
      "upset": false,
      "fav": "SEA",
-     "fav_prob": 0.74,
+     "fav_prob": 0.789,
      "picks": {
       "SEA": 17
      }
@@ -4112,7 +4105,7 @@
      "winner": "SF",
      "upset": false,
      "fav": "SF",
-     "fav_prob": 0.631,
+     "fav_prob": 0.683,
      "picks": {
       "SF": 10
      }
@@ -4123,7 +4116,7 @@
      "winner": "BUF",
      "upset": false,
      "fav": "BUF",
-     "fav_prob": 0.585,
+     "fav_prob": 0.567,
      "picks": {
       "BUF": 5,
       "GB": 1
@@ -4135,7 +4128,7 @@
      "winner": "JAX",
      "upset": false,
      "fav": "JAX",
-     "fav_prob": 0.721,
+     "fav_prob": 0.711,
      "picks": {
       "JAX": 10
      }
@@ -4153,7 +4146,7 @@
        "opp": "NE",
        "game": "MIN @ NE",
        "outcome": "win",
-       "prob": 0.701,
+       "prob": 0.669,
        "hidden": false,
        "score": "MIN 10-9 NE",
        "slot_label": "Thu 8:15 PM"
@@ -4164,7 +4157,7 @@
        "opp": "NO",
        "game": "NO @ CAR",
        "outcome": "win",
-       "prob": 0.717,
+       "prob": 0.689,
        "hidden": false,
        "score": "NO 35-52 CAR",
        "slot_label": "Sun 1:00 PM"
@@ -4175,7 +4168,7 @@
        "opp": "MIA",
        "game": "CHI @ MIA",
        "outcome": "win",
-       "prob": 0.904,
+       "prob": 0.912,
        "hidden": false,
        "score": "CHI 29-23 MIA",
        "slot_label": "Sun 1:00 PM"
@@ -4186,7 +4179,7 @@
        "opp": "ATL",
        "game": "ATL @ CLE",
        "outcome": "win",
-       "prob": 0.521,
+       "prob": 0.611,
        "hidden": false,
        "score": "ATL 13-27 CLE",
        "slot_label": "Sun 1:00 PM"
@@ -4197,7 +4190,7 @@
        "opp": "NYJ",
        "game": "DEN @ NYJ",
        "outcome": "win",
-       "prob": 0.606,
+       "prob": 0.595,
        "hidden": false,
        "score": "DEN 24-22 NYJ",
        "slot_label": "Sun 1:00 PM"
@@ -4208,7 +4201,7 @@
        "opp": "TEN",
        "game": "TEN @ DET",
        "outcome": "win",
-       "prob": 0.863,
+       "prob": 0.805,
        "hidden": false,
        "score": "TEN 24-31 DET",
        "slot_label": "Sun 1:00 PM"
@@ -4219,7 +4212,7 @@
        "opp": "NYG",
        "game": "NYG @ SEA",
        "outcome": "win",
-       "prob": 0.74,
+       "prob": 0.789,
        "hidden": false,
        "score": "NYG 10-38 SEA",
        "slot_label": "Sun 4:25 PM"
@@ -4230,7 +4223,7 @@
        "opp": "LAR",
        "game": "LAR @ SF",
        "outcome": "win",
-       "prob": 0.631,
+       "prob": 0.683,
        "hidden": false,
        "score": "LAR 12-27 SF",
        "slot_label": "Sun 4:25 PM"
@@ -4269,7 +4262,7 @@
        "opp": "NO",
        "game": "NO @ CAR",
        "outcome": "win",
-       "prob": 0.717,
+       "prob": 0.689,
        "hidden": false,
        "score": "NO 35-52 CAR",
        "slot_label": "Sun 1:00 PM"
@@ -4280,7 +4273,7 @@
        "opp": "MIA",
        "game": "CHI @ MIA",
        "outcome": "win",
-       "prob": 0.904,
+       "prob": 0.912,
        "hidden": false,
        "score": "CHI 29-23 MIA",
        "slot_label": "Sun 1:00 PM"
@@ -4291,7 +4284,7 @@
        "opp": "KC",
        "game": "KC @ CIN",
        "outcome": "win",
-       "prob": 0.511,
+       "prob": 0.433,
        "hidden": false,
        "score": "KC 20-30 CIN",
        "slot_label": "Sun 1:00 PM"
@@ -4302,7 +4295,7 @@
        "opp": "ATL",
        "game": "ATL @ CLE",
        "outcome": "win",
-       "prob": 0.521,
+       "prob": 0.611,
        "hidden": false,
        "score": "ATL 13-27 CLE",
        "slot_label": "Sun 1:00 PM"
@@ -4313,7 +4306,7 @@
        "opp": "NYJ",
        "game": "DEN @ NYJ",
        "outcome": "win",
-       "prob": 0.606,
+       "prob": 0.595,
        "hidden": false,
        "score": "DEN 24-22 NYJ",
        "slot_label": "Sun 1:00 PM"
@@ -4324,7 +4317,7 @@
        "opp": "TEN",
        "game": "TEN @ DET",
        "outcome": "win",
-       "prob": 0.863,
+       "prob": 0.805,
        "hidden": false,
        "score": "TEN 24-31 DET",
        "slot_label": "Sun 1:00 PM"
@@ -4335,7 +4328,7 @@
        "opp": "PHI",
        "game": "IND @ PHI",
        "outcome": "win",
-       "prob": 0.373,
+       "prob": 0.422,
        "hidden": false,
        "score": "IND 27-0 PHI",
        "slot_label": "Sun 1:00 PM"
@@ -4374,6 +4367,7 @@
       "TB"
      ],
      "upset_wins": [
+      "CIN",
       "IND",
       "TB"
      ],
@@ -4390,7 +4384,7 @@
        "opp": "NO",
        "game": "NO @ CAR",
        "outcome": "win",
-       "prob": 0.717,
+       "prob": 0.689,
        "hidden": false,
        "score": "NO 35-52 CAR",
        "slot_label": "Sun 1:00 PM"
@@ -4401,7 +4395,7 @@
        "opp": "MIA",
        "game": "CHI @ MIA",
        "outcome": "win",
-       "prob": 0.904,
+       "prob": 0.912,
        "hidden": false,
        "score": "CHI 29-23 MIA",
        "slot_label": "Sun 1:00 PM"
@@ -4412,7 +4406,7 @@
        "opp": "ATL",
        "game": "ATL @ CLE",
        "outcome": "win",
-       "prob": 0.521,
+       "prob": 0.611,
        "hidden": false,
        "score": "ATL 13-27 CLE",
        "slot_label": "Sun 1:00 PM"
@@ -4423,7 +4417,7 @@
        "opp": "NYJ",
        "game": "DEN @ NYJ",
        "outcome": "win",
-       "prob": 0.606,
+       "prob": 0.595,
        "hidden": false,
        "score": "DEN 24-22 NYJ",
        "slot_label": "Sun 1:00 PM"
@@ -4434,7 +4428,7 @@
        "opp": "TEN",
        "game": "TEN @ DET",
        "outcome": "win",
-       "prob": 0.863,
+       "prob": 0.805,
        "hidden": false,
        "score": "TEN 24-31 DET",
        "slot_label": "Sun 1:00 PM"
@@ -4445,7 +4439,7 @@
        "opp": "NYG",
        "game": "NYG @ SEA",
        "outcome": "win",
-       "prob": 0.74,
+       "prob": 0.789,
        "hidden": false,
        "score": "NYG 10-38 SEA",
        "slot_label": "Sun 4:25 PM"
@@ -4456,7 +4450,7 @@
        "opp": "LAR",
        "game": "LAR @ SF",
        "outcome": "win",
-       "prob": 0.631,
+       "prob": 0.683,
        "hidden": false,
        "score": "LAR 12-27 SF",
        "slot_label": "Sun 4:25 PM"
@@ -4467,7 +4461,7 @@
        "opp": "PIT",
        "game": "PIT @ JAX",
        "outcome": "win",
-       "prob": 0.721,
+       "prob": 0.711,
        "hidden": false,
        "score": "PIT 9-27 JAX",
        "slot_label": "Mon 8:15 PM"
@@ -4506,7 +4500,7 @@
        "opp": "NE",
        "game": "MIN @ NE",
        "outcome": "win",
-       "prob": 0.701,
+       "prob": 0.669,
        "hidden": false,
        "score": "MIN 10-9 NE",
        "slot_label": "Thu 8:15 PM"
@@ -4517,7 +4511,7 @@
        "opp": "NO",
        "game": "NO @ CAR",
        "outcome": "win",
-       "prob": 0.717,
+       "prob": 0.689,
        "hidden": false,
        "score": "NO 35-52 CAR",
        "slot_label": "Sun 1:00 PM"
@@ -4528,7 +4522,7 @@
        "opp": "MIA",
        "game": "CHI @ MIA",
        "outcome": "win",
-       "prob": 0.904,
+       "prob": 0.912,
        "hidden": false,
        "score": "CHI 29-23 MIA",
        "slot_label": "Sun 1:00 PM"
@@ -4539,7 +4533,7 @@
        "opp": "ATL",
        "game": "ATL @ CLE",
        "outcome": "win",
-       "prob": 0.521,
+       "prob": 0.611,
        "hidden": false,
        "score": "ATL 13-27 CLE",
        "slot_label": "Sun 1:00 PM"
@@ -4550,7 +4544,7 @@
        "opp": "TEN",
        "game": "TEN @ DET",
        "outcome": "win",
-       "prob": 0.863,
+       "prob": 0.805,
        "hidden": false,
        "score": "TEN 24-31 DET",
        "slot_label": "Sun 1:00 PM"
@@ -4561,7 +4555,7 @@
        "opp": "NYG",
        "game": "NYG @ SEA",
        "outcome": "win",
-       "prob": 0.74,
+       "prob": 0.789,
        "hidden": false,
        "score": "NYG 10-38 SEA",
        "slot_label": "Sun 4:25 PM"
@@ -4572,7 +4566,7 @@
        "opp": "LAR",
        "game": "LAR @ SF",
        "outcome": "win",
-       "prob": 0.631,
+       "prob": 0.683,
        "hidden": false,
        "score": "LAR 12-27 SF",
        "slot_label": "Sun 4:25 PM"
@@ -4583,7 +4577,7 @@
        "opp": "PIT",
        "game": "PIT @ JAX",
        "outcome": "win",
-       "prob": 0.721,
+       "prob": 0.711,
        "hidden": false,
        "score": "PIT 9-27 JAX",
        "slot_label": "Mon 8:15 PM"
@@ -4622,7 +4616,7 @@
        "opp": "NO",
        "game": "NO @ CAR",
        "outcome": "win",
-       "prob": 0.717,
+       "prob": 0.689,
        "hidden": false,
        "score": "NO 35-52 CAR",
        "slot_label": "Sun 1:00 PM"
@@ -4633,7 +4627,7 @@
        "opp": "MIA",
        "game": "CHI @ MIA",
        "outcome": "win",
-       "prob": 0.904,
+       "prob": 0.912,
        "hidden": false,
        "score": "CHI 29-23 MIA",
        "slot_label": "Sun 1:00 PM"
@@ -4644,7 +4638,7 @@
        "opp": "ATL",
        "game": "ATL @ CLE",
        "outcome": "win",
-       "prob": 0.521,
+       "prob": 0.611,
        "hidden": false,
        "score": "ATL 13-27 CLE",
        "slot_label": "Sun 1:00 PM"
@@ -4655,7 +4649,7 @@
        "opp": "TEN",
        "game": "TEN @ DET",
        "outcome": "win",
-       "prob": 0.863,
+       "prob": 0.805,
        "hidden": false,
        "score": "TEN 24-31 DET",
        "slot_label": "Sun 1:00 PM"
@@ -4666,7 +4660,7 @@
        "opp": "NYG",
        "game": "NYG @ SEA",
        "outcome": "win",
-       "prob": 0.74,
+       "prob": 0.789,
        "hidden": false,
        "score": "NYG 10-38 SEA",
        "slot_label": "Sun 4:25 PM"
@@ -4677,7 +4671,7 @@
        "opp": "LAR",
        "game": "LAR @ SF",
        "outcome": "win",
-       "prob": 0.631,
+       "prob": 0.683,
        "hidden": false,
        "score": "LAR 12-27 SF",
        "slot_label": "Sun 4:25 PM"
@@ -4688,7 +4682,7 @@
        "opp": "GB",
        "game": "BUF @ GB",
        "outcome": "win",
-       "prob": 0.585,
+       "prob": 0.567,
        "hidden": false,
        "score": "BUF 40-37 GB",
        "slot_label": "Sun 8:20 PM"
@@ -4699,7 +4693,7 @@
        "opp": "PIT",
        "game": "PIT @ JAX",
        "outcome": "win",
-       "prob": 0.721,
+       "prob": 0.711,
        "hidden": false,
        "score": "PIT 9-27 JAX",
        "slot_label": "Mon 8:15 PM"
@@ -4738,7 +4732,7 @@
        "opp": "NE",
        "game": "MIN @ NE",
        "outcome": "win",
-       "prob": 0.701,
+       "prob": 0.669,
        "hidden": false,
        "score": "MIN 10-9 NE",
        "slot_label": "Thu 8:15 PM"
@@ -4749,7 +4743,7 @@
        "opp": "NO",
        "game": "NO @ CAR",
        "outcome": "win",
-       "prob": 0.717,
+       "prob": 0.689,
        "hidden": false,
        "score": "NO 35-52 CAR",
        "slot_label": "Sun 1:00 PM"
@@ -4760,7 +4754,7 @@
        "opp": "MIA",
        "game": "CHI @ MIA",
        "outcome": "win",
-       "prob": 0.904,
+       "prob": 0.912,
        "hidden": false,
        "score": "CHI 29-23 MIA",
        "slot_label": "Sun 1:00 PM"
@@ -4771,7 +4765,7 @@
        "opp": "NYJ",
        "game": "DEN @ NYJ",
        "outcome": "win",
-       "prob": 0.606,
+       "prob": 0.595,
        "hidden": false,
        "score": "DEN 24-22 NYJ",
        "slot_label": "Sun 1:00 PM"
@@ -4782,7 +4776,7 @@
        "opp": "TEN",
        "game": "TEN @ DET",
        "outcome": "win",
-       "prob": 0.863,
+       "prob": 0.805,
        "hidden": false,
        "score": "TEN 24-31 DET",
        "slot_label": "Sun 1:00 PM"
@@ -4793,7 +4787,7 @@
        "opp": "NYG",
        "game": "NYG @ SEA",
        "outcome": "win",
-       "prob": 0.74,
+       "prob": 0.789,
        "hidden": false,
        "score": "NYG 10-38 SEA",
        "slot_label": "Sun 4:25 PM"
@@ -4804,7 +4798,7 @@
        "opp": "GB",
        "game": "BUF @ GB",
        "outcome": "win",
-       "prob": 0.585,
+       "prob": 0.567,
        "hidden": false,
        "score": "BUF 40-37 GB",
        "slot_label": "Sun 8:20 PM"
@@ -4815,7 +4809,7 @@
        "opp": "PIT",
        "game": "PIT @ JAX",
        "outcome": "win",
-       "prob": 0.721,
+       "prob": 0.711,
        "hidden": false,
        "score": "PIT 9-27 JAX",
        "slot_label": "Mon 8:15 PM"
@@ -4854,7 +4848,7 @@
        "opp": "NE",
        "game": "MIN @ NE",
        "outcome": "win",
-       "prob": 0.701,
+       "prob": 0.669,
        "hidden": false,
        "score": "MIN 10-9 NE",
        "slot_label": "Thu 8:15 PM"
@@ -4865,7 +4859,7 @@
        "opp": "MIA",
        "game": "CHI @ MIA",
        "outcome": "win",
-       "prob": 0.904,
+       "prob": 0.912,
        "hidden": false,
        "score": "CHI 29-23 MIA",
        "slot_label": "Sun 1:00 PM"
@@ -4876,7 +4870,7 @@
        "opp": "ATL",
        "game": "ATL @ CLE",
        "outcome": "win",
-       "prob": 0.521,
+       "prob": 0.611,
        "hidden": false,
        "score": "ATL 13-27 CLE",
        "slot_label": "Sun 1:00 PM"
@@ -4887,7 +4881,7 @@
        "opp": "NYJ",
        "game": "DEN @ NYJ",
        "outcome": "win",
-       "prob": 0.606,
+       "prob": 0.595,
        "hidden": false,
        "score": "DEN 24-22 NYJ",
        "slot_label": "Sun 1:00 PM"
@@ -4898,7 +4892,7 @@
        "opp": "TEN",
        "game": "TEN @ DET",
        "outcome": "win",
-       "prob": 0.863,
+       "prob": 0.805,
        "hidden": false,
        "score": "TEN 24-31 DET",
        "slot_label": "Sun 1:00 PM"
@@ -4909,7 +4903,7 @@
        "opp": "NYG",
        "game": "NYG @ SEA",
        "outcome": "win",
-       "prob": 0.74,
+       "prob": 0.789,
        "hidden": false,
        "score": "NYG 10-38 SEA",
        "slot_label": "Sun 4:25 PM"
@@ -4920,7 +4914,7 @@
        "opp": "LAR",
        "game": "LAR @ SF",
        "outcome": "win",
-       "prob": 0.631,
+       "prob": 0.683,
        "hidden": false,
        "score": "LAR 12-27 SF",
        "slot_label": "Sun 4:25 PM"
@@ -4931,7 +4925,7 @@
        "opp": "PIT",
        "game": "PIT @ JAX",
        "outcome": "win",
-       "prob": 0.721,
+       "prob": 0.711,
        "hidden": false,
        "score": "PIT 9-27 JAX",
        "slot_label": "Mon 8:15 PM"
@@ -4964,7 +4958,7 @@
        "opp": "MIA",
        "game": "CHI @ MIA",
        "outcome": "win",
-       "prob": 0.904,
+       "prob": 0.912,
        "hidden": false,
        "score": "CHI 29-23 MIA",
        "slot_label": "Sun 1:00 PM"
@@ -4975,7 +4969,7 @@
        "opp": "NYJ",
        "game": "DEN @ NYJ",
        "outcome": "win",
-       "prob": 0.606,
+       "prob": 0.595,
        "hidden": false,
        "score": "DEN 24-22 NYJ",
        "slot_label": "Sun 1:00 PM"
@@ -4986,7 +4980,7 @@
        "opp": "TEN",
        "game": "TEN @ DET",
        "outcome": "win",
-       "prob": 0.863,
+       "prob": 0.805,
        "hidden": false,
        "score": "TEN 24-31 DET",
        "slot_label": "Sun 1:00 PM"
@@ -4997,7 +4991,7 @@
        "opp": "WAS",
        "game": "HOU @ WAS",
        "outcome": "loss",
-       "prob": 0.549,
+       "prob": 0.595,
        "hidden": false,
        "score": "HOU 19-22 WAS",
        "slot_label": "Sun 1:00 PM"
@@ -5008,7 +5002,7 @@
        "opp": "NYG",
        "game": "NYG @ SEA",
        "outcome": "win",
-       "prob": 0.74,
+       "prob": 0.789,
        "hidden": false,
        "score": "NYG 10-38 SEA",
        "slot_label": "Sun 4:25 PM"
@@ -5019,7 +5013,7 @@
        "opp": "LAR",
        "game": "LAR @ SF",
        "outcome": "win",
-       "prob": 0.631,
+       "prob": 0.683,
        "hidden": false,
        "score": "LAR 12-27 SF",
        "slot_label": "Sun 4:25 PM"
@@ -5030,7 +5024,7 @@
        "opp": "GB",
        "game": "BUF @ GB",
        "outcome": "win",
-       "prob": 0.585,
+       "prob": 0.567,
        "hidden": false,
        "score": "BUF 40-37 GB",
        "slot_label": "Sun 8:20 PM"
@@ -5041,7 +5035,7 @@
        "opp": "PIT",
        "game": "PIT @ JAX",
        "outcome": "win",
-       "prob": 0.721,
+       "prob": 0.711,
        "hidden": false,
        "score": "PIT 9-27 JAX",
        "slot_label": "Mon 8:15 PM"
@@ -5074,7 +5068,7 @@
        "opp": "MIA",
        "game": "CHI @ MIA",
        "outcome": "win",
-       "prob": 0.904,
+       "prob": 0.912,
        "hidden": false,
        "score": "CHI 29-23 MIA",
        "slot_label": "Sun 1:00 PM"
@@ -5085,7 +5079,7 @@
        "opp": "ATL",
        "game": "ATL @ CLE",
        "outcome": "win",
-       "prob": 0.521,
+       "prob": 0.611,
        "hidden": false,
        "score": "ATL 13-27 CLE",
        "slot_label": "Sun 1:00 PM"
@@ -5096,7 +5090,7 @@
        "opp": "NYJ",
        "game": "DEN @ NYJ",
        "outcome": "win",
-       "prob": 0.606,
+       "prob": 0.595,
        "hidden": false,
        "score": "DEN 24-22 NYJ",
        "slot_label": "Sun 1:00 PM"
@@ -5107,7 +5101,7 @@
        "opp": "TEN",
        "game": "TEN @ DET",
        "outcome": "win",
-       "prob": 0.863,
+       "prob": 0.805,
        "hidden": false,
        "score": "TEN 24-31 DET",
        "slot_label": "Sun 1:00 PM"
@@ -5118,7 +5112,7 @@
        "opp": "CIN",
        "game": "KC @ CIN",
        "outcome": "loss",
-       "prob": 0.489,
+       "prob": 0.567,
        "hidden": false,
        "score": "KC 20-30 CIN",
        "slot_label": "Sun 1:00 PM"
@@ -5129,7 +5123,7 @@
        "opp": "NYG",
        "game": "NYG @ SEA",
        "outcome": "win",
-       "prob": 0.74,
+       "prob": 0.789,
        "hidden": false,
        "score": "NYG 10-38 SEA",
        "slot_label": "Sun 4:25 PM"
@@ -5140,7 +5134,7 @@
        "opp": "LAR",
        "game": "LAR @ SF",
        "outcome": "win",
-       "prob": 0.631,
+       "prob": 0.683,
        "hidden": false,
        "score": "LAR 12-27 SF",
        "slot_label": "Sun 4:25 PM"
@@ -5151,7 +5145,7 @@
        "opp": "GB",
        "game": "BUF @ GB",
        "outcome": "win",
-       "prob": 0.585,
+       "prob": 0.567,
        "hidden": false,
        "score": "BUF 40-37 GB",
        "slot_label": "Sun 8:20 PM"
@@ -5190,7 +5184,7 @@
        "opp": "MIA",
        "game": "CHI @ MIA",
        "outcome": "win",
-       "prob": 0.904,
+       "prob": 0.912,
        "hidden": false,
        "score": "CHI 29-23 MIA",
        "slot_label": "Sun 1:00 PM"
@@ -5201,7 +5195,7 @@
        "opp": "ATL",
        "game": "ATL @ CLE",
        "outcome": "win",
-       "prob": 0.521,
+       "prob": 0.611,
        "hidden": false,
        "score": "ATL 13-27 CLE",
        "slot_label": "Sun 1:00 PM"
@@ -5212,7 +5206,7 @@
        "opp": "NYJ",
        "game": "DEN @ NYJ",
        "outcome": "win",
-       "prob": 0.606,
+       "prob": 0.595,
        "hidden": false,
        "score": "DEN 24-22 NYJ",
        "slot_label": "Sun 1:00 PM"
@@ -5223,7 +5217,7 @@
        "opp": "TEN",
        "game": "TEN @ DET",
        "outcome": "win",
-       "prob": 0.863,
+       "prob": 0.805,
        "hidden": false,
        "score": "TEN 24-31 DET",
        "slot_label": "Sun 1:00 PM"
@@ -5234,7 +5228,7 @@
        "opp": "IND",
        "game": "IND @ PHI",
        "outcome": "loss",
-       "prob": 0.627,
+       "prob": 0.578,
        "hidden": false,
        "score": "IND 27-0 PHI",
        "slot_label": "Sun 1:00 PM"
@@ -5245,7 +5239,7 @@
        "opp": "NYG",
        "game": "NYG @ SEA",
        "outcome": "win",
-       "prob": 0.74,
+       "prob": 0.789,
        "hidden": false,
        "score": "NYG 10-38 SEA",
        "slot_label": "Sun 4:25 PM"
@@ -5256,7 +5250,7 @@
        "opp": "GB",
        "game": "BUF @ GB",
        "outcome": "win",
-       "prob": 0.585,
+       "prob": 0.567,
        "hidden": false,
        "score": "BUF 40-37 GB",
        "slot_label": "Sun 8:20 PM"
@@ -5267,7 +5261,7 @@
        "opp": "PIT",
        "game": "PIT @ JAX",
        "outcome": "win",
-       "prob": 0.721,
+       "prob": 0.711,
        "hidden": false,
        "score": "PIT 9-27 JAX",
        "slot_label": "Mon 8:15 PM"
@@ -5306,7 +5300,7 @@
        "opp": "NE",
        "game": "MIN @ NE",
        "outcome": "win",
-       "prob": 0.701,
+       "prob": 0.669,
        "hidden": false,
        "score": "MIN 10-9 NE",
        "slot_label": "Thu 8:15 PM"
@@ -5317,7 +5311,7 @@
        "opp": "MIA",
        "game": "CHI @ MIA",
        "outcome": "win",
-       "prob": 0.904,
+       "prob": 0.912,
        "hidden": false,
        "score": "CHI 29-23 MIA",
        "slot_label": "Sun 1:00 PM"
@@ -5328,7 +5322,7 @@
        "opp": "NYJ",
        "game": "DEN @ NYJ",
        "outcome": "win",
-       "prob": 0.606,
+       "prob": 0.595,
        "hidden": false,
        "score": "DEN 24-22 NYJ",
        "slot_label": "Sun 1:00 PM"
@@ -5339,7 +5333,7 @@
        "opp": "TEN",
        "game": "TEN @ DET",
        "outcome": "win",
-       "prob": 0.863,
+       "prob": 0.805,
        "hidden": false,
        "score": "TEN 24-31 DET",
        "slot_label": "Sun 1:00 PM"
@@ -5350,7 +5344,7 @@
        "opp": "IND",
        "game": "IND @ PHI",
        "outcome": "loss",
-       "prob": 0.627,
+       "prob": 0.578,
        "hidden": false,
        "score": "IND 27-0 PHI",
        "slot_label": "Sun 1:00 PM"
@@ -5361,7 +5355,7 @@
        "opp": "NYG",
        "game": "NYG @ SEA",
        "outcome": "win",
-       "prob": 0.74,
+       "prob": 0.789,
        "hidden": false,
        "score": "NYG 10-38 SEA",
        "slot_label": "Sun 4:25 PM"
@@ -5372,7 +5366,7 @@
        "opp": "LAR",
        "game": "LAR @ SF",
        "outcome": "win",
-       "prob": 0.631,
+       "prob": 0.683,
        "hidden": false,
        "score": "LAR 12-27 SF",
        "slot_label": "Sun 4:25 PM"
@@ -5383,7 +5377,7 @@
        "opp": "PIT",
        "game": "PIT @ JAX",
        "outcome": "win",
-       "prob": 0.721,
+       "prob": 0.711,
        "hidden": false,
        "score": "PIT 9-27 JAX",
        "slot_label": "Mon 8:15 PM"
@@ -5422,7 +5416,7 @@
        "opp": "NO",
        "game": "NO @ CAR",
        "outcome": "win",
-       "prob": 0.717,
+       "prob": 0.689,
        "hidden": false,
        "score": "NO 35-52 CAR",
        "slot_label": "Sun 1:00 PM"
@@ -5433,7 +5427,7 @@
        "opp": "MIA",
        "game": "CHI @ MIA",
        "outcome": "win",
-       "prob": 0.904,
+       "prob": 0.912,
        "hidden": false,
        "score": "CHI 29-23 MIA",
        "slot_label": "Sun 1:00 PM"
@@ -5444,7 +5438,7 @@
        "opp": "ATL",
        "game": "ATL @ CLE",
        "outcome": "win",
-       "prob": 0.521,
+       "prob": 0.611,
        "hidden": false,
        "score": "ATL 13-27 CLE",
        "slot_label": "Sun 1:00 PM"
@@ -5455,7 +5449,7 @@
        "opp": "TEN",
        "game": "TEN @ DET",
        "outcome": "win",
-       "prob": 0.863,
+       "prob": 0.805,
        "hidden": false,
        "score": "TEN 24-31 DET",
        "slot_label": "Sun 1:00 PM"
@@ -5466,7 +5460,7 @@
        "opp": "PHI",
        "game": "IND @ PHI",
        "outcome": "win",
-       "prob": 0.373,
+       "prob": 0.422,
        "hidden": false,
        "score": "IND 27-0 PHI",
        "slot_label": "Sun 1:00 PM"
@@ -5477,7 +5471,7 @@
        "opp": "LAC",
        "game": "LAC @ LV",
        "outcome": "loss",
-       "prob": 0.613,
+       "prob": 0.601,
        "hidden": false,
        "score": "LAC 41-18 LV",
        "slot_label": "Sun 4:05 PM"
@@ -5488,7 +5482,7 @@
        "opp": "NYG",
        "game": "NYG @ SEA",
        "outcome": "win",
-       "prob": 0.74,
+       "prob": 0.789,
        "hidden": false,
        "score": "NYG 10-38 SEA",
        "slot_label": "Sun 4:25 PM"
@@ -5499,7 +5493,7 @@
        "opp": "LAR",
        "game": "LAR @ SF",
        "outcome": "win",
-       "prob": 0.631,
+       "prob": 0.683,
        "hidden": false,
        "score": "LAR 12-27 SF",
        "slot_label": "Sun 4:25 PM"
@@ -5534,7 +5528,7 @@
        "opp": "NE",
        "game": "MIN @ NE",
        "outcome": "win",
-       "prob": 0.701,
+       "prob": 0.669,
        "hidden": false,
        "score": "MIN 10-9 NE",
        "slot_label": "Thu 8:15 PM"
@@ -5545,7 +5539,7 @@
        "opp": "NO",
        "game": "NO @ CAR",
        "outcome": "win",
-       "prob": 0.717,
+       "prob": 0.689,
        "hidden": false,
        "score": "NO 35-52 CAR",
        "slot_label": "Sun 1:00 PM"
@@ -5556,7 +5550,7 @@
        "opp": "MIA",
        "game": "CHI @ MIA",
        "outcome": "win",
-       "prob": 0.904,
+       "prob": 0.912,
        "hidden": false,
        "score": "CHI 29-23 MIA",
        "slot_label": "Sun 1:00 PM"
@@ -5567,7 +5561,7 @@
        "opp": "ATL",
        "game": "ATL @ CLE",
        "outcome": "win",
-       "prob": 0.521,
+       "prob": 0.611,
        "hidden": false,
        "score": "ATL 13-27 CLE",
        "slot_label": "Sun 1:00 PM"
@@ -5578,7 +5572,7 @@
        "opp": "NYJ",
        "game": "DEN @ NYJ",
        "outcome": "win",
-       "prob": 0.606,
+       "prob": 0.595,
        "hidden": false,
        "score": "DEN 24-22 NYJ",
        "slot_label": "Sun 1:00 PM"
@@ -5589,7 +5583,7 @@
        "opp": "TEN",
        "game": "TEN @ DET",
        "outcome": "win",
-       "prob": 0.863,
+       "prob": 0.805,
        "hidden": false,
        "score": "TEN 24-31 DET",
        "slot_label": "Sun 1:00 PM"
@@ -5600,7 +5594,7 @@
        "opp": "IND",
        "game": "IND @ PHI",
        "outcome": "loss",
-       "prob": 0.627,
+       "prob": 0.578,
        "hidden": false,
        "score": "IND 27-0 PHI",
        "slot_label": "Sun 1:00 PM"
@@ -5611,7 +5605,7 @@
        "opp": "NYG",
        "game": "NYG @ SEA",
        "outcome": "win",
-       "prob": 0.74,
+       "prob": 0.789,
        "hidden": false,
        "score": "NYG 10-38 SEA",
        "slot_label": "Sun 4:25 PM"
@@ -5650,7 +5644,7 @@
        "opp": "MIA",
        "game": "CHI @ MIA",
        "outcome": "win",
-       "prob": 0.904,
+       "prob": 0.912,
        "hidden": false,
        "score": "CHI 29-23 MIA",
        "slot_label": "Sun 1:00 PM"
@@ -5661,7 +5655,7 @@
        "opp": "NYJ",
        "game": "DEN @ NYJ",
        "outcome": "win",
-       "prob": 0.606,
+       "prob": 0.595,
        "hidden": false,
        "score": "DEN 24-22 NYJ",
        "slot_label": "Sun 1:00 PM"
@@ -5672,7 +5666,7 @@
        "opp": "TEN",
        "game": "TEN @ DET",
        "outcome": "win",
-       "prob": 0.863,
+       "prob": 0.805,
        "hidden": false,
        "score": "TEN 24-31 DET",
        "slot_label": "Sun 1:00 PM"
@@ -5683,7 +5677,7 @@
        "opp": "IND",
        "game": "IND @ PHI",
        "outcome": "loss",
-       "prob": 0.627,
+       "prob": 0.578,
        "hidden": false,
        "score": "IND 27-0 PHI",
        "slot_label": "Sun 1:00 PM"
@@ -5694,7 +5688,7 @@
        "opp": "HOU",
        "game": "HOU @ WAS",
        "outcome": "win",
-       "prob": 0.451,
+       "prob": 0.405,
        "hidden": false,
        "score": "HOU 19-22 WAS",
        "slot_label": "Sun 1:00 PM"
@@ -5705,7 +5699,7 @@
        "opp": "LAC",
        "game": "LAC @ LV",
        "outcome": "loss",
-       "prob": 0.613,
+       "prob": 0.601,
        "hidden": false,
        "score": "LAC 41-18 LV",
        "slot_label": "Sun 4:05 PM"
@@ -5716,7 +5710,7 @@
        "opp": "NYG",
        "game": "NYG @ SEA",
        "outcome": "win",
-       "prob": 0.74,
+       "prob": 0.789,
        "hidden": false,
        "score": "NYG 10-38 SEA",
        "slot_label": "Sun 4:25 PM"
@@ -5727,7 +5721,7 @@
        "opp": "PIT",
        "game": "PIT @ JAX",
        "outcome": "win",
-       "prob": 0.721,
+       "prob": 0.711,
        "hidden": false,
        "score": "PIT 9-27 JAX",
        "slot_label": "Mon 8:15 PM"
@@ -5770,7 +5764,7 @@
        "opp": "NE",
        "game": "MIN @ NE",
        "outcome": "win",
-       "prob": 0.701,
+       "prob": 0.669,
        "hidden": false,
        "score": "MIN 10-9 NE",
        "slot_label": "Thu 8:15 PM"
@@ -5781,7 +5775,7 @@
        "opp": "MIA",
        "game": "CHI @ MIA",
        "outcome": "win",
-       "prob": 0.904,
+       "prob": 0.912,
        "hidden": false,
        "score": "CHI 29-23 MIA",
        "slot_label": "Sun 1:00 PM"
@@ -5792,7 +5786,7 @@
        "opp": "KC",
        "game": "KC @ CIN",
        "outcome": "win",
-       "prob": 0.511,
+       "prob": 0.433,
        "hidden": false,
        "score": "KC 20-30 CIN",
        "slot_label": "Sun 1:00 PM"
@@ -5803,7 +5797,7 @@
        "opp": "NYJ",
        "game": "DEN @ NYJ",
        "outcome": "win",
-       "prob": 0.606,
+       "prob": 0.595,
        "hidden": false,
        "score": "DEN 24-22 NYJ",
        "slot_label": "Sun 1:00 PM"
@@ -5814,7 +5808,7 @@
        "opp": "WAS",
        "game": "HOU @ WAS",
        "outcome": "loss",
-       "prob": 0.549,
+       "prob": 0.595,
        "hidden": false,
        "score": "HOU 19-22 WAS",
        "slot_label": "Sun 1:00 PM"
@@ -5825,7 +5819,7 @@
        "opp": "PHI",
        "game": "IND @ PHI",
        "outcome": "win",
-       "prob": 0.373,
+       "prob": 0.422,
        "hidden": false,
        "score": "IND 27-0 PHI",
        "slot_label": "Sun 1:00 PM"
@@ -5836,7 +5830,7 @@
        "opp": "NYG",
        "game": "NYG @ SEA",
        "outcome": "win",
-       "prob": 0.74,
+       "prob": 0.789,
        "hidden": false,
        "score": "NYG 10-38 SEA",
        "slot_label": "Sun 4:25 PM"
@@ -5847,7 +5841,7 @@
        "opp": "BUF",
        "game": "BUF @ GB",
        "outcome": "loss",
-       "prob": 0.415,
+       "prob": 0.433,
        "hidden": false,
        "score": "BUF 40-37 GB",
        "slot_label": "Sun 8:20 PM"
@@ -5873,6 +5867,7 @@
      "hidden": 0,
      "lonely_wins": [],
      "upset_wins": [
+      "CIN",
       "IND"
      ],
      "chalk_losses": []
@@ -5888,7 +5883,7 @@
        "opp": "NE",
        "game": "MIN @ NE",
        "outcome": "win",
-       "prob": 0.701,
+       "prob": 0.669,
        "hidden": false,
        "score": "MIN 10-9 NE",
        "slot_label": "Thu 8:15 PM"
@@ -5899,7 +5894,7 @@
        "opp": "NO",
        "game": "NO @ CAR",
        "outcome": "win",
-       "prob": 0.717,
+       "prob": 0.689,
        "hidden": false,
        "score": "NO 35-52 CAR",
        "slot_label": "Sun 1:00 PM"
@@ -5910,7 +5905,7 @@
        "opp": "MIA",
        "game": "CHI @ MIA",
        "outcome": "win",
-       "prob": 0.904,
+       "prob": 0.912,
        "hidden": false,
        "score": "CHI 29-23 MIA",
        "slot_label": "Sun 1:00 PM"
@@ -5921,7 +5916,7 @@
        "opp": "ATL",
        "game": "ATL @ CLE",
        "outcome": "win",
-       "prob": 0.521,
+       "prob": 0.611,
        "hidden": false,
        "score": "ATL 13-27 CLE",
        "slot_label": "Sun 1:00 PM"
@@ -5932,7 +5927,7 @@
        "opp": "TEN",
        "game": "TEN @ DET",
        "outcome": "win",
-       "prob": 0.863,
+       "prob": 0.805,
        "hidden": false,
        "score": "TEN 24-31 DET",
        "slot_label": "Sun 1:00 PM"
@@ -5943,7 +5938,7 @@
        "opp": "IND",
        "game": "IND @ PHI",
        "outcome": "loss",
-       "prob": 0.627,
+       "prob": 0.578,
        "hidden": false,
        "score": "IND 27-0 PHI",
        "slot_label": "Sun 1:00 PM"
@@ -5954,7 +5949,7 @@
        "opp": "LAC",
        "game": "LAC @ LV",
        "outcome": "loss",
-       "prob": 0.613,
+       "prob": 0.601,
        "hidden": false,
        "score": "LAC 41-18 LV",
        "slot_label": "Sun 4:05 PM"
@@ -5965,7 +5960,7 @@
        "opp": "NYG",
        "game": "NYG @ SEA",
        "outcome": "win",
-       "prob": 0.74,
+       "prob": 0.789,
        "hidden": false,
        "score": "NYG 10-38 SEA",
        "slot_label": "Sun 4:25 PM"
@@ -6015,7 +6010,7 @@
        "opp": "NO",
        "game": "NO @ CAR",
        "outcome": "win",
-       "prob": 0.717,
+       "prob": 0.689,
        "hidden": false,
        "score": "NO 35-52 CAR",
        "slot_label": "Sun 1:00 PM"
@@ -6026,7 +6021,7 @@
        "opp": "MIA",
        "game": "CHI @ MIA",
        "outcome": "win",
-       "prob": 0.904,
+       "prob": 0.912,
        "hidden": false,
        "score": "CHI 29-23 MIA",
        "slot_label": "Sun 1:00 PM"
@@ -6037,7 +6032,7 @@
        "opp": "TEN",
        "game": "TEN @ DET",
        "outcome": "win",
-       "prob": 0.863,
+       "prob": 0.805,
        "hidden": false,
        "score": "TEN 24-31 DET",
        "slot_label": "Sun 1:00 PM"
@@ -6048,7 +6043,7 @@
        "opp": "LAC",
        "game": "LAC @ LV",
        "outcome": "loss",
-       "prob": 0.613,
+       "prob": 0.601,
        "hidden": false,
        "score": "LAC 41-18 LV",
        "slot_label": "Sun 4:05 PM"
@@ -6059,7 +6054,7 @@
        "opp": "NYG",
        "game": "NYG @ SEA",
        "outcome": "win",
-       "prob": 0.74,
+       "prob": 0.789,
        "hidden": false,
        "score": "NYG 10-38 SEA",
        "slot_label": "Sun 4:25 PM"
@@ -6070,7 +6065,7 @@
        "opp": "LAR",
        "game": "LAR @ SF",
        "outcome": "win",
-       "prob": 0.631,
+       "prob": 0.683,
        "hidden": false,
        "score": "LAR 12-27 SF",
        "slot_label": "Sun 4:25 PM"
@@ -6081,7 +6076,7 @@
        "opp": "PIT",
        "game": "PIT @ JAX",
        "outcome": "win",
-       "prob": 0.721,
+       "prob": 0.711,
        "hidden": false,
        "score": "PIT 9-27 JAX",
        "slot_label": "Mon 8:15 PM"
@@ -6120,7 +6115,7 @@
        "opp": "NO",
        "game": "NO @ CAR",
        "outcome": "win",
-       "prob": 0.717,
+       "prob": 0.689,
        "hidden": false,
        "score": "NO 35-52 CAR",
        "slot_label": "Sun 1:00 PM"
@@ -6131,7 +6126,7 @@
        "opp": "MIA",
        "game": "CHI @ MIA",
        "outcome": "win",
-       "prob": 0.904,
+       "prob": 0.912,
        "hidden": false,
        "score": "CHI 29-23 MIA",
        "slot_label": "Sun 1:00 PM"
@@ -6142,7 +6137,7 @@
        "opp": "ATL",
        "game": "ATL @ CLE",
        "outcome": "win",
-       "prob": 0.521,
+       "prob": 0.611,
        "hidden": false,
        "score": "ATL 13-27 CLE",
        "slot_label": "Sun 1:00 PM"
@@ -6153,7 +6148,7 @@
        "opp": "NYJ",
        "game": "DEN @ NYJ",
        "outcome": "win",
-       "prob": 0.606,
+       "prob": 0.595,
        "hidden": false,
        "score": "DEN 24-22 NYJ",
        "slot_label": "Sun 1:00 PM"
@@ -6164,7 +6159,7 @@
        "opp": "TEN",
        "game": "TEN @ DET",
        "outcome": "win",
-       "prob": 0.863,
+       "prob": 0.805,
        "hidden": false,
        "score": "TEN 24-31 DET",
        "slot_label": "Sun 1:00 PM"
@@ -6175,7 +6170,7 @@
        "opp": "WAS",
        "game": "HOU @ WAS",
        "outcome": "loss",
-       "prob": 0.549,
+       "prob": 0.595,
        "hidden": false,
        "score": "HOU 19-22 WAS",
        "slot_label": "Sun 1:00 PM"
@@ -6186,7 +6181,7 @@
        "opp": "IND",
        "game": "IND @ PHI",
        "outcome": "loss",
-       "prob": 0.627,
+       "prob": 0.578,
        "hidden": false,
        "score": "IND 27-0 PHI",
        "slot_label": "Sun 1:00 PM"
@@ -6197,7 +6192,7 @@
        "opp": "NYG",
        "game": "NYG @ SEA",
        "outcome": "win",
-       "prob": 0.74,
+       "prob": 0.789,
        "hidden": false,
        "score": "NYG 10-38 SEA",
        "slot_label": "Sun 4:25 PM"
@@ -6370,7 +6365,7 @@
      "winner": "IND",
      "upset": true,
      "fav": "PHI",
-     "fav_prob": 0.627,
+     "fav_prob": 0.578,
      "picks": {
       "PHI": 6,
       "IND": 3
@@ -6382,10 +6377,22 @@
      "winner": "WAS",
      "upset": true,
      "fav": "HOU",
-     "fav_prob": 0.549,
+     "fav_prob": 0.595,
      "picks": {
       "WAS": 1,
       "HOU": 3
+     }
+    },
+    {
+     "game_id": "202611407",
+     "game": "KC @ CIN",
+     "winner": "CIN",
+     "upset": true,
+     "fav": "KC",
+     "fav_prob": 0.567,
+     "picks": {
+      "CIN": 2,
+      "KC": 1
      }
     },
     {
@@ -6406,7 +6413,7 @@
      "winner": "LAC",
      "upset": true,
      "fav": "LV",
-     "fav_prob": 0.613,
+     "fav_prob": 0.601,
      "picks": {
       "LV": 4
      }
@@ -6429,7 +6436,7 @@
      "winner": "CHI",
      "upset": false,
      "fav": "CHI",
-     "fav_prob": 0.904,
+     "fav_prob": 0.912,
      "picks": {
       "CHI": 2
      }
@@ -6440,7 +6447,7 @@
      "winner": "DET",
      "upset": false,
      "fav": "DET",
-     "fav_prob": 0.863,
+     "fav_prob": 0.805,
      "picks": {
       "DET": 1
      }
@@ -6451,7 +6458,7 @@
      "winner": "LAC",
      "upset": true,
      "fav": "LV",
-     "fav_prob": 0.613,
+     "fav_prob": 0.601,
      "picks": {
       "LV": 1
      }
@@ -6469,7 +6476,7 @@
        "opp": "MIA",
        "game": "CHI @ MIA",
        "outcome": "win",
-       "prob": 0.904,
+       "prob": 0.912,
        "hidden": false,
        "score": "CHI 29-23 MIA",
        "slot_label": "Sun 1:00 PM"
@@ -6502,7 +6509,7 @@
        "opp": "MIA",
        "game": "CHI @ MIA",
        "outcome": "win",
-       "prob": 0.904,
+       "prob": 0.912,
        "hidden": false,
        "score": "CHI 29-23 MIA",
        "slot_label": "Sun 1:00 PM"
@@ -6535,7 +6542,7 @@
        "opp": "TEN",
        "game": "TEN @ DET",
        "outcome": "win",
-       "prob": 0.863,
+       "prob": 0.805,
        "hidden": false,
        "score": "TEN 24-31 DET",
        "slot_label": "Sun 1:00 PM"
@@ -6570,7 +6577,7 @@
        "opp": "LAC",
        "game": "LAC @ LV",
        "outcome": "loss",
-       "prob": 0.613,
+       "prob": 0.601,
        "hidden": false,
        "score": "LAC 41-18 LV",
        "slot_label": "Sun 4:05 PM"
@@ -6602,7 +6609,7 @@
       "opp": "LAC",
       "game": "LAC @ LV",
       "outcome": "loss",
-      "prob": 0.613,
+      "prob": 0.601,
       "hidden": false,
       "score": "LAC 41-18 LV",
       "slot_label": "Sun 4:05 PM"
@@ -6634,7 +6641,7 @@
      "winner": "LAC",
      "upset": true,
      "fav": "LV",
-     "fav_prob": 0.613,
+     "fav_prob": 0.601,
      "picks": {
       "LV": 1
      }
@@ -6657,7 +6664,7 @@
      "winner": "CHI",
      "upset": false,
      "fav": "CHI",
-     "fav_prob": 0.904,
+     "fav_prob": 0.912,
      "picks": {
       "CHI": 2
      }
@@ -6668,7 +6675,7 @@
      "winner": "DET",
      "upset": false,
      "fav": "DET",
-     "fav_prob": 0.863,
+     "fav_prob": 0.805,
      "picks": {
       "DET": 5
      }
@@ -6679,7 +6686,7 @@
      "winner": "CAR",
      "upset": false,
      "fav": "CAR",
-     "fav_prob": 0.717,
+     "fav_prob": 0.689,
      "picks": {
       "CAR": 1
      }
@@ -6690,7 +6697,7 @@
      "winner": "DEN",
      "upset": false,
      "fav": "DEN",
-     "fav_prob": 0.606,
+     "fav_prob": 0.595,
      "picks": {
       "DEN": 1
      }
@@ -6701,7 +6708,7 @@
      "winner": "SEA",
      "upset": false,
      "fav": "SEA",
-     "fav_prob": 0.74,
+     "fav_prob": 0.789,
      "picks": {
       "SEA": 2
      }
@@ -6719,7 +6726,7 @@
        "opp": "TEN",
        "game": "TEN @ DET",
        "outcome": "win",
-       "prob": 0.863,
+       "prob": 0.805,
        "hidden": false,
        "score": "TEN 24-31 DET",
        "slot_label": "Sun 1:00 PM"
@@ -6752,7 +6759,7 @@
        "opp": "TEN",
        "game": "TEN @ DET",
        "outcome": "win",
-       "prob": 0.863,
+       "prob": 0.805,
        "hidden": false,
        "score": "TEN 24-31 DET",
        "slot_label": "Sun 1:00 PM"
@@ -6785,7 +6792,7 @@
        "opp": "NYG",
        "game": "NYG @ SEA",
        "outcome": "win",
-       "prob": 0.74,
+       "prob": 0.789,
        "hidden": false,
        "score": "NYG 10-38 SEA",
        "slot_label": "Sun 4:25 PM"
@@ -6818,7 +6825,7 @@
        "opp": "TEN",
        "game": "TEN @ DET",
        "outcome": "win",
-       "prob": 0.863,
+       "prob": 0.805,
        "hidden": false,
        "score": "TEN 24-31 DET",
        "slot_label": "Sun 1:00 PM"
@@ -6851,7 +6858,7 @@
        "opp": "NYG",
        "game": "NYG @ SEA",
        "outcome": "win",
-       "prob": 0.74,
+       "prob": 0.789,
        "hidden": false,
        "score": "NYG 10-38 SEA",
        "slot_label": "Sun 4:25 PM"
@@ -6884,7 +6891,7 @@
        "opp": "TEN",
        "game": "TEN @ DET",
        "outcome": "win",
-       "prob": 0.863,
+       "prob": 0.805,
        "hidden": false,
        "score": "TEN 24-31 DET",
        "slot_label": "Sun 1:00 PM"
@@ -6917,7 +6924,7 @@
        "opp": "NYJ",
        "game": "DEN @ NYJ",
        "outcome": "win",
-       "prob": 0.606,
+       "prob": 0.595,
        "hidden": false,
        "score": "DEN 24-22 NYJ",
        "slot_label": "Sun 1:00 PM"
@@ -6952,7 +6959,7 @@
        "opp": "NO",
        "game": "NO @ CAR",
        "outcome": "win",
-       "prob": 0.717,
+       "prob": 0.689,
        "hidden": false,
        "score": "NO 35-52 CAR",
        "slot_label": "Sun 1:00 PM"
@@ -6987,7 +6994,7 @@
        "opp": "MIA",
        "game": "CHI @ MIA",
        "outcome": "win",
-       "prob": 0.904,
+       "prob": 0.912,
        "hidden": false,
        "score": "CHI 29-23 MIA",
        "slot_label": "Sun 1:00 PM"
@@ -7020,7 +7027,7 @@
        "opp": "MIA",
        "game": "CHI @ MIA",
        "outcome": "win",
-       "prob": 0.904,
+       "prob": 0.912,
        "hidden": false,
        "score": "CHI 29-23 MIA",
        "slot_label": "Sun 1:00 PM"
@@ -7053,7 +7060,7 @@
        "opp": "TEN",
        "game": "TEN @ DET",
        "outcome": "win",
-       "prob": 0.863,
+       "prob": 0.805,
        "hidden": false,
        "score": "TEN 24-31 DET",
        "slot_label": "Sun 1:00 PM"
