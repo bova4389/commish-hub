@@ -1,7 +1,7 @@
 {
  "season": 2026,
  "week": 14,
- "generated": "2026-12-15T23:42:46-05:00",
+ "generated": "2026-12-16T06:41:02-05:00",
  "all_final": true,
  "nfl": {
   "games": [
@@ -17,9 +17,9 @@
     "kickoff": "2026-12-11T01:15:00+00:00",
     "slot": 0,
     "slot_label": "Thu 8:15 PM",
-    "fav": "MIN",
-    "fav_prob": 0.669,
-    "upset": false
+    "fav": null,
+    "fav_prob": null,
+    "upset": null
    },
    {
     "game_id": "202611408",
@@ -33,9 +33,9 @@
     "kickoff": "2026-12-13T18:00:00+00:00",
     "slot": 1,
     "slot_label": "Sun 1:00 PM",
-    "fav": "CLE",
-    "fav_prob": 0.611,
-    "upset": false
+    "fav": null,
+    "fav_prob": null,
+    "upset": null
    },
    {
     "game_id": "202611419",
@@ -49,9 +49,9 @@
     "kickoff": "2026-12-13T18:00:00+00:00",
     "slot": 1,
     "slot_label": "Sun 1:00 PM",
-    "fav": "CHI",
-    "fav_prob": 0.912,
-    "upset": false
+    "fav": null,
+    "fav_prob": null,
+    "upset": null
    },
    {
     "game_id": "202611424",
@@ -65,9 +65,9 @@
     "kickoff": "2026-12-13T18:00:00+00:00",
     "slot": 1,
     "slot_label": "Sun 1:00 PM",
-    "fav": "DEN",
-    "fav_prob": 0.595,
-    "upset": false
+    "fav": null,
+    "fav_prob": null,
+    "upset": null
    },
    {
     "game_id": "202611435",
@@ -81,9 +81,9 @@
     "kickoff": "2026-12-13T18:00:00+00:00",
     "slot": 1,
     "slot_label": "Sun 1:00 PM",
-    "fav": "HOU",
-    "fav_prob": 0.595,
-    "upset": true
+    "fav": null,
+    "fav_prob": null,
+    "upset": null
    },
    {
     "game_id": "202611426",
@@ -97,9 +97,9 @@
     "kickoff": "2026-12-13T18:00:00+00:00",
     "slot": 1,
     "slot_label": "Sun 1:00 PM",
-    "fav": "PHI",
-    "fav_prob": 0.578,
-    "upset": true
+    "fav": null,
+    "fav_prob": null,
+    "upset": null
    },
    {
     "game_id": "202611407",
@@ -113,9 +113,9 @@
     "kickoff": "2026-12-13T18:00:00+00:00",
     "slot": 1,
     "slot_label": "Sun 1:00 PM",
-    "fav": "KC",
-    "fav_prob": 0.567,
-    "upset": true
+    "fav": null,
+    "fav_prob": null,
+    "upset": null
    },
    {
     "game_id": "202611405",
@@ -129,9 +129,9 @@
     "kickoff": "2026-12-13T18:00:00+00:00",
     "slot": 1,
     "slot_label": "Sun 1:00 PM",
-    "fav": "CAR",
-    "fav_prob": 0.689,
-    "upset": false
+    "fav": null,
+    "fav_prob": null,
+    "upset": null
    },
    {
     "game_id": "202611403",
@@ -145,9 +145,9 @@
     "kickoff": "2026-12-13T18:00:00+00:00",
     "slot": 1,
     "slot_label": "Sun 1:00 PM",
-    "fav": "BAL",
-    "fav_prob": 0.551,
-    "upset": true
+    "fav": null,
+    "fav_prob": null,
+    "upset": null
    },
    {
     "game_id": "202611411",
@@ -161,9 +161,9 @@
     "kickoff": "2026-12-13T18:00:00+00:00",
     "slot": 1,
     "slot_label": "Sun 1:00 PM",
-    "fav": "DET",
-    "fav_prob": 0.805,
-    "upset": false
+    "fav": null,
+    "fav_prob": null,
+    "upset": null
    },
    {
     "game_id": "202611425",
@@ -177,9 +177,9 @@
     "kickoff": "2026-12-13T21:05:00+00:00",
     "slot": 2,
     "slot_label": "Sun 4:05 PM",
-    "fav": "LV",
-    "fav_prob": 0.601,
-    "upset": true
+    "fav": null,
+    "fav_prob": null,
+    "upset": null
    },
    {
     "game_id": "202611431",
@@ -193,9 +193,9 @@
     "kickoff": "2026-12-13T21:25:00+00:00",
     "slot": 3,
     "slot_label": "Sun 4:25 PM",
-    "fav": "SF",
-    "fav_prob": 0.683,
-    "upset": false
+    "fav": null,
+    "fav_prob": null,
+    "upset": null
    },
    {
     "game_id": "202611430",
@@ -209,9 +209,9 @@
     "kickoff": "2026-12-13T21:25:00+00:00",
     "slot": 3,
     "slot_label": "Sun 4:25 PM",
-    "fav": "SEA",
-    "fav_prob": 0.789,
-    "upset": false
+    "fav": null,
+    "fav_prob": null,
+    "upset": null
    },
    {
     "game_id": "202611412",
@@ -225,9 +225,9 @@
     "kickoff": "2026-12-14T01:20:00+00:00",
     "slot": 4,
     "slot_label": "Sun 8:20 PM",
-    "fav": "BUF",
-    "fav_prob": 0.567,
-    "upset": false
+    "fav": null,
+    "fav_prob": null,
+    "upset": null
    },
    {
     "game_id": "202611415",
@@ -241,9 +241,9 @@
     "kickoff": "2026-12-15T01:15:00+00:00",
     "slot": 5,
     "slot_label": "Mon 8:15 PM",
-    "fav": "JAX",
-    "fav_prob": 0.711,
-    "upset": false
+    "fav": null,
+    "fav_prob": null,
+    "upset": null
    }
   ],
   "slots": [
@@ -307,743 +307,6 @@
   ]
  },
  "leagues": {
-  "kings_justice": {
-   "league_id": "1383926066564837376",
-   "league_name": "\ud83e\ude93 The King's Justice",
-   "provisional": false,
-   "alive_before": 5,
-   "alive_after": 4,
-   "payouts": {
-    "weekly_high": 25,
-    "first": 350,
-    "second": 150
-   },
-   "chopped": {
-    "handle": "avobttam",
-    "team_name": "The Executioner",
-    "points": 123.38,
-    "confirmed": true
-   },
-   "high": {
-    "handle": "nelsolson",
-    "team_name": "Participant Banner",
-    "points": 196.68
-   },
-   "survivor": {
-    "handle": "CodyPowers28",
-    "points": 124.44,
-    "margin": 1.06
-   },
-   "median": 131.58,
-   "spread": 73.3,
-   "chop_seat": [
-    {
-     "slot": 0,
-     "label": "Thu 8:15 PM",
-     "handle": "nelsolson",
-     "points": 0,
-     "left": 8,
-     "next_handle": "joefanelli90",
-     "margin": 0
-    },
-    {
-     "slot": 1,
-     "label": "Sun 1:00 PM",
-     "handle": "ButtFumble06",
-     "points": 54.4,
-     "left": 4,
-     "next_handle": "CodyPowers28",
-     "margin": 3.1
-    },
-    {
-     "slot": 2,
-     "label": "Sun 4:05 PM",
-     "handle": "ButtFumble06",
-     "points": 72.4,
-     "left": 3,
-     "next_handle": "CodyPowers28",
-     "margin": 6.1
-    },
-    {
-     "slot": 3,
-     "label": "Sun 4:25 PM",
-     "handle": "CodyPowers28",
-     "points": 81.3,
-     "left": 1,
-     "next_handle": "ButtFumble06",
-     "margin": 8.0
-    },
-    {
-     "slot": 4,
-     "label": "Sun 8:20 PM",
-     "handle": "avobttam",
-     "points": 123.38,
-     "left": 0,
-     "next_handle": "CodyPowers28",
-     "margin": 1.06
-    },
-    {
-     "slot": 5,
-     "label": "Mon 8:15 PM",
-     "handle": "avobttam",
-     "points": 123.38,
-     "left": 0,
-     "next_handle": "CodyPowers28",
-     "margin": 1.06
-    }
-   ],
-   "scoreboard": [
-    {
-     "rank": 1,
-     "roster_id": 7,
-     "handle": "nelsolson",
-     "name": "nelsolson",
-     "team_name": "Participant Banner",
-     "points": 196.68,
-     "proj": 143.65,
-     "running": [
-      0,
-      101.38,
-      101.38,
-      154.48,
-      196.68,
-      196.68
-     ],
-     "left_after": [
-      8,
-      4,
-      4,
-      2,
-      0,
-      0
-     ],
-     "last_slot_players": [],
-     "no_game": [],
-     "lock_in": null,
-     "chopped": false
-    },
-    {
-     "rank": 2,
-     "roster_id": 4,
-     "handle": "ButtFumble06",
-     "name": "ButtFumble06",
-     "team_name": "ButtFumble06",
-     "points": 142.68,
-     "proj": 127.87,
-     "running": [
-      9.8,
-      54.4,
-      72.4,
-      89.3,
-      142.68,
-      142.68
-     ],
-     "left_after": [
-      7,
-      4,
-      3,
-      2,
-      0,
-      0
-     ],
-     "last_slot_players": [],
-     "no_game": [],
-     "lock_in": null,
-     "chopped": false
-    },
-    {
-     "rank": 3,
-     "roster_id": 18,
-     "handle": "joefanelli90",
-     "name": "joefanelli90",
-     "team_name": "Indiana Joe",
-     "points": 131.58,
-     "proj": 133.05,
-     "running": [
-      0,
-      81.4,
-      81.4,
-      104.88,
-      131.58,
-      131.58
-     ],
-     "left_after": [
-      8,
-      2,
-      2,
-      1,
-      0,
-      0
-     ],
-     "last_slot_players": [],
-     "no_game": [],
-     "lock_in": null,
-     "chopped": false
-    },
-    {
-     "rank": 4,
-     "roster_id": 5,
-     "handle": "CodyPowers28",
-     "name": "CodyPowers28",
-     "team_name": "Taco Corp",
-     "points": 124.44,
-     "proj": 132.71,
-     "running": [
-      7.5,
-      57.5,
-      78.5,
-      81.3,
-      124.44,
-      124.44
-     ],
-     "left_after": [
-      7,
-      4,
-      2,
-      1,
-      0,
-      0
-     ],
-     "last_slot_players": [],
-     "no_game": [],
-     "lock_in": null,
-     "chopped": false
-    },
-    {
-     "rank": 5,
-     "roster_id": 1,
-     "handle": "avobttam",
-     "name": "avobttam",
-     "team_name": "The Executioner",
-     "points": 123.38,
-     "proj": 141.51,
-     "running": [
-      15.3,
-      90.18,
-      90.18,
-      123.38,
-      123.38,
-      123.38
-     ],
-     "left_after": [
-      7,
-      2,
-      2,
-      0,
-      0,
-      0
-     ],
-     "last_slot_players": [],
-     "no_game": [],
-     "lock_in": null,
-     "chopped": true
-    }
-   ],
-   "top_starters": [
-    {
-     "handle": "CodyPowers28",
-     "name": "Josh Allen",
-     "pos": "QB",
-     "team": "BUF",
-     "pts": 43.14,
-     "slot": 4
-    },
-    {
-     "handle": "nelsolson",
-     "name": "Jaxon Smith-Njigba",
-     "pos": "WR",
-     "team": "SEA",
-     "pts": 42.1,
-     "slot": 3
-    },
-    {
-     "handle": "nelsolson",
-     "name": "Chuba Hubbard",
-     "pos": "RB",
-     "team": "CAR",
-     "pts": 39.5,
-     "slot": 1
-    },
-    {
-     "handle": "ButtFumble06",
-     "name": "Jordan Love",
-     "pos": "QB",
-     "team": "GB",
-     "pts": 35.28,
-     "slot": 4
-    },
-    {
-     "handle": "joefanelli90",
-     "name": "James Cook III",
-     "pos": "RB",
-     "team": "BUF",
-     "pts": 26.7,
-     "slot": 4
-    },
-    {
-     "handle": "nelsolson",
-     "name": "Drake London",
-     "pos": "WR",
-     "team": "ATL",
-     "pts": 26.6,
-     "slot": 1
-    },
-    {
-     "handle": "nelsolson",
-     "name": "Matthew Golden",
-     "pos": "WR",
-     "team": "GB",
-     "pts": 25.4,
-     "slot": 4
-    },
-    {
-     "handle": "avobttam",
-     "name": "Amon-Ra St. Brown",
-     "pos": "WR",
-     "team": "DET",
-     "pts": 25.2,
-     "slot": 1
-    }
-   ],
-   "dud_starters": [
-    {
-     "handle": "joefanelli90",
-     "name": "DeVonta Smith",
-     "pos": "WR",
-     "team": "PHI",
-     "pts": 0.0,
-     "slot": 1
-    },
-    {
-     "handle": "CodyPowers28",
-     "name": "Mike Evans",
-     "pos": "WR",
-     "team": "SF",
-     "pts": 2.8,
-     "slot": 3
-    },
-    {
-     "handle": "CodyPowers28",
-     "name": "Rhamondre Stevenson",
-     "pos": "RB",
-     "team": "NE",
-     "pts": 7.5,
-     "slot": 0
-    },
-    {
-     "handle": "avobttam",
-     "name": "Tee Higgins",
-     "pos": "WR",
-     "team": "CIN",
-     "pts": 7.6,
-     "slot": 1
-    },
-    {
-     "handle": "CodyPowers28",
-     "name": "Brock Bowers",
-     "pos": "TE",
-     "team": "LV",
-     "pts": 8.5,
-     "slot": 2
-    },
-    {
-     "handle": "avobttam",
-     "name": "Derrick Henry",
-     "pos": "RB",
-     "team": "BAL",
-     "pts": 8.6,
-     "slot": 1
-    },
-    {
-     "handle": "ButtFumble06",
-     "name": "T.J. Hockenson",
-     "pos": "TE",
-     "team": "MIN",
-     "pts": 9.8,
-     "slot": 0
-    },
-    {
-     "handle": "joefanelli90",
-     "name": "Bucky Irving",
-     "pos": "RB",
-     "team": "TB",
-     "pts": 9.8,
-     "slot": 1
-    }
-   ],
-   "transactions": {
-    "waivers": [
-     {
-      "player_id": "5844",
-      "player": "T.J. Hockenson",
-      "pos": "TE",
-      "handle": "ButtFumble06",
-      "bid": 3,
-      "bidders": 1,
-      "runner_up": null,
-      "losers": []
-     },
-     {
-      "player_id": "7543",
-      "player": "Travis Etienne Jr.",
-      "pos": "RB",
-      "handle": "CodyPowers28",
-      "bid": 0,
-      "bidders": 1,
-      "runner_up": null,
-      "losers": []
-     },
-     {
-      "player_id": "10236",
-      "player": "Dalton Kincaid",
-      "pos": "TE",
-      "handle": "joefanelli90",
-      "bid": 0,
-      "bidders": 1,
-      "runner_up": null,
-      "losers": []
-     },
-     {
-      "player_id": "11635",
-      "player": "Ladd McConkey",
-      "pos": "WR",
-      "handle": "ButtFumble06",
-      "bid": 0,
-      "bidders": 1,
-      "runner_up": null,
-      "losers": []
-     },
-     {
-      "player_id": "8144",
-      "player": "Chris Olave",
-      "pos": "WR",
-      "handle": "CodyPowers28",
-      "bid": 0,
-      "bidders": 1,
-      "runner_up": null,
-      "losers": []
-     }
-    ],
-    "lost_bids": [],
-    "faab_spent": 3,
-    "free_agents": [
-     {
-      "handle": "avobttam",
-      "player": "Derrick Henry",
-      "drops": [
-       "Jayden Daniels"
-      ]
-     },
-     {
-      "handle": "CodyPowers28",
-      "player": "Kyle Monangai",
-      "drops": [
-       "Bhayshul Tuten"
-      ]
-     }
-    ],
-    "trades": []
-   },
-   "death": {
-    "kind": "death",
-    "confirmed": true,
-    "handle": "avobttam",
-    "name": "avobttam",
-    "team_name": "The Executioner",
-    "points": 123.38,
-    "proj": 141.51,
-    "place": 5,
-    "teams": 18,
-    "ordinal": "5th",
-    "survivor": {
-     "handle": "CodyPowers28",
-     "points": 124.44
-    },
-    "margin": 1.06,
-    "champion": null,
-    "lineup": [
-     {
-      "name": "Joe Burrow",
-      "pos": "QB",
-      "team": "CIN",
-      "pts": 14.68,
-      "proj": 23.23
-     },
-     {
-      "name": "Christian McCaffrey",
-      "pos": "RB",
-      "team": "SF",
-      "pts": 13.6,
-      "proj": 18.85
-     },
-     {
-      "name": "Derrick Henry",
-      "pos": "RB",
-      "team": "BAL",
-      "pts": 8.6,
-      "proj": 14.64
-     },
-     {
-      "name": "Amon-Ra St. Brown",
-      "pos": "WR",
-      "team": "DET",
-      "pts": 25.2,
-      "proj": 23.03
-     },
-     {
-      "name": "Zay Flowers",
-      "pos": "WR",
-      "team": "BAL",
-      "pts": 18.8,
-      "proj": 16.61
-     },
-     {
-      "name": "Isaiah Likely",
-      "pos": "TE",
-      "team": "NYG",
-      "pts": 19.6,
-      "proj": 11.66
-     },
-     {
-      "name": "Tee Higgins",
-      "pos": "WR",
-      "team": "CIN",
-      "pts": 7.6,
-      "proj": 15.29
-     },
-     {
-      "name": "Justin Jefferson",
-      "pos": "WR",
-      "team": "MIN",
-      "pts": 15.3,
-      "proj": 18.2
-     }
-    ],
-    "bench": [
-     {
-      "name": "DJ Moore",
-      "pos": "WR",
-      "team": "BUF",
-      "pts": 20.0,
-      "proj": 12.59
-     },
-     {
-      "name": "Sam LaPorta",
-      "pos": "TE",
-      "team": "DET",
-      "pts": 5.8,
-      "proj": 12.8
-     },
-     {
-      "name": "Ollie Gordon II",
-      "pos": "RB",
-      "team": "MIA",
-      "pts": 0.0,
-      "proj": 0.0
-     },
-     {
-      "name": "D'Andre Swift",
-      "pos": "RB",
-      "team": "CHI",
-      "pts": 0.0,
-      "proj": 0.0
-     }
-    ],
-    "blame": {
-     "kind": "start_sit",
-     "gain": 12.4,
-     "in": "DJ Moore",
-     "in_pts": 20.0,
-     "out": "Tee Higgins",
-     "out_pts": 7.6,
-     "slot": "WRRB_FLEX",
-     "out_proj": 15.29
-    },
-    "busts": [
-     {
-      "name": "Joe Burrow",
-      "pos": "QB",
-      "team": "CIN",
-      "pts": 14.68,
-      "proj": 23.23
-     },
-     {
-      "name": "Tee Higgins",
-      "pos": "WR",
-      "team": "CIN",
-      "pts": 7.6,
-      "proj": 15.29
-     },
-     {
-      "name": "Derrick Henry",
-      "pos": "RB",
-      "team": "BAL",
-      "pts": 8.6,
-      "proj": 14.64
-     }
-    ],
-    "zeros": [],
-    "optimal": 135.78,
-    "season_weeks": [
-     {
-      "week": 1,
-      "points": 155.0,
-      "rank": 2,
-      "alive": 18
-     },
-     {
-      "week": 2,
-      "points": 114.28,
-      "rank": 4,
-      "alive": 17
-     },
-     {
-      "week": 3,
-      "points": 124.7,
-      "rank": 3,
-      "alive": 16
-     },
-     {
-      "week": 4,
-      "points": 121.64,
-      "rank": 7,
-      "alive": 15
-     },
-     {
-      "week": 5,
-      "points": 138.5,
-      "rank": 4,
-      "alive": 14
-     },
-     {
-      "week": 6,
-      "points": 145.86,
-      "rank": 1,
-      "alive": 13
-     },
-     {
-      "week": 7,
-      "points": 135.48,
-      "rank": 1,
-      "alive": 12
-     },
-     {
-      "week": 8,
-      "points": 173.88,
-      "rank": 1,
-      "alive": 11
-     },
-     {
-      "week": 9,
-      "points": 120.64,
-      "rank": 5,
-      "alive": 10
-     },
-     {
-      "week": 10,
-      "points": 189.46,
-      "rank": 1,
-      "alive": 9
-     },
-     {
-      "week": 11,
-      "points": 120.0,
-      "rank": 5,
-      "alive": 8
-     },
-     {
-      "week": 12,
-      "points": 136.7,
-      "rank": 5,
-      "alive": 7
-     },
-     {
-      "week": 13,
-      "points": 123.04,
-      "rank": 5,
-      "alive": 6
-     },
-     {
-      "week": 14,
-      "points": 123.38,
-      "rank": 5,
-      "alive": 5
-     }
-    ],
-    "faab": {
-     "budget": 1000,
-     "spent": 998,
-     "left": 2,
-     "claims_won": 9,
-     "biggest": {
-      "week": 6,
-      "player": "Justin Jefferson",
-      "bid": 422
-     }
-    },
-    "career": [
-     {
-      "season": 2023,
-      "place": 7,
-      "teams": 18,
-      "team_name": "The Executioner",
-      "chopped_week": 12,
-      "place_prize": 0,
-      "weekly_highs": [],
-      "weekly_prize": 0
-     },
-     {
-      "season": 2024,
-      "place": 1,
-      "teams": 18,
-      "team_name": "The Executioner",
-      "chopped_week": null,
-      "place_prize": 350,
-      "weekly_highs": [
-       10,
-       12,
-       14,
-       15,
-       17
-      ],
-      "weekly_prize": 125
-     },
-     {
-      "season": 2025,
-      "place": 17,
-      "teams": 18,
-      "team_name": "The Executioner",
-      "chopped_week": 2,
-      "place_prize": 0,
-      "weekly_highs": [],
-      "weekly_prize": 0
-     },
-     {
-      "season": 2026,
-      "place": 5,
-      "teams": 18,
-      "team_name": "The Executioner",
-      "chopped_week": 14,
-      "place_prize": 0,
-      "weekly_highs": [
-       6,
-       7,
-       8,
-       10
-      ],
-      "weekly_prize": 100,
-      "current": true
-     }
-    ],
-    "lifetime": {
-     "earned": 575,
-     "seasons": 4,
-     "cashes": 1,
-     "weekly_highs": 9,
-     "best_place": 1
-    }
-   }
-  },
   "two_mitchs": {
    "league_id": "1383837552376545280",
    "league_name": "2 Mitchs 1 Cup",
@@ -7109,6 +6372,935 @@
     }
    ],
    "killer_games": []
+  },
+  "kings_justice": {
+   "league_id": "1383926066564837376",
+   "league_name": "\ud83e\ude93 The King's Justice",
+   "provisional": false,
+   "alive_before": 5,
+   "alive_after": 4,
+   "payouts": {
+    "weekly_high": 25,
+    "first": 350,
+    "second": 150
+   },
+   "chopped": {
+    "handle": "avobttam",
+    "team_name": "The Executioner",
+    "points": 123.38,
+    "confirmed": true
+   },
+   "high": {
+    "handle": "nelsolson",
+    "team_name": "Participant Banner",
+    "points": 196.68
+   },
+   "survivor": {
+    "handle": "CodyPowers28",
+    "points": 124.44,
+    "margin": 1.06
+   },
+   "median": 131.58,
+   "spread": 73.3,
+   "chop_seat": [
+    {
+     "slot": 0,
+     "label": "Thu 8:15 PM",
+     "handle": "nelsolson",
+     "points": 0,
+     "left": 8,
+     "next_handle": "joefanelli90",
+     "margin": 0
+    },
+    {
+     "slot": 1,
+     "label": "Sun 1:00 PM",
+     "handle": "ButtFumble06",
+     "points": 54.4,
+     "left": 4,
+     "next_handle": "CodyPowers28",
+     "margin": 3.1
+    },
+    {
+     "slot": 2,
+     "label": "Sun 4:05 PM",
+     "handle": "ButtFumble06",
+     "points": 72.4,
+     "left": 3,
+     "next_handle": "CodyPowers28",
+     "margin": 6.1
+    },
+    {
+     "slot": 3,
+     "label": "Sun 4:25 PM",
+     "handle": "CodyPowers28",
+     "points": 81.3,
+     "left": 1,
+     "next_handle": "ButtFumble06",
+     "margin": 8.0
+    },
+    {
+     "slot": 4,
+     "label": "Sun 8:20 PM",
+     "handle": "avobttam",
+     "points": 123.38,
+     "left": 0,
+     "next_handle": "CodyPowers28",
+     "margin": 1.06
+    },
+    {
+     "slot": 5,
+     "label": "Mon 8:15 PM",
+     "handle": "avobttam",
+     "points": 123.38,
+     "left": 0,
+     "next_handle": "CodyPowers28",
+     "margin": 1.06
+    }
+   ],
+   "scoreboard": [
+    {
+     "rank": 1,
+     "roster_id": 7,
+     "handle": "nelsolson",
+     "name": "nelsolson",
+     "team_name": "Participant Banner",
+     "points": 196.68,
+     "proj": 143.65,
+     "running": [
+      0,
+      101.38,
+      101.38,
+      154.48,
+      196.68,
+      196.68
+     ],
+     "left_after": [
+      8,
+      4,
+      4,
+      2,
+      0,
+      0
+     ],
+     "last_slot_players": [],
+     "no_game": [],
+     "lock_in": null,
+     "chopped": false
+    },
+    {
+     "rank": 2,
+     "roster_id": 4,
+     "handle": "ButtFumble06",
+     "name": "ButtFumble06",
+     "team_name": "ButtFumble06",
+     "points": 142.68,
+     "proj": 127.87,
+     "running": [
+      9.8,
+      54.4,
+      72.4,
+      89.3,
+      142.68,
+      142.68
+     ],
+     "left_after": [
+      7,
+      4,
+      3,
+      2,
+      0,
+      0
+     ],
+     "last_slot_players": [],
+     "no_game": [],
+     "lock_in": null,
+     "chopped": false
+    },
+    {
+     "rank": 3,
+     "roster_id": 18,
+     "handle": "joefanelli90",
+     "name": "joefanelli90",
+     "team_name": "Indiana Joe",
+     "points": 131.58,
+     "proj": 133.05,
+     "running": [
+      0,
+      81.4,
+      81.4,
+      104.88,
+      131.58,
+      131.58
+     ],
+     "left_after": [
+      8,
+      2,
+      2,
+      1,
+      0,
+      0
+     ],
+     "last_slot_players": [],
+     "no_game": [],
+     "lock_in": null,
+     "chopped": false
+    },
+    {
+     "rank": 4,
+     "roster_id": 5,
+     "handle": "CodyPowers28",
+     "name": "CodyPowers28",
+     "team_name": "Taco Corp",
+     "points": 124.44,
+     "proj": 132.71,
+     "running": [
+      7.5,
+      57.5,
+      78.5,
+      81.3,
+      124.44,
+      124.44
+     ],
+     "left_after": [
+      7,
+      4,
+      2,
+      1,
+      0,
+      0
+     ],
+     "last_slot_players": [],
+     "no_game": [],
+     "lock_in": null,
+     "chopped": false
+    },
+    {
+     "rank": 5,
+     "roster_id": 1,
+     "handle": "avobttam",
+     "name": "avobttam",
+     "team_name": "The Executioner",
+     "points": 123.38,
+     "proj": 141.51,
+     "running": [
+      15.3,
+      90.18,
+      90.18,
+      123.38,
+      123.38,
+      123.38
+     ],
+     "left_after": [
+      7,
+      2,
+      2,
+      0,
+      0,
+      0
+     ],
+     "last_slot_players": [],
+     "no_game": [],
+     "lock_in": null,
+     "chopped": true
+    }
+   ],
+   "top_starters": [
+    {
+     "handle": "CodyPowers28",
+     "name": "Josh Allen",
+     "pos": "QB",
+     "team": "BUF",
+     "pts": 43.14,
+     "slot": 4
+    },
+    {
+     "handle": "nelsolson",
+     "name": "Jaxon Smith-Njigba",
+     "pos": "WR",
+     "team": "SEA",
+     "pts": 42.1,
+     "slot": 3
+    },
+    {
+     "handle": "nelsolson",
+     "name": "Chuba Hubbard",
+     "pos": "RB",
+     "team": "CAR",
+     "pts": 39.5,
+     "slot": 1
+    },
+    {
+     "handle": "ButtFumble06",
+     "name": "Jordan Love",
+     "pos": "QB",
+     "team": "GB",
+     "pts": 35.28,
+     "slot": 4
+    },
+    {
+     "handle": "joefanelli90",
+     "name": "James Cook III",
+     "pos": "RB",
+     "team": "BUF",
+     "pts": 26.7,
+     "slot": 4
+    },
+    {
+     "handle": "nelsolson",
+     "name": "Drake London",
+     "pos": "WR",
+     "team": "ATL",
+     "pts": 26.6,
+     "slot": 1
+    },
+    {
+     "handle": "nelsolson",
+     "name": "Matthew Golden",
+     "pos": "WR",
+     "team": "GB",
+     "pts": 25.4,
+     "slot": 4
+    },
+    {
+     "handle": "avobttam",
+     "name": "Amon-Ra St. Brown",
+     "pos": "WR",
+     "team": "DET",
+     "pts": 25.2,
+     "slot": 1
+    }
+   ],
+   "dud_starters": [
+    {
+     "handle": "joefanelli90",
+     "name": "DeVonta Smith",
+     "pos": "WR",
+     "team": "PHI",
+     "pts": 0.0,
+     "slot": 1
+    },
+    {
+     "handle": "CodyPowers28",
+     "name": "Mike Evans",
+     "pos": "WR",
+     "team": "SF",
+     "pts": 2.8,
+     "slot": 3
+    },
+    {
+     "handle": "CodyPowers28",
+     "name": "Rhamondre Stevenson",
+     "pos": "RB",
+     "team": "NE",
+     "pts": 7.5,
+     "slot": 0
+    },
+    {
+     "handle": "avobttam",
+     "name": "Tee Higgins",
+     "pos": "WR",
+     "team": "CIN",
+     "pts": 7.6,
+     "slot": 1
+    },
+    {
+     "handle": "CodyPowers28",
+     "name": "Brock Bowers",
+     "pos": "TE",
+     "team": "LV",
+     "pts": 8.5,
+     "slot": 2
+    },
+    {
+     "handle": "avobttam",
+     "name": "Derrick Henry",
+     "pos": "RB",
+     "team": "BAL",
+     "pts": 8.6,
+     "slot": 1
+    },
+    {
+     "handle": "ButtFumble06",
+     "name": "T.J. Hockenson",
+     "pos": "TE",
+     "team": "MIN",
+     "pts": 9.8,
+     "slot": 0
+    },
+    {
+     "handle": "joefanelli90",
+     "name": "Bucky Irving",
+     "pos": "RB",
+     "team": "TB",
+     "pts": 9.8,
+     "slot": 1
+    }
+   ],
+   "transactions": {
+    "waivers": [
+     {
+      "player_id": "4034",
+      "player": "Christian McCaffrey",
+      "pos": "RB",
+      "handle": "ButtFumble06",
+      "bid": 84,
+      "bidders": 4,
+      "runner_up": 54,
+      "losers": [
+       {
+        "handle": "nelsolson",
+        "bid": 54
+       },
+       {
+        "handle": "CodyPowers28",
+        "bid": 0
+       },
+       {
+        "handle": "joefanelli90",
+        "bid": 0
+       }
+      ]
+     },
+     {
+      "player_id": "7547",
+      "player": "Amon-Ra St. Brown",
+      "pos": "WR",
+      "handle": "nelsolson",
+      "bid": 63,
+      "bidders": 4,
+      "runner_up": 15,
+      "losers": [
+       {
+        "handle": "ButtFumble06",
+        "bid": 15
+       },
+       {
+        "handle": "CodyPowers28",
+        "bid": 0
+       },
+       {
+        "handle": "joefanelli90",
+        "bid": 0
+       }
+      ]
+     },
+     {
+      "player_id": "6794",
+      "player": "Justin Jefferson",
+      "pos": "WR",
+      "handle": "ButtFumble06",
+      "bid": 15,
+      "bidders": 3,
+      "runner_up": 0,
+      "losers": [
+       {
+        "handle": "CodyPowers28",
+        "bid": 0
+       },
+       {
+        "handle": "joefanelli90",
+        "bid": 0
+       }
+      ]
+     },
+     {
+      "player_id": "6770",
+      "player": "Joe Burrow",
+      "pos": "QB",
+      "handle": "nelsolson",
+      "bid": 5,
+      "bidders": 2,
+      "runner_up": 0,
+      "losers": [
+       {
+        "handle": "joefanelli90",
+        "bid": 0
+       }
+      ]
+     },
+     {
+      "player_id": "5844",
+      "player": "T.J. Hockenson",
+      "pos": "TE",
+      "handle": "ButtFumble06",
+      "bid": 3,
+      "bidders": 1,
+      "runner_up": null,
+      "losers": []
+     },
+     {
+      "player_id": "12492",
+      "player": "Pat Bryant",
+      "pos": "WR",
+      "handle": "CodyPowers28",
+      "bid": 0,
+      "bidders": 1,
+      "runner_up": null,
+      "losers": []
+     },
+     {
+      "player_id": "9224",
+      "player": "Chase Brown",
+      "pos": "RB",
+      "handle": "CodyPowers28",
+      "bid": 0,
+      "bidders": 1,
+      "runner_up": null,
+      "losers": []
+     },
+     {
+      "player_id": "8131",
+      "player": "Isaiah Likely",
+      "pos": "TE",
+      "handle": "joefanelli90",
+      "bid": 0,
+      "bidders": 1,
+      "runner_up": null,
+      "losers": []
+     },
+     {
+      "player_id": "7543",
+      "player": "Travis Etienne Jr.",
+      "pos": "RB",
+      "handle": "CodyPowers28",
+      "bid": 0,
+      "bidders": 1,
+      "runner_up": null,
+      "losers": []
+     },
+     {
+      "player_id": "10236",
+      "player": "Dalton Kincaid",
+      "pos": "TE",
+      "handle": "joefanelli90",
+      "bid": 0,
+      "bidders": 1,
+      "runner_up": null,
+      "losers": []
+     },
+     {
+      "player_id": "11635",
+      "player": "Ladd McConkey",
+      "pos": "WR",
+      "handle": "ButtFumble06",
+      "bid": 0,
+      "bidders": 1,
+      "runner_up": null,
+      "losers": []
+     },
+     {
+      "player_id": "8144",
+      "player": "Chris Olave",
+      "pos": "WR",
+      "handle": "CodyPowers28",
+      "bid": 0,
+      "bidders": 1,
+      "runner_up": null,
+      "losers": []
+     }
+    ],
+    "lost_bids": [
+     {
+      "player_id": "4034",
+      "player": "Christian McCaffrey",
+      "pos": "RB",
+      "handle": "nelsolson",
+      "bid": 54,
+      "won_by": "ButtFumble06",
+      "won_at": 84
+     },
+     {
+      "player_id": "7547",
+      "player": "Amon-Ra St. Brown",
+      "pos": "WR",
+      "handle": "ButtFumble06",
+      "bid": 15,
+      "won_by": "nelsolson",
+      "won_at": 63
+     },
+     {
+      "player_id": "7547",
+      "player": "Amon-Ra St. Brown",
+      "pos": "WR",
+      "handle": "CodyPowers28",
+      "bid": 0,
+      "won_by": "nelsolson",
+      "won_at": 63
+     },
+     {
+      "player_id": "7547",
+      "player": "Amon-Ra St. Brown",
+      "pos": "WR",
+      "handle": "joefanelli90",
+      "bid": 0,
+      "won_by": "nelsolson",
+      "won_at": 63
+     },
+     {
+      "player_id": "6794",
+      "player": "Justin Jefferson",
+      "pos": "WR",
+      "handle": "CodyPowers28",
+      "bid": 0,
+      "won_by": "ButtFumble06",
+      "won_at": 15
+     },
+     {
+      "player_id": "6794",
+      "player": "Justin Jefferson",
+      "pos": "WR",
+      "handle": "joefanelli90",
+      "bid": 0,
+      "won_by": "ButtFumble06",
+      "won_at": 15
+     },
+     {
+      "player_id": "4034",
+      "player": "Christian McCaffrey",
+      "pos": "RB",
+      "handle": "CodyPowers28",
+      "bid": 0,
+      "won_by": "ButtFumble06",
+      "won_at": 84
+     },
+     {
+      "player_id": "4034",
+      "player": "Christian McCaffrey",
+      "pos": "RB",
+      "handle": "joefanelli90",
+      "bid": 0,
+      "won_by": "ButtFumble06",
+      "won_at": 84
+     },
+     {
+      "player_id": "6770",
+      "player": "Joe Burrow",
+      "pos": "QB",
+      "handle": "joefanelli90",
+      "bid": 0,
+      "won_by": "nelsolson",
+      "won_at": 5
+     }
+    ],
+    "faab_spent": 170,
+    "free_agents": [
+     {
+      "handle": "avobttam",
+      "player": "Derrick Henry",
+      "drops": [
+       "Jayden Daniels"
+      ]
+     },
+     {
+      "handle": "CodyPowers28",
+      "player": "Kyle Monangai",
+      "drops": [
+       "Bhayshul Tuten"
+      ]
+     }
+    ],
+    "trades": []
+   },
+   "death": {
+    "kind": "death",
+    "confirmed": true,
+    "handle": "avobttam",
+    "name": "avobttam",
+    "team_name": "The Executioner",
+    "points": 123.38,
+    "proj": 141.51,
+    "place": 5,
+    "teams": 18,
+    "ordinal": "5th",
+    "survivor": {
+     "handle": "CodyPowers28",
+     "points": 124.44
+    },
+    "margin": 1.06,
+    "champion": null,
+    "lineup": [
+     {
+      "name": "Joe Burrow",
+      "pos": "QB",
+      "team": "CIN",
+      "pts": 14.68,
+      "proj": 23.23
+     },
+     {
+      "name": "Christian McCaffrey",
+      "pos": "RB",
+      "team": "SF",
+      "pts": 13.6,
+      "proj": 18.85
+     },
+     {
+      "name": "Derrick Henry",
+      "pos": "RB",
+      "team": "BAL",
+      "pts": 8.6,
+      "proj": 14.64
+     },
+     {
+      "name": "Amon-Ra St. Brown",
+      "pos": "WR",
+      "team": "DET",
+      "pts": 25.2,
+      "proj": 23.03
+     },
+     {
+      "name": "Zay Flowers",
+      "pos": "WR",
+      "team": "BAL",
+      "pts": 18.8,
+      "proj": 16.61
+     },
+     {
+      "name": "Isaiah Likely",
+      "pos": "TE",
+      "team": "NYG",
+      "pts": 19.6,
+      "proj": 11.66
+     },
+     {
+      "name": "Tee Higgins",
+      "pos": "WR",
+      "team": "CIN",
+      "pts": 7.6,
+      "proj": 15.29
+     },
+     {
+      "name": "Justin Jefferson",
+      "pos": "WR",
+      "team": "MIN",
+      "pts": 15.3,
+      "proj": 18.2
+     }
+    ],
+    "bench": [
+     {
+      "name": "DJ Moore",
+      "pos": "WR",
+      "team": "BUF",
+      "pts": 20.0,
+      "proj": 12.59
+     },
+     {
+      "name": "Sam LaPorta",
+      "pos": "TE",
+      "team": "DET",
+      "pts": 5.8,
+      "proj": 12.8
+     },
+     {
+      "name": "Ollie Gordon II",
+      "pos": "RB",
+      "team": "MIA",
+      "pts": 0.0,
+      "proj": 0.0
+     },
+     {
+      "name": "D'Andre Swift",
+      "pos": "RB",
+      "team": "CHI",
+      "pts": 0.0,
+      "proj": 0.0
+     }
+    ],
+    "blame": {
+     "kind": "start_sit",
+     "gain": 12.4,
+     "in": "DJ Moore",
+     "in_pts": 20.0,
+     "out": "Tee Higgins",
+     "out_pts": 7.6,
+     "slot": "WRRB_FLEX",
+     "out_proj": 15.29
+    },
+    "busts": [
+     {
+      "name": "Joe Burrow",
+      "pos": "QB",
+      "team": "CIN",
+      "pts": 14.68,
+      "proj": 23.23
+     },
+     {
+      "name": "Tee Higgins",
+      "pos": "WR",
+      "team": "CIN",
+      "pts": 7.6,
+      "proj": 15.29
+     },
+     {
+      "name": "Derrick Henry",
+      "pos": "RB",
+      "team": "BAL",
+      "pts": 8.6,
+      "proj": 14.64
+     }
+    ],
+    "zeros": [],
+    "optimal": 135.78,
+    "season_weeks": [
+     {
+      "week": 1,
+      "points": 155.0,
+      "rank": 2,
+      "alive": 18
+     },
+     {
+      "week": 2,
+      "points": 114.28,
+      "rank": 4,
+      "alive": 17
+     },
+     {
+      "week": 3,
+      "points": 124.7,
+      "rank": 3,
+      "alive": 16
+     },
+     {
+      "week": 4,
+      "points": 121.64,
+      "rank": 7,
+      "alive": 15
+     },
+     {
+      "week": 5,
+      "points": 138.5,
+      "rank": 4,
+      "alive": 14
+     },
+     {
+      "week": 6,
+      "points": 145.86,
+      "rank": 1,
+      "alive": 13
+     },
+     {
+      "week": 7,
+      "points": 135.48,
+      "rank": 1,
+      "alive": 12
+     },
+     {
+      "week": 8,
+      "points": 173.88,
+      "rank": 1,
+      "alive": 11
+     },
+     {
+      "week": 9,
+      "points": 120.64,
+      "rank": 5,
+      "alive": 10
+     },
+     {
+      "week": 10,
+      "points": 189.46,
+      "rank": 1,
+      "alive": 9
+     },
+     {
+      "week": 11,
+      "points": 120.0,
+      "rank": 5,
+      "alive": 8
+     },
+     {
+      "week": 12,
+      "points": 136.7,
+      "rank": 5,
+      "alive": 7
+     },
+     {
+      "week": 13,
+      "points": 123.04,
+      "rank": 5,
+      "alive": 6
+     },
+     {
+      "week": 14,
+      "points": 123.38,
+      "rank": 5,
+      "alive": 5
+     }
+    ],
+    "faab": {
+     "budget": 1000,
+     "spent": 998,
+     "left": 2,
+     "claims_won": 9,
+     "biggest": {
+      "week": 6,
+      "player": "Justin Jefferson",
+      "bid": 422
+     }
+    },
+    "career": [
+     {
+      "season": 2023,
+      "place": 7,
+      "teams": 18,
+      "team_name": "The Executioner",
+      "chopped_week": 12,
+      "place_prize": 0,
+      "weekly_highs": [],
+      "weekly_prize": 0
+     },
+     {
+      "season": 2024,
+      "place": 1,
+      "teams": 18,
+      "team_name": "The Executioner",
+      "chopped_week": null,
+      "place_prize": 350,
+      "weekly_highs": [
+       10,
+       12,
+       14,
+       15,
+       17
+      ],
+      "weekly_prize": 125
+     },
+     {
+      "season": 2025,
+      "place": 17,
+      "teams": 18,
+      "team_name": "The Executioner",
+      "chopped_week": 2,
+      "place_prize": 0,
+      "weekly_highs": [],
+      "weekly_prize": 0
+     },
+     {
+      "season": 2026,
+      "place": 5,
+      "teams": 18,
+      "team_name": "The Executioner",
+      "chopped_week": 14,
+      "place_prize": 0,
+      "weekly_highs": [
+       6,
+       7,
+       8,
+       10
+      ],
+      "weekly_prize": 100,
+      "current": true
+     }
+    ],
+    "lifetime": {
+     "earned": 575,
+     "seasons": 4,
+     "cashes": 1,
+     "weekly_highs": 9,
+     "best_place": 1
+    }
+   }
   }
  }
 }
