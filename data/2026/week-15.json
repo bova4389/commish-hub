@@ -1,7 +1,7 @@
 {
  "season": 2026,
  "week": 15,
- "generated": "2026-12-22T06:09:06-05:00",
+ "generated": "2026-12-22T12:28:29-05:00",
  "all_final": true,
  "nfl": {
   "games": [
@@ -353,7 +353,7 @@
     "handle": "nelsolson",
     "team_name": "Participant Banner",
     "points": 107.88,
-    "confirmed": false
+    "confirmed": true
    },
    "high": {
     "handle": "ButtFumble06",
@@ -583,7 +583,7 @@
      "last_slot_players": [],
      "no_game": [],
      "lock_in": null,
-     "chopped": false
+     "chopped": true
     }
    ],
    "top_starters": [
@@ -793,7 +793,7 @@
    },
    "death": {
     "kind": "death",
-    "confirmed": false,
+    "confirmed": true,
     "handle": "nelsolson",
     "name": "nelsolson",
     "team_name": "Participant Banner",
